@@ -1,0 +1,14 @@
+{
+ "system": "PaddleOCR-VL 1.5 (w1120)",
+ "script": "run_paddleocr_vl_baseline.py",
+ "started": "2026-12-14 07:50:05 +0000",
+ "versions": {
+  "paddleocr": "3.7.0",
+  "paddle": "3.3.1",
+  "paddlex": "3.7.2",
+  "python": "3.10.12"
+ },
+ "input_width_px": 1120,
+ "pipeline_version": "v1.5",
+ "layout_model_used": true
+}

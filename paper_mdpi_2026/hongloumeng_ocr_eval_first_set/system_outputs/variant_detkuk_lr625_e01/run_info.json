@@ -1,0 +1,6 @@
+{
+ "system": "Variant of the deployed pipeline",
+ "what_differs": "same run, epoch 1 (10,000 iterations)",
+ "reading_order_mode": "column",
+ "note": "same format as system_outputs/ours_deployed"
+}

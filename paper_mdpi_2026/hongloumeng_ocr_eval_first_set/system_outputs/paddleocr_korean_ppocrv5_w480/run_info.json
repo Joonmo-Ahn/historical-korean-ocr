@@ -1,0 +1,20 @@
+{
+ "system": "PaddleOCR korean (w480)",
+ "script": "run_paddleocr_baseline.py",
+ "started": "2026-12-09 11:36:32 +0000",
+ "versions": {
+  "paddleocr": "3.7.0",
+  "paddle": "3.3.1",
+  "paddlex": "3.7.2",
+  "python": "3.10.12"
+ },
+ "config": {
+  "name": "korean",
+  "det": "PP-OCRv5_server_det",
+  "rec": "korean_PP-OCRv5_mobile_rec",
+  "vocab_size": 11945
+ },
+ "input_width_px": 480,
+ "det_limit": 2560,
+ "gpu": "NVIDIA L40S"
+}

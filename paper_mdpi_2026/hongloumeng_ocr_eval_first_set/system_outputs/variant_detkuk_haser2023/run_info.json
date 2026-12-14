@@ -1,0 +1,6 @@
+{
+ "system": "Variant of the deployed pipeline",
+ "what_differs": "Detector trained in 2023 on regular-script pages without inserted Hangul (12,641-class head, used class-agnostically) in the Kuk-Hanmun slot",
+ "reading_order_mode": "column",
+ "note": "same format as system_outputs/ours_deployed"
+}

@@ -1,0 +1,750 @@
+{
+ "name": "Qwen3-VL-8B-Instruct p2 (w1120)",
+ "kind": "text",
+ "iou": null,
+ "gt_dir": "annotation",
+ "pred_dir": "system_outputs/vlm_qwen3vl8bp2_w1120",
+ "n_pages": 10,
+ "pages_per_volume": {
+  "001": 10
+ },
+ "gt_pages_without_prediction": [],
+ "totals": {
+  "gt_ignored": 11,
+  "n_gt": 4915,
+  "n_pred": 52072,
+  "n_gt:hanja": 1232,
+  "n_gt:hangul": 2908,
+  "n_gt:old_hangul": 775,
+  "bag_n_gt": 4915,
+  "bag_n_pred": 52072,
+  "bag_tp": 1391,
+  "bag_tp:hanja": 1006,
+  "bag_n_gt:hanja": 1232,
+  "bag_tp:hangul": 385,
+  "bag_n_gt:hangul": 2908,
+  "bag_tp:old_hangul": 0,
+  "bag_n_gt:old_hangul": 775,
+  "bag_n_pred:hanja": 22083,
+  "bag_tp_pred:hanja": 1006,
+  "bag_n_pred:hangul": 27451,
+  "bag_tp_pred:hangul": 385,
+  "bag_n_pred:other": 2538,
+  "bag_tp_pred:other": 0,
+  "bag_tpv@unihan": 14,
+  "bag_tpv@unihan:hanja": 14,
+  "seq_edit": 51095,
+  "seq_n_gt": 4915
+ },
+ "boot": 10000,
+ "variants": {
+  "unihan": {
+   "path": "resources/variants_unihan18.tsv",
+   "pairs": 9144
+  }
+ },
+ "aggregate": {
+  "micro": {
+   "bag_precision": 0.02671301275157474,
+   "bag_recall": 0.28301119023397764,
+   "bag_f1": 0.04881815150823872,
+   "cer_seq": 10.395727365208545,
+   "bag_recall:hanja": 0.8165584415584416,
+   "bag_precision:hanja": 0.0455554046098809,
+   "bag_recall:hangul": 0.13239339752407153,
+   "bag_precision:hangul": 0.014024989982150012,
+   "bag_recall:old_hangul": 0.0,
+   "bag_precision:old_hangul": null,
+   "bag_recall:other": null,
+   "bag_precision:other": 0.0,
+   "bag_precision@unihan": 0.026981871255185128,
+   "bag_recall@unihan": 0.28585961342828076,
+   "bag_f1@unihan": 0.04930949163844385,
+   "bag_recall@unihan:hanja": 0.827922077922078,
+   "bag_recall@unihan:hangul": 0.13239339752407153,
+   "bag_recall@unihan:old_hangul": 0.0,
+   "bag_recall@unihan:other": null
+  },
+  "macro_page": {
+   "bag_precision": 0.02901705993905445,
+   "bag_recall": 0.284113909541101,
+   "bag_f1": 0.052186761291463844,
+   "cer_seq": 10.446109443819036,
+   "bag_recall:hanja": 0.8172136786801195,
+   "bag_precision:hanja": 0.5110376270771539,
+   "bag_recall:hangul": 0.13431322692667252,
+   "bag_precision:hangul": 0.10944118897770859,
+   "bag_recall:old_hangul": 0.0,
+   "bag_precision:old_hangul": null,
+   "bag_recall:other": null,
+   "bag_precision:other": 0.0,
+   "bag_precision@unihan": 0.029313625937318087,
+   "bag_recall@unihan": 0.28692227063057923,
+   "bag_f1@unihan": 0.052718996078887956,
+   "bag_recall@unihan:hanja": 0.8285098156818101,
+   "bag_recall@unihan:hangul": 0.13431322692667252,
+   "bag_recall@unihan:old_hangul": 0.0,
+   "bag_recall@unihan:other": null
+  },
+  "macro_volume": {
+   "bag_precision": 0.02671301275157474,
+   "bag_recall": 0.28301119023397764,
+   "bag_f1": 0.04881815150823872,
+   "cer_seq": 10.395727365208545,
+   "bag_recall:hanja": 0.8165584415584416,
+   "bag_precision:hanja": 0.0455554046098809,
+   "bag_recall:hangul": 0.13239339752407153,
+   "bag_precision:hangul": 0.014024989982150012,
+   "bag_recall:old_hangul": 0.0,
+   "bag_precision:old_hangul": null,
+   "bag_recall:other": null,
+   "bag_precision:other": 0.0,
+   "bag_precision@unihan": 0.026981871255185128,
+   "bag_recall@unihan": 0.28585961342828076,
+   "bag_f1@unihan": 0.04930949163844385,
+   "bag_recall@unihan:hanja": 0.827922077922078,
+   "bag_recall@unihan:hangul": 0.13239339752407153,
+   "bag_recall@unihan:old_hangul": 0.0,
+   "bag_recall@unihan:other": null
+  },
+  "per_volume": {
+   "001": {
+    "bag_precision": 0.02671301275157474,
+    "bag_recall": 0.28301119023397764,
+    "bag_f1": 0.04881815150823872,
+    "cer_seq": 10.395727365208545,
+    "bag_recall:hanja": 0.8165584415584416,
+    "bag_precision:hanja": 0.0455554046098809,
+    "bag_recall:hangul": 0.13239339752407153,
+    "bag_precision:hangul": 0.014024989982150012,
+    "bag_recall:old_hangul": 0.0,
+    "bag_precision:old_hangul": null,
+    "bag_recall:other": null,
+    "bag_precision:other": 0.0,
+    "bag_precision@unihan": 0.026981871255185128,
+    "bag_recall@unihan": 0.28585961342828076,
+    "bag_f1@unihan": 0.04930949163844385,
+    "bag_recall@unihan:hanja": 0.827922077922078,
+    "bag_recall@unihan:hangul": 0.13239339752407153,
+    "bag_recall@unihan:old_hangul": 0.0,
+    "bag_recall@unihan:other": null
+   }
+  },
+  "per_page": {
+   "K4-6864_001_紅樓夢_홍루몽(54)_(1)_0003": {
+    "bag_precision": 0.0688912809472551,
+    "bag_recall": 0.37209302325581395,
+    "bag_f1": 0.11625794732061762,
+    "cer_seq": 5.0813953488372094,
+    "bag_recall:hanja": 0.9296875,
+    "bag_precision:hanja": 0.9296875,
+    "bag_recall:hangul": 0.23778501628664495,
+    "bag_precision:hangul": 0.5983606557377049,
+    "bag_recall:old_hangul": 0.0,
+    "bag_precision:old_hangul": null,
+    "bag_recall:other": null,
+    "bag_precision:other": 0.0,
+    "bag_precision@unihan": 0.06960889845712236,
+    "bag_recall@unihan": 0.375968992248062,
+    "bag_f1@unihan": 0.11746896760520739,
+    "bag_recall@unihan:hanja": 0.9453125,
+    "bag_recall@unihan:hangul": 0.23778501628664495,
+    "bag_recall@unihan:old_hangul": 0.0,
+    "bag_recall@unihan:other": null
+   },
+   "K4-6864_001_紅樓夢_홍루몽(54)_(1)_0004": {
+    "bag_precision": 0.020221660509430292,
+    "bag_recall": 0.21267893660531698,
+    "bag_f1": 0.036931818181818184,
+    "cer_seq": 10.4560327198364,
+    "bag_recall:hanja": 0.8666666666666667,
+    "bag_precision:hanja": 0.020221660509430292,
+    "bag_recall:hangul": 0.0,
+    "bag_precision:hangul": null,
+    "bag_recall:old_hangul": 0.0,
+    "bag_precision:old_hangul": null,
+    "bag_recall:other": null,
+    "bag_precision:other": null,
+    "bag_precision@unihan": 0.020804977639510013,
+    "bag_recall@unihan": 0.21881390593047034,
+    "bag_f1@unihan": 0.037997159090909095,
+    "bag_recall@unihan:hanja": 0.8916666666666667,
+    "bag_recall@unihan:hangul": 0.0,
+    "bag_recall@unihan:old_hangul": 0.0,
+    "bag_recall@unihan:other": null
+   },
+   "K4-6864_001_紅樓夢_홍루몽(54)_(1)_0005": {
+    "bag_precision": 0.016596045197740113,
+    "bag_recall": 0.18181818181818182,
+    "bag_f1": 0.030415790325190102,
+    "cer_seq": 10.88201160541586,
+    "bag_recall:hanja": 0.7014925373134329,
+    "bag_precision:hanja": 0.016596045197740113,
+    "bag_recall:hangul": 0.0,
+    "bag_precision:hangul": null,
+    "bag_recall:old_hangul": 0.0,
+    "bag_precision:old_hangul": null,
+    "bag_recall:other": null,
+    "bag_precision:other": null,
+    "bag_precision@unihan": 0.016596045197740113,
+    "bag_recall@unihan": 0.18181818181818182,
+    "bag_f1@unihan": 0.030415790325190102,
+    "bag_recall@unihan:hanja": 0.7014925373134329,
+    "bag_recall@unihan:hangul": 0.0,
+    "bag_recall@unihan:old_hangul": 0.0,
+    "bag_recall@unihan:other": null
+   },
+   "K4-6864_001_紅樓夢_홍루몽(54)_(1)_0006": {
+    "bag_precision": 0.03327759197324415,
+    "bag_recall": 0.3856589147286822,
+    "bag_f1": 0.06126847290640394,
+    "cer_seq": 11.251937984496124,
+    "bag_recall:hanja": 0.9338235294117647,
+    "bag_precision:hanja": 0.6649214659685864,
+    "bag_recall:hangul": 0.24324324324324326,
+    "bag_precision:hangul": 0.012437381240283296,
+    "bag_recall:old_hangul": 0.0,
+    "bag_precision:old_hangul": null,
+    "bag_recall:other": null,
+    "bag_precision:other": null,
+    "bag_precision@unihan": 0.033444816053511704,
+    "bag_recall@unihan": 0.3875968992248062,
+    "bag_f1@unihan": 0.06157635467980296,
+    "bag_recall@unihan:hanja": 0.9411764705882353,
+    "bag_recall@unihan:hangul": 0.24324324324324326,
+    "bag_recall@unihan:old_hangul": 0.0,
+    "bag_recall@unihan:other": null
+   },
+   "K4-6864_001_紅樓夢_홍루몽(54)_(1)_0007": {
+    "bag_precision": 0.0221316249271986,
+    "bag_recall": 0.22529644268774704,
+    "bag_f1": 0.04030404808202227,
+    "cer_seq": 10.126482213438734,
+    "bag_recall:hanja": 0.8769230769230769,
+    "bag_precision:hanja": 0.0221316249271986,
+    "bag_recall:hangul": 0.0,
+    "bag_precision:hangul": null,
+    "bag_recall:old_hangul": 0.0,
+    "bag_precision:old_hangul": null,
+    "bag_recall:other": null,
+    "bag_precision:other": null,
+    "bag_precision@unihan": 0.022714036109493303,
+    "bag_recall@unihan": 0.23122529644268774,
+    "bag_f1@unihan": 0.04136468092628602,
+    "bag_recall@unihan:hanja": 0.9,
+    "bag_recall@unihan:hangul": 0.0,
+    "bag_recall@unihan:old_hangul": 0.0,
+    "bag_recall@unihan:other": null
+   },
+   "K4-6864_001_紅樓夢_홍루몽(54)_(1)_0008": {
+    "bag_precision": 0.04082636497786522,
+    "bag_recall": 0.3648351648351648,
+    "bag_f1": 0.0734350807343508,
+    "cer_seq": 8.632967032967032,
+    "bag_recall:hanja": 0.9304347826086956,
+    "bag_precision:hanja": 0.7925925925925926,
+    "bag_recall:hangul": 0.21691176470588236,
+    "bag_precision:hangul": 0.01500890358687357,
+    "bag_recall:old_hangul": 0.0,
+    "bag_precision:old_hangul": null,
+    "bag_recall:other": null,
+    "bag_precision:other": null,
+    "bag_precision@unihan": 0.041072306935563206,
+    "bag_recall@unihan": 0.367032967032967,
+    "bag_f1@unihan": 0.07387746073877462,
+    "bag_recall@unihan:hanja": 0.9391304347826087,
+    "bag_recall@unihan:hangul": 0.21691176470588236,
+    "bag_recall@unihan:old_hangul": 0.0,
+    "bag_recall@unihan:other": null
+   },
+   "K4-6864_001_紅樓夢_홍루몽(54)_(1)_0009": {
+    "bag_precision": 0.024390243902439025,
+    "bag_recall": 0.3443396226415094,
+    "bag_f1": 0.045553822152886114,
+    "cer_seq": 13.827830188679245,
+    "bag_recall:hanja": 0.8317757009345794,
+    "bag_precision:hanja": 0.9175257731958762,
+    "bag_recall:hangul": 0.22983870967741934,
+    "bag_precision:hangul": 0.00967906265919511,
+    "bag_recall:old_hangul": 0.0,
+    "bag_precision:old_hangul": null,
+    "bag_recall:other": null,
+    "bag_precision:other": null,
+    "bag_precision@unihan": 0.024390243902439025,
+    "bag_recall@unihan": 0.3443396226415094,
+    "bag_f1@unihan": 0.045553822152886114,
+    "bag_recall@unihan:hanja": 0.8317757009345794,
+    "bag_recall@unihan:hangul": 0.22983870967741934,
+    "bag_recall@unihan:old_hangul": 0.0,
+    "bag_recall@unihan:other": null
+   },
+   "K4-6864_001_紅樓夢_홍루몽(54)_(1)_0010": {
+    "bag_precision": 0.02844236238915844,
+    "bag_recall": 0.34,
+    "bag_f1": 0.05249343832020998,
+    "cer_seq": 11.668,
+    "bag_recall:hanja": 0.8688524590163934,
+    "bag_precision:hanja": 0.8617886178861789,
+    "bag_recall:hangul": 0.21333333333333335,
+    "bag_precision:hangul": 0.01093269559275709,
+    "bag_recall:old_hangul": 0.0,
+    "bag_precision:old_hangul": null,
+    "bag_recall:other": null,
+    "bag_precision:other": null,
+    "bag_precision@unihan": 0.02894428643132006,
+    "bag_recall@unihan": 0.346,
+    "bag_f1@unihan": 0.053419793114096024,
+    "bag_recall@unihan:hanja": 0.8934426229508197,
+    "bag_recall@unihan:hangul": 0.21333333333333335,
+    "bag_recall@unihan:old_hangul": 0.0,
+    "bag_recall@unihan:other": null
+   },
+   "K4-6864_001_紅樓夢_홍루몽(54)_(1)_0011": {
+    "bag_precision": 0.026588628762541807,
+    "bag_recall": 0.3192771084337349,
+    "bag_f1": 0.049089225069465885,
+    "cer_seq": 11.74698795180723,
+    "bag_recall:hanja": 0.853448275862069,
+    "bag_precision:hanja": 0.8761061946902655,
+    "bag_recall:hangul": 0.20202020202020202,
+    "bag_precision:hangul": 0.010228435049437436,
+    "bag_recall:old_hangul": 0.0,
+    "bag_precision:old_hangul": null,
+    "bag_recall:other": null,
+    "bag_precision:other": 0.0,
+    "bag_precision@unihan": 0.026755852842809364,
+    "bag_recall@unihan": 0.321285140562249,
+    "bag_f1@unihan": 0.04939796233405372,
+    "bag_recall@unihan:hanja": 0.8620689655172413,
+    "bag_recall@unihan:hangul": 0.20202020202020202,
+    "bag_recall@unihan:old_hangul": 0.0,
+    "bag_recall@unihan:other": null
+   },
+   "K4-6864_001_紅樓夢_홍루몽(54)_(1)_0012": {
+    "bag_precision": 0.008804795803671788,
+    "bag_recall": 0.0951417004048583,
+    "bag_f1": 0.016117969821673527,
+    "cer_seq": 10.787449392712551,
+    "bag_recall:hanja": 0.3790322580645161,
+    "bag_precision:hanja": 0.008804795803671788,
+    "bag_recall:hangul": 0.0,
+    "bag_precision:hangul": null,
+    "bag_recall:old_hangul": 0.0,
+    "bag_precision:old_hangul": null,
+    "bag_recall:other": null,
+    "bag_precision:other": null,
+    "bag_precision@unihan": 0.008804795803671788,
+    "bag_recall@unihan": 0.0951417004048583,
+    "bag_f1@unihan": 0.016117969821673527,
+    "bag_recall@unihan:hanja": 0.3790322580645161,
+    "bag_recall@unihan:hangul": 0.0,
+    "bag_recall@unihan:old_hangul": 0.0,
+    "bag_recall@unihan:other": null
+   }
+  }
+ },
+ "page_counts": {
+  "K4-6864_001_紅樓夢_홍루몽(54)_(1)_0003": {
+   "gt_ignored": 1,
+   "n_gt": 516,
+   "n_pred": 2787,
+   "n_gt:hanja": 128,
+   "n_gt:hangul": 307,
+   "n_gt:old_hangul": 81,
+   "bag_n_gt": 516,
+   "bag_n_pred": 2787,
+   "bag_tp": 192,
+   "bag_tp:hanja": 119,
+   "bag_n_gt:hanja": 128,
+   "bag_tp:hangul": 73,
+   "bag_n_gt:hangul": 307,
+   "bag_tp:old_hangul": 0,
+   "bag_n_gt:old_hangul": 81,
+   "bag_n_pred:hanja": 128,
+   "bag_tp_pred:hanja": 119,
+   "bag_n_pred:hangul": 122,
+   "bag_tp_pred:hangul": 73,
+   "bag_n_pred:other": 2537,
+   "bag_tp_pred:other": 0,
+   "bag_tpv@unihan": 2,
+   "bag_tpv@unihan:hanja": 2,
+   "seq_edit": 2622,
+   "seq_n_gt": 516
+  },
+  "K4-6864_001_紅樓夢_홍루몽(54)_(1)_0004": {
+   "gt_ignored": 1,
+   "n_gt": 489,
+   "n_pred": 5143,
+   "n_gt:hanja": 120,
+   "n_gt:hangul": 296,
+   "n_gt:old_hangul": 73,
+   "bag_n_gt": 489,
+   "bag_n_pred": 5143,
+   "bag_tp": 104,
+   "bag_tp:hanja": 104,
+   "bag_n_gt:hanja": 120,
+   "bag_tp:hangul": 0,
+   "bag_n_gt:hangul": 296,
+   "bag_tp:old_hangul": 0,
+   "bag_n_gt:old_hangul": 73,
+   "bag_n_pred:hanja": 5143,
+   "bag_tp_pred:hanja": 104,
+   "bag_tpv@unihan": 3,
+   "bag_tpv@unihan:hanja": 3,
+   "seq_edit": 5113,
+   "seq_n_gt": 489
+  },
+  "K4-6864_001_紅樓夢_홍루몽(54)_(1)_0005": {
+   "gt_ignored": 1,
+   "n_gt": 517,
+   "n_pred": 5664,
+   "n_gt:hanja": 134,
+   "n_gt:hangul": 309,
+   "n_gt:old_hangul": 74,
+   "bag_n_gt": 517,
+   "bag_n_pred": 5664,
+   "bag_tp": 94,
+   "bag_tp:hanja": 94,
+   "bag_n_gt:hanja": 134,
+   "bag_tp:hangul": 0,
+   "bag_n_gt:hangul": 309,
+   "bag_tp:old_hangul": 0,
+   "bag_n_gt:old_hangul": 74,
+   "bag_n_pred:hanja": 5664,
+   "bag_tp_pred:hanja": 94,
+   "seq_edit": 5626,
+   "seq_n_gt": 517
+  },
+  "K4-6864_001_紅樓夢_홍루몽(54)_(1)_0006": {
+   "gt_ignored": 2,
+   "n_gt": 516,
+   "n_pred": 5980,
+   "n_gt:hanja": 136,
+   "n_gt:hangul": 296,
+   "n_gt:old_hangul": 84,
+   "bag_n_gt": 516,
+   "bag_n_pred": 5980,
+   "bag_tp": 199,
+   "bag_tp:hanja": 127,
+   "bag_n_gt:hanja": 136,
+   "bag_tp:hangul": 72,
+   "bag_n_gt:hangul": 296,
+   "bag_tp:old_hangul": 0,
+   "bag_n_gt:old_hangul": 84,
+   "bag_n_pred:hanja": 191,
+   "bag_tp_pred:hanja": 127,
+   "bag_n_pred:hangul": 5789,
+   "bag_tp_pred:hangul": 72,
+   "bag_tpv@unihan": 1,
+   "bag_tpv@unihan:hanja": 1,
+   "seq_edit": 5806,
+   "seq_n_gt": 516
+  },
+  "K4-6864_001_紅樓夢_홍루몽(54)_(1)_0007": {
+   "gt_ignored": 1,
+   "n_gt": 506,
+   "n_pred": 5151,
+   "n_gt:hanja": 130,
+   "n_gt:old_hangul": 85,
+   "n_gt:hangul": 291,
+   "bag_n_gt": 506,
+   "bag_n_pred": 5151,
+   "bag_tp": 114,
+   "bag_tp:hanja": 114,
+   "bag_n_gt:hanja": 130,
+   "bag_tp:old_hangul": 0,
+   "bag_n_gt:old_hangul": 85,
+   "bag_tp:hangul": 0,
+   "bag_n_gt:hangul": 291,
+   "bag_n_pred:hanja": 5151,
+   "bag_tp_pred:hanja": 114,
+   "bag_tpv@unihan": 3,
+   "bag_tpv@unihan:hanja": 3,
+   "seq_edit": 5124,
+   "seq_n_gt": 506
+  },
+  "K4-6864_001_紅樓夢_홍루몽(54)_(1)_0008": {
+   "gt_ignored": 2,
+   "n_gt": 455,
+   "n_pred": 4066,
+   "n_gt:hanja": 115,
+   "n_gt:hangul": 272,
+   "n_gt:old_hangul": 68,
+   "bag_n_gt": 455,
+   "bag_n_pred": 4066,
+   "bag_tp": 166,
+   "bag_tp:hanja": 107,
+   "bag_n_gt:hanja": 115,
+   "bag_tp:hangul": 59,
+   "bag_n_gt:hangul": 272,
+   "bag_tp:old_hangul": 0,
+   "bag_n_gt:old_hangul": 68,
+   "bag_n_pred:hanja": 135,
+   "bag_tp_pred:hanja": 107,
+   "bag_n_pred:hangul": 3931,
+   "bag_tp_pred:hangul": 59,
+   "bag_tpv@unihan": 1,
+   "bag_tpv@unihan:hanja": 1,
+   "seq_edit": 3928,
+   "seq_n_gt": 455
+  },
+  "K4-6864_001_紅樓夢_홍루몽(54)_(1)_0009": {
+   "gt_ignored": 0,
+   "n_gt": 424,
+   "n_pred": 5986,
+   "n_gt:hanja": 107,
+   "n_gt:hangul": 248,
+   "n_gt:old_hangul": 69,
+   "bag_n_gt": 424,
+   "bag_n_pred": 5986,
+   "bag_tp": 146,
+   "bag_tp:hanja": 89,
+   "bag_n_gt:hanja": 107,
+   "bag_tp:hangul": 57,
+   "bag_n_gt:hangul": 248,
+   "bag_tp:old_hangul": 0,
+   "bag_n_gt:old_hangul": 69,
+   "bag_n_pred:hangul": 5889,
+   "bag_tp_pred:hangul": 57,
+   "bag_n_pred:hanja": 97,
+   "bag_tp_pred:hanja": 89,
+   "seq_edit": 5863,
+   "seq_n_gt": 424
+  },
+  "K4-6864_001_紅樓夢_홍루몽(54)_(1)_0010": {
+   "gt_ignored": 1,
+   "n_gt": 500,
+   "n_pred": 5977,
+   "n_gt:hanja": 122,
+   "n_gt:hangul": 300,
+   "n_gt:old_hangul": 78,
+   "bag_n_gt": 500,
+   "bag_n_pred": 5977,
+   "bag_tp": 170,
+   "bag_tp:hanja": 106,
+   "bag_n_gt:hanja": 122,
+   "bag_tp:hangul": 64,
+   "bag_n_gt:hangul": 300,
+   "bag_tp:old_hangul": 0,
+   "bag_n_gt:old_hangul": 78,
+   "bag_n_pred:hanja": 123,
+   "bag_tp_pred:hanja": 106,
+   "bag_n_pred:hangul": 5854,
+   "bag_tp_pred:hangul": 64,
+   "bag_tpv@unihan": 3,
+   "bag_tpv@unihan:hanja": 3,
+   "seq_edit": 5834,
+   "seq_n_gt": 500
+  },
+  "K4-6864_001_紅樓夢_홍루몽(54)_(1)_0011": {
+   "gt_ignored": 0,
+   "n_gt": 498,
+   "n_pred": 5980,
+   "n_gt:hanja": 116,
+   "n_gt:hangul": 297,
+   "n_gt:old_hangul": 85,
+   "bag_n_gt": 498,
+   "bag_n_pred": 5980,
+   "bag_tp": 159,
+   "bag_tp:hanja": 99,
+   "bag_n_gt:hanja": 116,
+   "bag_tp:hangul": 60,
+   "bag_n_gt:hangul": 297,
+   "bag_tp:old_hangul": 0,
+   "bag_n_gt:old_hangul": 85,
+   "bag_n_pred:hanja": 113,
+   "bag_tp_pred:hanja": 99,
+   "bag_n_pred:hangul": 5866,
+   "bag_tp_pred:hangul": 60,
+   "bag_n_pred:other": 1,
+   "bag_tp_pred:other": 0,
+   "bag_tpv@unihan": 1,
+   "bag_tpv@unihan:hanja": 1,
+   "seq_edit": 5850,
+   "seq_n_gt": 498
+  },
+  "K4-6864_001_紅樓夢_홍루몽(54)_(1)_0012": {
+   "gt_ignored": 2,
+   "n_gt": 494,
+   "n_pred": 5338,
+   "n_gt:hanja": 124,
+   "n_gt:hangul": 292,
+   "n_gt:old_hangul": 78,
+   "bag_n_gt": 494,
+   "bag_n_pred": 5338,
+   "bag_tp": 47,
+   "bag_tp:hanja": 47,
+   "bag_n_gt:hanja": 124,
+   "bag_tp:hangul": 0,
+   "bag_n_gt:hangul": 292,
+   "bag_tp:old_hangul": 0,
+   "bag_n_gt:old_hangul": 78,
+   "bag_n_pred:hanja": 5338,
+   "bag_tp_pred:hanja": 47,
+   "seq_edit": 5329,
+   "seq_n_gt": 494
+  }
+ },
+ "ci": {
+  "bag_precision": {
+   "micro": [
+    0.02032310255655645,
+    0.03482310060724426
+   ],
+   "macro_volume": [
+    0.02032310255655645,
+    0.03482310060724426
+   ]
+  },
+  "bag_recall": {
+   "micro": [
+    0.22191004598563965,
+    0.3390329280393213
+   ],
+   "macro_volume": [
+    0.22191004598563965,
+    0.3390329280393213
+   ]
+  },
+  "bag_f1": {
+   "micro": [
+    0.03728779299106066,
+    0.0629129206555736
+   ],
+   "macro_volume": [
+    0.03728779299106066,
+    0.0629129206555736
+   ]
+  },
+  "cer_seq": {
+   "micro": [
+    8.875421211193538,
+    11.588836942142699
+   ],
+   "macro_volume": [
+    8.875421211193538,
+    11.588836942142699
+   ]
+  },
+  "bag_recall:hanja": {
+   "micro": [
+    0.7018837018837019,
+    0.8975180805801666
+   ],
+   "macro_volume": [
+    0.7018837018837019,
+    0.8975180805801666
+   ]
+  },
+  "bag_precision:hanja": {
+   "micro": [
+    0.024121346435044957,
+    0.16426671885035318
+   ],
+   "macro_volume": [
+    0.024121346435044957,
+    0.16426671885035318
+   ]
+  },
+  "bag_recall:hangul": {
+   "micro": [
+    0.0626947855343317,
+    0.20108986411697924
+   ],
+   "macro_volume": [
+    0.0626947855343317,
+    0.20108986411697924
+   ]
+  },
+  "bag_precision:hangul": {
+   "micro": [
+    0.010441972467288924,
+    0.02639179364605119
+   ],
+   "macro_volume": [
+    0.010441972467288924,
+    0.02639179364605119
+   ]
+  },
+  "bag_recall:old_hangul": {
+   "micro": [
+    0.0,
+    0.0
+   ],
+   "macro_volume": [
+    0.0,
+    0.0
+   ]
+  },
+  "bag_precision:other": {
+   "micro": [
+    0.0,
+    0.0
+   ],
+   "macro_volume": [
+    0.0,
+    0.0
+   ]
+  },
+  "bag_precision@unihan": {
+   "micro": [
+    0.020553581447540676,
+    0.03512885633500395
+   ],
+   "macro_volume": [
+    0.020553581447540676,
+    0.03512885633500395
+   ]
+  },
+  "bag_recall@unihan": {
+   "micro": [
+    0.22427689718772686,
+    0.34224152215757436
+   ],
+   "macro_volume": [
+    0.22427689718772686,
+    0.34224152215757436
+   ]
+  },
+  "bag_f1@unihan": {
+   "micro": [
+    0.037696742294198844,
+    0.06351110795376509
+   ],
+   "macro_volume": [
+    0.037696742294198844,
+    0.06351110795376509
+   ]
+  },
+  "bag_recall@unihan:hanja": {
+   "micro": [
+    0.7091503267973857,
+    0.9114848700375017
+   ],
+   "macro_volume": [
+    0.7091503267973857,
+    0.9114848700375017
+   ]
+  },
+  "bag_recall@unihan:hangul": {
+   "micro": [
+    0.0626947855343317,
+    0.20108986411697924
+   ],
+   "macro_volume": [
+    0.0626947855343317,
+    0.20108986411697924
+   ]
+  },
+  "bag_recall@unihan:old_hangul": {
+   "micro": [
+    0.0,
+    0.0
+   ],
+   "macro_volume": [
+    0.0,
+    0.0
+   ]
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "image": "K4-6864_006_紅樓夢_홍루몽(49)_0004.jpg",
+ "key": "K4-6864_006_紅樓夢_홍루몽(49)_0004",
+ "width": 7159,
+ "height": 2236,
+ "render_width": 4352,
+ "scale": 0.6079061321413606,
+ "config": "Qwen3-VL-8B-Instruct",
+ "text": "丫鬟不在旁時\n另取出一件中衣\nking jyu chu i jan jung i\n與寶玉換上\n위 박 위 흰 상\n寶玉含羞\n박 위 흐는 쇳\n央道好姐姐千萬\n방 각 학 져 져 천 완\n別告訴別人\n삐 잔 소 베 인\n襲人含着\n시 인 혼 쇳\n笑問道你夢見什麼故事了\n삿 문 래 나 명 잔 시 마 구 스 래\n是那裡流出來的那些曠東\n스 나 리 릭 츠 츠 래 다 나 셰 장 등\n西寶玉道一言難盡\n시 박 위 래 이 얀 난 진\n便把夢中之事細說與襲人\n별 바 명 중 즈 스 시 쥬 위 시 인\n知了說至警幻所授\n지 래 쥬 즈 정 환 소 수\n雲雨之情着的襲人\n윤 위 즈 칭 쇳 더 시 인\n掩面伏身\n언 면 부 신\n而笑寶玉赤素喜襲人\n열 쇳 박 위 위 수 시 시 인\n柔媚姣俏\n우 메 잔 챠",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5810,
+  "total_tokens": 6108,
+  "completion_tokens": 298,
+  "prompt_tokens_details": null
+ },
+ "error": null
+}

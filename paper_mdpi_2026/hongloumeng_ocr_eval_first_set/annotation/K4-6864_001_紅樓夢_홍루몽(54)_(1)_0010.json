@@ -1,0 +1,6520 @@
+{
+    "info": {
+        "width": 6950,
+        "height": 6100
+    },
+    "labels": [
+        {
+            "id": "b570c5d5-8f11-4380-9605-6fac1f23243c",
+            "index": "1",
+            "comment": "只",
+            "mark": {
+                "x": 6313.071725174201,
+                "y": 451.69284228939983,
+                "width": 108.05201325354271,
+                "height": 104.50932429441016,
+                "type": "RECT"
+            },
+            "code": "53ea"
+        },
+        {
+            "id": "af0d6e97-3c9d-4482-a853-13519f19fa36",
+            "index": "2",
+            "comment": "不",
+            "code": "不",
+            "mark": {
+                "x": 6307,
+                "y": 591,
+                "width": 112,
+                "height": 127,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "2126fe41-8943-4059-984c-6bfa7d3df7ce",
+            "index": "3",
+            "comment": "過",
+            "code": "過",
+            "mark": {
+                "x": 6297,
+                "y": 758,
+                "width": 129,
+                "height": 125,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "a4b2b462-c343-4526-bd3e-bf2b268a0216",
+            "index": "4",
+            "comment": "幾",
+            "mark": {
+                "x": 6314.843069653767,
+                "y": 905.157029058366,
+                "width": 115.1373911718078,
+                "height": 170.0490700383623,
+                "type": "RECT"
+            },
+            "code": "5e7e"
+        },
+        {
+            "id": "2537dbc9-e2f7-4c8b-a159-fd437b1c44e2",
+            "index": "5",
+            "comment": "個",
+            "code": "500b",
+            "mark": {
+                "x": 6304.215002776369,
+                "y": 1105,
+                "width": 106.78499722363085,
+                "height": 111.91365746203019,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "199b9e4f-ca45-4ae4-bf96-fd89dc4f4c48",
+            "index": "6",
+            "comment": "異",
+            "code": "異",
+            "mark": {
+                "x": 6295,
+                "y": 1252,
+                "width": 117,
+                "height": 115,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "a79c88c4-cf97-459f-a9d8-89bcaec29a3b",
+            "index": "7",
+            "comment": "樣",
+            "code": "樣",
+            "mark": {
+                "x": 6293,
+                "y": 1408,
+                "width": 113,
+                "height": 131,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "03064cd7-5449-4d29-a840-a5347fa392b1",
+            "index": "8",
+            "comment": "女",
+            "code": "5973",
+            "mark": {
+                "x": 6301,
+                "y": 1582,
+                "width": 104.18163811164686,
+                "height": 84.83515527186387,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "a4103f37-054e-4535-be08-2763da606fd0",
+            "index": "9",
+            "comment": "子",
+            "code": "子",
+            "mark": {
+                "x": 6309,
+                "y": 1686,
+                "width": 79,
+                "height": 97,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "1ff11ea0-4cc8-4ff0-aec1-29d7ce6a51de",
+            "index": "10",
+            "comment": "或",
+            "code": "或",
+            "mark": {
+                "x": 6290,
+                "y": 1816,
+                "width": 129,
+                "height": 125,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "ec35a5f5-f1e9-404d-bc38-34b86abd693b",
+            "index": "11",
+            "comment": "情",
+            "code": "60c5",
+            "mark": {
+                "x": 6298.90096933767,
+                "y": 1957.3356499207327,
+                "width": 108.05201325354301,
+                "height": 123.99411356963924,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "7ad67bbf-cfa6-4492-93ac-402146a5fd15",
+            "index": "12",
+            "comment": "즈",
+            "code": "즈",
+            "mark": {
+                "x": 6158,
+                "y": 470,
+                "width": 120,
+                "height": 110,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "5d54e53c-e5ac-4ad8-af5f-940685af1420",
+            "index": "13",
+            "comment": "부",
+            "code": "부",
+            "mark": {
+                "x": 6125,
+                "y": 595,
+                "width": 142,
+                "height": 162,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "8c0b55ec-b47f-48fa-a481-1775e91d04d1",
+            "index": "14",
+            "comment": "궈",
+            "code": "궈",
+            "mark": {
+                "x": 6135,
+                "y": 778,
+                "width": 126,
+                "height": 144,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "e5923b66-af28-455e-874d-8d5104e7cf52",
+            "index": "15",
+            "comment": "지",
+            "code": "지",
+            "mark": {
+                "x": 6134,
+                "y": 929,
+                "width": 122,
+                "height": 150,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "6cf9f314-6627-4146-91ed-293c0f75713c",
+            "index": "16",
+            "comment": "거",
+            "code": "거",
+            "mark": {
+                "x": 6129,
+                "y": 1089,
+                "width": 121,
+                "height": 133,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "e1fb3b30-727f-442f-9d3e-e32e22754bbc",
+            "index": "17",
+            "comment": "이",
+            "code": "이",
+            "mark": {
+                "x": 6139,
+                "y": 1237,
+                "width": 113,
+                "height": 138,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "9a9b9fce-c37d-43f6-9cf9-c2389287f6d9",
+            "index": "18",
+            "comment": "양",
+            "code": "양",
+            "mark": {
+                "x": 6133,
+                "y": 1385,
+                "width": 131,
+                "height": 149,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "c2ebaafe-4587-4db6-86f7-2a68682a5591",
+            "index": "19",
+            "comment": "뤼",
+            "code": "뤼",
+            "mark": {
+                "x": 6134,
+                "y": 1548,
+                "width": 114,
+                "height": 124,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "55d85f9e-281e-4bc6-beab-446d25516f8e",
+            "index": "20",
+            "comment": "즈",
+            "code": "즈",
+            "mark": {
+                "x": 6134,
+                "y": 1686,
+                "width": 118,
+                "height": 98,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "10e7ed04-9c11-4b07-aa30-2a9ab79db1a9",
+            "index": "21",
+            "comment": "후",
+            "code": "후",
+            "mark": {
+                "x": 6138,
+                "y": 1791,
+                "width": 115,
+                "height": 126,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d3c9ad07-71ea-4556-b266-d992c3698a2f",
+            "index": "22",
+            "comment": "칭",
+            "code": "칭",
+            "mark": {
+                "x": 6131,
+                "y": 1925,
+                "width": 121,
+                "height": 151,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "7054cdc0-135c-45e2-b49b-e050d00438c3",
+            "index": "23",
+            "comment": "或",
+            "code": "或",
+            "mark": {
+                "x": 5968,
+                "y": 486,
+                "width": 118,
+                "height": 142,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "8c3e6cbe-731f-497b-aafd-8bcf5a2d5abe",
+            "index": "24",
+            "comment": "癡",
+            "code": "癡",
+            "mark": {
+                "x": 5968,
+                "y": 673,
+                "width": 117,
+                "height": 143,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "071f654c-539c-49da-974d-48da607a3b6a",
+            "index": "25",
+            "comment": "或",
+            "code": "或",
+            "mark": {
+                "x": 5971,
+                "y": 865,
+                "width": 128,
+                "height": 144,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "dfa69324-c44c-4f16-93c2-f934b17d1fce",
+            "index": "26",
+            "comment": "小",
+            "code": "小",
+            "mark": {
+                "x": 5980,
+                "y": 1051,
+                "width": 105,
+                "height": 118,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "56687dcb-8491-44db-9464-7e924878d219",
+            "index": "27",
+            "comment": "才",
+            "code": "624d",
+            "mark": {
+                "x": 5981,
+                "y": 1248.797858094223,
+                "width": 89.3975314736208,
+                "height": 139.2021419057769,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "b7102167-c4a9-4532-86e7-c71eb9a8e773",
+            "index": "28",
+            "comment": "微",
+            "code": "5fae",
+            "mark": {
+                "x": 5949,
+                "y": 1481,
+                "width": 117,
+                "height": 134,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d715c22c-7f17-4a3d-89ec-883a1325c36d",
+            "index": "29",
+            "comment": "후",
+            "code": "후",
+            "mark": {
+                "x": 5814,
+                "y": 478,
+                "width": 135,
+                "height": 199,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "f7b8abab-e510-4760-a739-d900d409b7bd",
+            "index": "30",
+            "comment": "지",
+            "code": "지",
+            "mark": {
+                "x": 5818,
+                "y": 702,
+                "width": 126,
+                "height": 138,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "267c34e0-6d98-49aa-80be-568d2d36142f",
+            "index": "31",
+            "comment": "후",
+            "code": "후",
+            "mark": {
+                "x": 5831,
+                "y": 861,
+                "width": 110,
+                "height": 170,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "065095b9-64b8-46d2-9239-5ca48347a657",
+            "index": "32",
+            "comment": "ᄲᅸ",
+            "code": "11321178",
+            "mark": {
+                "x": 5811,
+                "y": 1060,
+                "width": 145,
+                "height": 136,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "04ce81e9-b39a-4579-aae4-a064f236f2af",
+            "index": "33",
+            "comment": "ᄎᆡ",
+            "code": "ᄎᆡ",
+            "mark": {
+                "x": 5814,
+                "y": 1255,
+                "width": 118,
+                "height": 176,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "e3d2563f-9549-41bb-9765-84a3324c885a",
+            "index": "34",
+            "comment": "위",
+            "code": "위",
+            "mark": {
+                "x": 5809,
+                "y": 1477,
+                "width": 117,
+                "height": 167,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "6231ae52-2751-480c-b6e6-a836e5681d3a",
+            "index": "35",
+            "comment": "善",
+            "code": "5584",
+            "mark": {
+                "x": 5634.646789500317,
+                "y": 508.37586563552065,
+                "width": 91.35321049968297,
+                "height": 116.85278988491302,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "dcae0d9c-e54d-44d5-9ef3-50efb5fd0182",
+            "index": "36",
+            "comment": "我",
+            "code": "我",
+            "mark": {
+                "x": 5621,
+                "y": 679,
+                "width": 120,
+                "height": 147,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "b220280b-14ed-433f-b2e0-69442f468689",
+            "index": "37",
+            "comment": "縱",
+            "code": "7e31",
+            "mark": {
+                "x": 5615,
+                "y": 873,
+                "width": 121,
+                "height": 121,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "4dfc272e-0b6d-48d1-b736-0a5c8ad5bbac",
+            "index": "38",
+            "comment": "然",
+            "code": "然",
+            "mark": {
+                "x": 5609,
+                "y": 1050,
+                "width": 128,
+                "height": 134,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "006512c4-5522-4838-b144-1b06e982f34f",
+            "index": "39",
+            "comment": "抄",
+            "code": "抄",
+            "mark": {
+                "x": 5620,
+                "y": 1265,
+                "width": 109,
+                "height": 126,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "393930ae-b710-49f4-b49d-62da97c7a2b0",
+            "index": "40",
+            "comment": "去",
+            "code": "去",
+            "mark": {
+                "x": 5631,
+                "y": 1464,
+                "width": 73,
+                "height": 112,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "26348fe4-9b2f-4960-8773-b75a0724de24",
+            "index": "41",
+            "comment": "也",
+            "code": "也",
+            "mark": {
+                "x": 5615,
+                "y": 1661,
+                "width": 131,
+                "height": 122,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "6d5abdfc-23a4-4107-a49f-1e3cc80f0ad1",
+            "index": "42",
+            "comment": "션",
+            "code": "션",
+            "mark": {
+                "x": 5462,
+                "y": 478,
+                "width": 129,
+                "height": 179,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "7908ae3f-933b-439d-bad5-c1091311f3e8",
+            "index": "43",
+            "comment": "워",
+            "code": "워",
+            "mark": {
+                "x": 5468,
+                "y": 691,
+                "width": 120,
+                "height": 163,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "226047a2-a993-40a4-99b9-3b8d89093606",
+            "index": "44",
+            "comment": "중",
+            "code": "중",
+            "mark": {
+                "x": 5475,
+                "y": 877,
+                "width": 107,
+                "height": 165,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "b8149a4a-88f5-4070-83d0-42621c44eaf4",
+            "index": "45",
+            "comment": "연",
+            "code": "연",
+            "mark": {
+                "x": 5467,
+                "y": 1089,
+                "width": 117,
+                "height": 145,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "2ff20a5b-050e-4b34-8c83-ec1a7edfc920",
+            "index": "46",
+            "comment": "ᄎᅶ",
+            "code": "110e1176",
+            "mark": {
+                "x": 5464,
+                "y": 1274,
+                "width": 151,
+                "height": 163,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "cd426e56-f58f-492a-9324-83f18509ee26",
+            "index": "47",
+            "comment": "취",
+            "code": "취",
+            "mark": {
+                "x": 5465,
+                "y": 1478,
+                "width": 121,
+                "height": 161,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "5e15b721-48a4-4cfe-8be7-119a62264684",
+            "index": "48",
+            "comment": "며",
+            "code": "며",
+            "mark": {
+                "x": 5464,
+                "y": 1659,
+                "width": 126,
+                "height": 165,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "fe6481f7-a05b-482d-ba9d-a2cfc8bd006d",
+            "index": "49",
+            "comment": "算",
+            "code": "7b97",
+            "mark": {
+                "x": 5252.036381914002,
+                "y": 490.6624208398579,
+                "width": 99.96361808599795,
+                "height": 135.33757916014213,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d876b8ed-ef43-451f-8517-a82496c12a60",
+            "index": "50",
+            "comment": "不",
+            "code": "不",
+            "mark": {
+                "x": 5237,
+                "y": 694,
+                "width": 127,
+                "height": 130,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "10c68d4e-cbbf-42ac-8a7d-f173d9775684",
+            "index": "51",
+            "comment": "得",
+            "code": "得",
+            "mark": {
+                "x": 5235,
+                "y": 868,
+                "width": 119,
+                "height": 147,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "056d2fcf-4637-43ec-b082-deff3503289f",
+            "index": "52",
+            "comment": "一",
+            "mark": {
+                "x": 5244.951003995737,
+                "y": 1087.6055104536922,
+                "width": 113.36604669224154,
+                "height": 54.911678866554496,
+                "type": "RECT"
+            },
+            "code": "4e00"
+        },
+        {
+            "id": "f30a2e74-f725-43b2-b239-a8d7a5f11563",
+            "index": "53",
+            "comment": "種",
+            "code": "種",
+            "mark": {
+                "x": 5221,
+                "y": 1240,
+                "width": 124,
+                "height": 128,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "9771d033-39cc-48d0-ae49-c177216bfec8",
+            "index": "54",
+            "comment": "奇",
+            "code": "5947",
+            "mark": {
+                "x": 5233,
+                "y": 1423,
+                "width": 95,
+                "height": 153,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "2c03783e-30ca-46f8-a431-44a8d7bc8a8b",
+            "index": "55",
+            "comment": "書",
+            "code": "66f8",
+            "mark": {
+                "x": 5233,
+                "y": 1620,
+                "width": 89,
+                "height": 143,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "8e6da685-484b-47f0-9b52-39ca5744ea6b",
+            "index": "56",
+            "comment": "ᄲᅪᆫ",
+            "code": "1132116a11ab",
+            "mark": {
+                "x": 5048,
+                "y": 478,
+                "width": 174,
+                "height": 174,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "4610d100-be89-4ca0-bb19-259355a53f77",
+            "index": "57",
+            "comment": "부",
+            "code": "부",
+            "mark": {
+                "x": 5077,
+                "y": 683,
+                "width": 116,
+                "height": 151,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "decb7ac8-f03f-42a1-bbda-4ef672e2e81b",
+            "index": "58",
+            "comment": "더",
+            "code": "더",
+            "mark": {
+                "x": 5076,
+                "y": 871,
+                "width": 121,
+                "height": 153,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "159bbacb-a575-4e17-8559-95586f0bec87",
+            "index": "59",
+            "comment": "이",
+            "code": "이",
+            "mark": {
+                "x": 5079,
+                "y": 1074,
+                "width": 119,
+                "height": 156,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "c412983a-4ede-4fd7-a5ec-fabf09de9b42",
+            "index": "60",
+            "comment": "중",
+            "code": "중",
+            "mark": {
+                "x": 5080,
+                "y": 1270,
+                "width": 110,
+                "height": 155,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "6a4afcd4-0ac2-4c5c-b65e-63aba45988b8",
+            "index": "61",
+            "comment": "치",
+            "code": "치",
+            "mark": {
+                "x": 5079,
+                "y": 1476,
+                "width": 118,
+                "height": 158,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "5b47e27d-a129-4f85-bdf0-22e0bb16ee1b",
+            "index": "62",
+            "comment": "수",
+            "code": "수",
+            "mark": {
+                "x": 5063,
+                "y": 1657,
+                "width": 142,
+                "height": 161,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "252dedea-4e67-4e88-a0d7-e72082542f9c",
+            "index": "63",
+            "comment": "石",
+            "code": "石",
+            "mark": {
+                "x": 4875,
+                "y": 495,
+                "width": 105,
+                "height": 121,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "5f9b7554-72e4-4e26-b45b-32bf7bf42b3b",
+            "index": "64",
+            "comment": "頭",
+            "code": "982d",
+            "mark": {
+                "x": 4860.569251929855,
+                "y": 658.940146398654,
+                "width": 124.43074807014455,
+                "height": 125.05985360134605,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "541cf4b8-de97-4461-887b-7fa5305fd625",
+            "index": "65",
+            "comment": "果",
+            "code": "果",
+            "mark": {
+                "x": 4866,
+                "y": 855,
+                "width": 128,
+                "height": 132,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "93af9d77-c9fa-46bb-9794-6fa636008824",
+            "index": "66",
+            "comment": "然",
+            "code": "然",
+            "mark": {
+                "x": 4865,
+                "y": 1050,
+                "width": 138,
+                "height": 138,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "380823ad-483c-407b-b7ea-953094155261",
+            "index": "67",
+            "comment": "答",
+            "code": "答",
+            "mark": {
+                "x": 4874,
+                "y": 1255,
+                "width": 124,
+                "height": 128,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "579fd95d-0348-4b62-b513-4e420b2228d1",
+            "index": "68",
+            "comment": "道",
+            "code": "9053",
+            "mark": {
+                "x": 4881,
+                "y": 1447,
+                "width": 115,
+                "height": 138,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "cc4c1429-f957-41ca-9478-e646f875a837",
+            "index": "69",
+            "comment": "我",
+            "code": "我",
+            "mark": {
+                "x": 4871,
+                "y": 1646,
+                "width": 133,
+                "height": 148,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "bdc18f31-29ed-4c5c-96cc-3cdfc6db1c90",
+            "index": "70",
+            "comment": "시",
+            "code": "시",
+            "mark": {
+                "x": 4708,
+                "y": 474,
+                "width": 138,
+                "height": 171,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "1cbee8fc-9c60-4b28-bd9d-7ed205526afa",
+            "index": "71",
+            "comment": "ᄐᆕ",
+            "code": "ᄐᆕ",
+            "mark": {
+                "x": 4720,
+                "y": 676,
+                "width": 134,
+                "height": 180,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "9f96668c-2259-4ff5-99ba-f4520071bb66",
+            "index": "72",
+            "comment": "궈",
+            "code": "궈",
+            "mark": {
+                "x": 4722,
+                "y": 896,
+                "width": 114,
+                "height": 141,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d9f19c7d-f4f3-4732-8aad-df51b1e8666c",
+            "index": "73",
+            "comment": "연",
+            "code": "연",
+            "mark": {
+                "x": 4725,
+                "y": 1078,
+                "width": 117,
+                "height": 160,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "573842a4-faa9-4f32-988a-6d209de351f8",
+            "index": "74",
+            "comment": "다",
+            "code": "다",
+            "mark": {
+                "x": 4731,
+                "y": 1270,
+                "width": 126,
+                "height": 154,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "8dac2e6c-f5f3-43c4-bcf7-4801a5de05e3",
+            "index": "75",
+            "comment": "ᄃᅶ",
+            "code": "ᄃᅶ",
+            "mark": {
+                "x": 4728,
+                "y": 1445,
+                "width": 136,
+                "height": 155,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "689b4c18-d890-4dbc-9b1d-89c00039b01e",
+            "index": "76",
+            "comment": "워",
+            "code": "워",
+            "mark": {
+                "x": 4721,
+                "y": 1648,
+                "width": 128,
+                "height": 180,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "8523a300-7470-4f71-b6c6-834f795a81a6",
+            "index": "77",
+            "comment": "師",
+            "code": "師",
+            "mark": {
+                "x": 4499,
+                "y": 495,
+                "width": 116,
+                "height": 132,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "4acd3a37-ea0f-4595-9672-aa5ff1f2c898",
+            "index": "78",
+            "comment": "何",
+            "code": "何",
+            "mark": {
+                "x": 4504,
+                "y": 699,
+                "width": 109,
+                "height": 118,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "79798443-f436-4f24-9952-9bcc064f1842",
+            "index": "79",
+            "comment": "必",
+            "code": "必",
+            "mark": {
+                "x": 4500,
+                "y": 891,
+                "width": 119,
+                "height": 120,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "64e3286b-b852-446b-9a1e-7993debf1e90",
+            "index": "80",
+            "comment": "太",
+            "code": "太",
+            "mark": {
+                "x": 4500,
+                "y": 1087,
+                "width": 134,
+                "height": 137,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "03c399c3-7142-4c1f-8efd-2bd40ee1b1fa",
+            "index": "81",
+            "comment": "癡",
+            "code": "癡",
+            "mark": {
+                "x": 4483,
+                "y": 1284,
+                "width": 134,
+                "height": 147,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "e626fd88-dc37-4ff8-a3f1-826e597dfe65",
+            "index": "82",
+            "comment": "我",
+            "code": "我",
+            "mark": {
+                "x": 4492,
+                "y": 1475,
+                "width": 127,
+                "height": 143,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "2ff08464-fa83-459e-b8c7-efc9ed2c84fd",
+            "index": "83",
+            "comment": "想",
+            "code": "想",
+            "mark": {
+                "x": 4496,
+                "y": 1659,
+                "width": 147,
+                "height": 151,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "5e3faf70-84b6-416f-b002-e47c829e1df1",
+            "index": "84",
+            "comment": "스",
+            "code": "스",
+            "mark": {
+                "x": 4346,
+                "y": 478,
+                "width": 130,
+                "height": 134,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "6fe56ba0-61a6-4f46-ab66-64ff649a1994",
+            "index": "85",
+            "comment": "허",
+            "code": "허",
+            "mark": {
+                "x": 4339,
+                "y": 690,
+                "width": 131,
+                "height": 175,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "80c693eb-ecb2-4f95-b71f-21f269f93e1e",
+            "index": "86",
+            "comment": "비",
+            "code": "비",
+            "mark": {
+                "x": 4337,
+                "y": 906,
+                "width": 130,
+                "height": 164,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "0333a130-4652-4adb-9bbe-eb88aa819bd1",
+            "index": "87",
+            "comment": "태",
+            "code": "태",
+            "mark": {
+                "x": 4339,
+                "y": 1106,
+                "width": 113,
+                "height": 155,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "2541bee3-bbae-44ff-ab42-21012227e21d",
+            "index": "88",
+            "comment": "지",
+            "code": "지",
+            "mark": {
+                "x": 4325,
+                "y": 1293,
+                "width": 126,
+                "height": 134,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "12aef196-aefe-4c74-a333-ce9025c8974e",
+            "index": "89",
+            "comment": "워",
+            "code": "워",
+            "mark": {
+                "x": 4332,
+                "y": 1467,
+                "width": 122,
+                "height": 166,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "01cec9b7-df01-40c4-b2cc-a596ac464217",
+            "index": "90",
+            "comment": "샹",
+            "code": "샹",
+            "mark": {
+                "x": 4317,
+                "y": 1652,
+                "width": 161,
+                "height": 174,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "c5e0538b-2a55-4425-9368-6d4dc0faa2cf",
+            "index": "91",
+            "comment": "歴",
+            "code": "歴",
+            "mark": {
+                "x": 4174,
+                "y": 469,
+                "width": 107,
+                "height": 134,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "36b9fd8d-6555-46db-988a-bfc33f0ba265",
+            "index": "92",
+            "comment": "來",
+            "code": "4f86",
+            "mark": {
+                "x": 4173,
+                "y": 635,
+                "width": 126,
+                "height": 130,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "39aca15e-076c-4888-993c-0e3ab6586898",
+            "index": "93",
+            "comment": "野",
+            "code": "野",
+            "mark": {
+                "x": 4170,
+                "y": 788,
+                "width": 110,
+                "height": 122,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "f8cba51c-3561-4384-8d51-0a7ed5240e8e",
+            "index": "94",
+            "comment": "史",
+            "code": "史",
+            "mark": {
+                "x": 4174,
+                "y": 925,
+                "width": 104,
+                "height": 112,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "589e145a-9c4f-4b7d-a3b8-9eda27e53e0b",
+            "index": "95",
+            "comment": "的",
+            "code": "的",
+            "mark": {
+                "x": 4175,
+                "y": 1046,
+                "width": 103,
+                "height": 116,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "ef9921f0-3bd8-403c-9bf3-7b1653423e3f",
+            "index": "96",
+            "comment": "朝",
+            "code": "朝",
+            "mark": {
+                "x": 4180,
+                "y": 1187,
+                "width": 81,
+                "height": 111,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "54195091-d260-4771-8ec5-ce3dd0a22c41",
+            "index": "97",
+            "comment": "代",
+            "code": "代",
+            "mark": {
+                "x": 4173,
+                "y": 1320,
+                "width": 106,
+                "height": 116,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "67166c1c-1a02-4060-b087-ba755c2b7bb7",
+            "index": "98",
+            "comment": "無",
+            "code": "無",
+            "mark": {
+                "x": 4167,
+                "y": 1454,
+                "width": 111,
+                "height": 120,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "190bb51f-962d-4e76-ad43-e34a4449c6be",
+            "index": "99",
+            "comment": "非",
+            "code": "975e",
+            "mark": {
+                "x": 4177,
+                "y": 1597,
+                "width": 97.25422919341872,
+                "height": 108.80473382232185,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "3d5dfe74-5ef2-4cbb-b20a-165bf38568ac",
+            "index": "100",
+            "comment": "假",
+            "code": "假",
+            "mark": {
+                "x": 4169,
+                "y": 1737,
+                "width": 107,
+                "height": 103,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "407e9010-ac4b-4a60-bace-b5a247579b94",
+            "index": "101",
+            "comment": "借",
+            "code": "借",
+            "mark": {
+                "x": 4181,
+                "y": 1846,
+                "width": 96,
+                "height": 107,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "6eca988e-69a5-4708-bc5a-f324aa747e3e",
+            "index": "102",
+            "comment": "漢",
+            "code": "漢",
+            "mark": {
+                "x": 4181,
+                "y": 1966,
+                "width": 88,
+                "height": 114,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "43525761-f009-49de-ac3c-0357c5606367",
+            "index": "103",
+            "comment": "리",
+            "code": "리",
+            "mark": {
+                "x": 4026,
+                "y": 464,
+                "width": 119,
+                "height": 145,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "718e645a-fd9a-4d3e-ad6c-97a04c95657b",
+            "index": "104",
+            "comment": "래",
+            "code": "래",
+            "mark": {
+                "x": 4013,
+                "y": 614,
+                "width": 135,
+                "height": 146,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "c049792b-c429-4bb4-894f-963fec765da1",
+            "index": "105",
+            "comment": "여",
+            "code": "여",
+            "mark": {
+                "x": 4021,
+                "y": 760,
+                "width": 121,
+                "height": 130,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "7b3862f0-b555-48bd-8a3a-b51880b6c787",
+            "index": "106",
+            "comment": "스",
+            "code": "스",
+            "mark": {
+                "x": 4026,
+                "y": 888,
+                "width": 120,
+                "height": 122,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "5b0cb38f-b84c-41ba-9115-ad659f90df06",
+            "index": "107",
+            "comment": "디",
+            "code": "디",
+            "mark": {
+                "x": 4016,
+                "y": 1022,
+                "width": 128,
+                "height": 152,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "a9ff631b-d284-43bf-8b69-9c1fe1741b5c",
+            "index": "108",
+            "comment": "ᄎᅸ",
+            "code": "ᄎᅸ",
+            "mark": {
+                "x": 4031,
+                "y": 1171,
+                "width": 134,
+                "height": 149,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "20dabfff-19f1-4e66-ace2-b34dc59e982e",
+            "index": "109",
+            "comment": "대",
+            "code": "대",
+            "mark": {
+                "x": 4029,
+                "y": 1335,
+                "width": 122,
+                "height": 144,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "aab5a64b-02d8-4fb7-8fbd-9f2b502b4615",
+            "index": "110",
+            "comment": "우",
+            "code": "우",
+            "mark": {
+                "x": 4036,
+                "y": 1469,
+                "width": 111,
+                "height": 137,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "defa0f23-a014-45a2-98c9-f98a67dd33c1",
+            "index": "111",
+            "comment": "ᄫᅴ",
+            "code": "ᄫᅴ",
+            "mark": {
+                "x": 4036,
+                "y": 1617,
+                "width": 119,
+                "height": 134,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "14d479a4-5cac-44a4-8a61-12cb9096b41a",
+            "index": "112",
+            "comment": "쟈",
+            "code": "쟈",
+            "mark": {
+                "x": 4014,
+                "y": 1752,
+                "width": 146,
+                "height": 110,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "954390d2-0b4f-4690-add9-052a6169925d",
+            "index": "113",
+            "comment": "졔",
+            "code": "졔",
+            "mark": {
+                "x": 4019,
+                "y": 1856,
+                "width": 130,
+                "height": 100,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "0517a3e5-98ff-40b0-ad85-96e629a4d4be",
+            "index": "114",
+            "comment": "한",
+            "code": "한",
+            "mark": {
+                "x": 4036,
+                "y": 1950,
+                "width": 135,
+                "height": 124,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "50194def-4e04-4aa2-83b7-19e72414e659",
+            "index": "115",
+            "comment": "",
+            "mark": {
+                "x": 3974.7371233021204,
+                "y": 673.8439936362812,
+                "width": 4.712195759694274,
+                "height": 2.356097879847137,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "7535b278-e6f9-4780-9d92-fc4371cae9db",
+            "index": "116",
+            "comment": "唐",
+            "code": "唐",
+            "mark": {
+                "x": 3827,
+                "y": 482,
+                "width": 110,
+                "height": 127,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "2f2c287e-93e7-458a-9fa4-54a15c334a59",
+            "index": "117",
+            "comment": "的",
+            "code": "的",
+            "mark": {
+                "x": 3832,
+                "y": 682,
+                "width": 99,
+                "height": 106,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d88259d3-b6fd-423f-9c0b-c37d19c8db2f",
+            "index": "118",
+            "comment": "名",
+            "code": "名",
+            "mark": {
+                "x": 3830,
+                "y": 892,
+                "width": 82,
+                "height": 104,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "8c1af206-89b7-4733-a8f6-b707d6127dc3",
+            "index": "119",
+            "comment": "色",
+            "code": "8272",
+            "mark": {
+                "x": 3814,
+                "y": 1091,
+                "width": 119,
+                "height": 125,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "a16dd373-f5e3-4a29-9f08-b8987e8b54ba",
+            "index": "120",
+            "comment": "莫",
+            "code": "莫",
+            "mark": {
+                "x": 3795,
+                "y": 1290,
+                "width": 121,
+                "height": 158,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "31018236-e0c9-4513-ab29-00f4d43af231",
+            "index": "121",
+            "comment": "如",
+            "code": "5982",
+            "mark": {
+                "x": 3800,
+                "y": 1516,
+                "width": 111.12861088233285,
+                "height": 110.09423224183956,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "ce4d0117-4e67-4f13-9153-ae2099a9d924",
+            "index": "122",
+            "comment": "탕",
+            "code": "탕",
+            "mark": {
+                "x": 3667,
+                "y": 489,
+                "width": 148,
+                "height": 192,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "c6054cc6-3e5e-4b37-a6ec-d5f90a8a5585",
+            "index": "123",
+            "comment": "디",
+            "code": "디",
+            "mark": {
+                "x": 3666,
+                "y": 714,
+                "width": 115,
+                "height": 167,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "6f58c0df-f474-4f3a-9163-8ef544c8151b",
+            "index": "124",
+            "comment": "밍",
+            "code": "밍",
+            "mark": {
+                "x": 3663,
+                "y": 914,
+                "width": 115,
+                "height": 143,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "feda4171-23cd-4506-b350-cd42a9f82403",
+            "index": "125",
+            "comment": "ᄉᆡ",
+            "code": "ᄉᆡ",
+            "mark": {
+                "x": 3637,
+                "y": 1107,
+                "width": 132,
+                "height": 159,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "82084570-733d-45ee-bcd5-0950af3865f2",
+            "index": "126",
+            "comment": "머",
+            "code": "머",
+            "mark": {
+                "x": 3640,
+                "y": 1287,
+                "width": 126,
+                "height": 180,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "cc6bdaa4-a96b-49b3-9454-3ac5fb4dbbef",
+            "index": "127",
+            "comment": "ᄋᆔ",
+            "code": "ᄋᆔ",
+            "mark": {
+                "x": 3633,
+                "y": 1496,
+                "width": 127,
+                "height": 193,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "3aa2fbbb-7e3d-444a-994a-047b30c89d2f",
+            "index": "128",
+            "comment": "我",
+            "code": "我",
+            "mark": {
+                "x": 3191,
+                "y": 487,
+                "width": 129,
+                "height": 148,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "cc36468f-df4a-4b4f-bd0a-c267f864d978",
+            "index": "129",
+            "comment": "這",
+            "code": "這",
+            "mark": {
+                "x": 3182,
+                "y": 642,
+                "width": 126,
+                "height": 138,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "0609df1f-e90d-46dc-8a80-078e4b39cfc0",
+            "index": "130",
+            "comment": "石",
+            "code": "石",
+            "mark": {
+                "x": 3193,
+                "y": 810,
+                "width": 97,
+                "height": 104,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "6982b486-7cd7-418c-91c7-bbab9c89956c",
+            "index": "131",
+            "comment": "頭",
+            "code": "982d",
+            "mark": {
+                "x": 3191.9627521784255,
+                "y": 941,
+                "width": 102.03724782157451,
+                "height": 107.63593190323422,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "3849475c-3d89-46f7-9686-ccc68378a403",
+            "index": "132",
+            "comment": "所",
+            "code": "所",
+            "mark": {
+                "x": 3189,
+                "y": 1088,
+                "width": 109,
+                "height": 129,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "57a23e14-381c-4792-bcaa-e947e849690a",
+            "index": "133",
+            "comment": "記",
+            "code": "記",
+            "mark": {
+                "x": 3180,
+                "y": 1252,
+                "width": 133,
+                "height": 136,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "4ef1737a-94a7-431a-b022-c8c8d4ba9e75",
+            "index": "134",
+            "comment": "不",
+            "code": "不",
+            "mark": {
+                "x": 3189,
+                "y": 1423,
+                "width": 111,
+                "height": 121,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "fa6b516f-cd76-44c9-a081-cdb0923049a3",
+            "index": "135",
+            "comment": "借",
+            "code": "借",
+            "mark": {
+                "x": 3187,
+                "y": 1575,
+                "width": 109,
+                "height": 137,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "24da1252-b9f3-45ff-806d-28ffd783fdf8",
+            "index": "136",
+            "comment": "此",
+            "code": "此",
+            "mark": {
+                "x": 3174,
+                "y": 1737,
+                "width": 120,
+                "height": 119,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "0be29d70-d3dc-4065-8be2-aea57765a9e3",
+            "index": "137",
+            "comment": "套",
+            "code": "套",
+            "mark": {
+                "x": 3185,
+                "y": 1886,
+                "width": 113,
+                "height": 140,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "b5fc6d99-0676-4f86-a4be-d5fabdd126eb",
+            "index": "138",
+            "comment": "워",
+            "code": "워",
+            "mark": {
+                "x": 3005,
+                "y": 487,
+                "width": 146,
+                "height": 168,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "b3b09cb7-f637-46f4-859e-0afdb1d4a80b",
+            "index": "139",
+            "comment": "졔",
+            "code": "졔",
+            "mark": {
+                "x": 3028,
+                "y": 652,
+                "width": 127,
+                "height": 146,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "c34639b0-1f58-4b4e-ad09-6a77af4c86a3",
+            "index": "140",
+            "comment": "시",
+            "code": "시",
+            "mark": {
+                "x": 3014,
+                "y": 794,
+                "width": 133,
+                "height": 124,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "076f7dc8-9ebb-4c73-8b68-dfbc2e6cc58b",
+            "index": "141",
+            "comment": "ᄐᆕ",
+            "code": "ᄐᆕ",
+            "mark": {
+                "x": 3044,
+                "y": 920,
+                "width": 113,
+                "height": 155,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d44159df-2f4f-4144-8c7a-53e778f43190",
+            "index": "142",
+            "comment": "소",
+            "code": "소",
+            "mark": {
+                "x": 3038,
+                "y": 1094,
+                "width": 125,
+                "height": 128,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "95543476-c22d-409f-ae57-5480cdea9687",
+            "index": "143",
+            "comment": "지",
+            "code": "지",
+            "mark": {
+                "x": 3000,
+                "y": 1234,
+                "width": 152,
+                "height": 160,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "51b82f43-17ad-416a-8e3e-9a38ee366018",
+            "index": "144",
+            "comment": "부",
+            "code": "부",
+            "mark": {
+                "x": 3010,
+                "y": 1397,
+                "width": 137,
+                "height": 165,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "dc4693dc-7245-4da5-906e-6d6e1362ac19",
+            "index": "145",
+            "comment": "졔",
+            "code": "졔",
+            "mark": {
+                "x": 3009,
+                "y": 1567,
+                "width": 142,
+                "height": 166,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "90337973-0689-4fd5-91a7-1c22ef509cd2",
+            "index": "146",
+            "comment": "츠",
+            "code": "츠",
+            "mark": {
+                "x": 3030,
+                "y": 1729,
+                "width": 129,
+                "height": 155,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d71c18f6-8a85-49b0-9f08-2a8517cc44bc",
+            "index": "147",
+            "comment": "ᄐᅶ",
+            "code": "ᄐᅶ",
+            "mark": {
+                "x": 3042,
+                "y": 1907,
+                "width": 133,
+                "height": 132,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "7b00beea-88b6-403d-a804-bab98ff91fc5",
+            "index": "148",
+            "comment": "只",
+            "code": "只",
+            "mark": {
+                "x": 2826,
+                "y": 513,
+                "width": 128,
+                "height": 104,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "04022569-4c57-4183-8a7d-86642190f76f",
+            "index": "149",
+            "comment": "按",
+            "code": "按",
+            "mark": {
+                "x": 2825,
+                "y": 671,
+                "width": 123,
+                "height": 125,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "53b0b5b6-5b45-4740-8359-16c1d6e09fb0",
+            "index": "150",
+            "comment": "自",
+            "code": "81ea",
+            "mark": {
+                "x": 2852,
+                "y": 868,
+                "width": 61,
+                "height": 128,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "f0935974-f76a-4ddf-b6e0-e2043df3b261",
+            "index": "151",
+            "comment": "己",
+            "code": "己",
+            "mark": {
+                "x": 2827,
+                "y": 1071,
+                "width": 130,
+                "height": 108,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "c011dd95-bf7e-4b26-9861-24cc22045e1e",
+            "index": "152",
+            "comment": "的",
+            "code": "的",
+            "mark": {
+                "x": 2821,
+                "y": 1260,
+                "width": 118,
+                "height": 127,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d61c08a1-eb42-4156-a582-0d012c5e4f10",
+            "index": "153",
+            "comment": "事",
+            "code": "事",
+            "mark": {
+                "x": 2831,
+                "y": 1473,
+                "width": 98,
+                "height": 131,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "065cbecd-b394-4a1d-9d73-2796aa51968a",
+            "index": "154",
+            "comment": "體",
+            "code": "體",
+            "mark": {
+                "x": 2820,
+                "y": 1693,
+                "width": 110,
+                "height": 137,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "73229812-fce2-4662-b035-1323fe3b6424",
+            "index": "155",
+            "comment": "즈",
+            "code": "즈",
+            "mark": {
+                "x": 2661,
+                "y": 515,
+                "width": 137,
+                "height": 136,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "4280e4a7-545c-49e2-af6c-126b3927d477",
+            "index": "156",
+            "comment": "안",
+            "code": "안",
+            "mark": {
+                "x": 2674,
+                "y": 692,
+                "width": 145,
+                "height": 160,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "112b0972-be54-4902-af6c-44f48191ad96",
+            "index": "157",
+            "comment": "즈",
+            "code": "즈",
+            "mark": {
+                "x": 2663,
+                "y": 904,
+                "width": 128,
+                "height": 125,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "125966ef-6f54-495a-aed3-91376f795d2b",
+            "index": "158",
+            "comment": "지",
+            "code": "지",
+            "mark": {
+                "x": 2644,
+                "y": 1089,
+                "width": 145,
+                "height": 176,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "5fe80653-4192-484e-a90c-2dea5d3561d3",
+            "index": "159",
+            "comment": "디",
+            "code": "디",
+            "mark": {
+                "x": 2664,
+                "y": 1292,
+                "width": 125,
+                "height": 181,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "377e6420-f8bc-4423-b94a-2465ec7df279",
+            "index": "160",
+            "comment": "스",
+            "code": "스",
+            "mark": {
+                "x": 2668,
+                "y": 1506,
+                "width": 132,
+                "height": 139,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "5f7dac5e-10ba-4f1e-b7b4-6dcdf8c6dd11",
+            "index": "161",
+            "comment": "티",
+            "code": "티",
+            "mark": {
+                "x": 2683,
+                "y": 1706,
+                "width": 107,
+                "height": 165,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "5852880c-8538-4979-a668-e5e5cdab975e",
+            "index": "162",
+            "comment": "情",
+            "code": "情",
+            "mark": {
+                "x": 2475,
+                "y": 496,
+                "width": 112,
+                "height": 152,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "e19624d3-345f-4abe-8726-4f8e7cb144b7",
+            "index": "163",
+            "comment": "理",
+            "code": "理",
+            "mark": {
+                "x": 2474,
+                "y": 716,
+                "width": 113,
+                "height": 111,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "f142307c-f9b6-4a92-9548-ef824dd5c9b7",
+            "index": "164",
+            "comment": "反",
+            "code": "反",
+            "mark": {
+                "x": 2477,
+                "y": 914,
+                "width": 118,
+                "height": 116,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "3718b3a7-b6b8-4eaf-b956-eb77bdf02742",
+            "index": "165",
+            "comment": "ᄯᅱ",
+            "code": "ᄯᅱ",
+            "mark": {
+                "x": 2486,
+                "y": 1095,
+                "width": 87,
+                "height": 128,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "43dcdcbb-c6e6-4b07-8993-1a75632824fe",
+            "index": "166",
+            "comment": "新",
+            "code": "65b0",
+            "mark": {
+                "x": 2479.8822713927834,
+                "y": 1305.4808814403439,
+                "width": 96.11772860721658,
+                "height": 138.51911855965614,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "325b2788-8a44-41bf-8f61-403707171555",
+            "index": "167",
+            "comment": "鮮",
+            "code": "9bae",
+            "mark": {
+                "x": 2487,
+                "y": 1508,
+                "width": 90,
+                "height": 157,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d258db3c-1022-47a2-a2e1-371ad2a832d7",
+            "index": "168",
+            "comment": "칭",
+            "code": "칭",
+            "mark": {
+                "x": 2322,
+                "y": 495,
+                "width": 134,
+                "height": 208,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "ff2e1a8b-029a-42b1-bd00-652b4d18087e",
+            "index": "169",
+            "comment": "리",
+            "code": "리",
+            "mark": {
+                "x": 2340,
+                "y": 729,
+                "width": 107,
+                "height": 158,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "254c8ae5-ccc1-49c4-bc66-801259a395be",
+            "index": "170",
+            "comment": "ᄫᅡᆫ",
+            "code": "ᄫᅡᆫ",
+            "mark": {
+                "x": 2334,
+                "y": 907,
+                "width": 147,
+                "height": 169,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "a199b7ac-9dd4-4846-ab85-fbe4aa5ed759",
+            "index": "171",
+            "comment": "ᄃᅶ",
+            "code": "ᄃᅶ",
+            "mark": {
+                "x": 2341,
+                "y": 1117,
+                "width": 143,
+                "height": 158,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "cc909869-a48a-488c-8631-b8f474587739",
+            "index": "172",
+            "comment": "신",
+            "code": "신",
+            "mark": {
+                "x": 2338,
+                "y": 1304,
+                "width": 126,
+                "height": 149,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "71cf82ac-9a01-4610-b22f-ab45b0252429",
+            "index": "173",
+            "comment": "션",
+            "code": "션",
+            "mark": {
+                "x": 2350,
+                "y": 1498,
+                "width": 110,
+                "height": 164,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "3c6b47f6-b133-4e72-ae07-ad170b5c6096",
+            "index": "174",
+            "comment": "别",
+            "code": "别",
+            "mark": {
+                "x": 2142.356097879847,
+                "y": 494,
+                "width": 114,
+                "height": 147,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "6a56b6b2-98eb-43f2-b1af-062dd4c97958",
+            "index": "175",
+            "comment": "致",
+            "code": "致",
+            "mark": {
+                "x": 2132,
+                "y": 700,
+                "width": 132,
+                "height": 141,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "6af84559-e080-41e6-89dd-11070939d85b",
+            "index": "176",
+            "comment": "況",
+            "code": "6cc1",
+            "mark": {
+                "x": 2138,
+                "y": 921,
+                "width": 119,
+                "height": 128,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "cbd69f76-1f70-4cd1-bf69-d9f154500e65",
+            "index": "177",
+            "comment": "且",
+            "code": "4e14",
+            "mark": {
+                "x": 2144,
+                "y": 1126.5750890041502,
+                "width": 93.20807769220391,
+                "height": 100.42491099584981,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "aa613773-ffed-4e4a-bd8e-2ad152c495b9",
+            "index": "178",
+            "comment": "即",
+            "code": "即",
+            "mark": {
+                "x": 2137,
+                "y": 1301,
+                "width": 114,
+                "height": 137,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "89bb68fc-5633-47b6-ac4a-2e7f36cf647a",
+            "index": "179",
+            "comment": "野",
+            "code": "野",
+            "mark": {
+                "x": 2144,
+                "y": 1501,
+                "width": 107,
+                "height": 140,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "1fda918c-0d8f-4ea4-934c-1a0a70d1183b",
+            "index": "180",
+            "comment": "史",
+            "code": "53f2",
+            "mark": {
+                "x": 2133,
+                "y": 1685,
+                "width": 112,
+                "height": 134,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "44ab9e59-6a8a-4e6b-9d7f-bfb726be6724",
+            "index": "181",
+            "comment": "中",
+            "code": "中",
+            "mark": {
+                "x": 2138,
+                "y": 1871,
+                "width": 82,
+                "height": 159,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "9d5c1904-8b66-4c7b-be0f-74ce8f75c421",
+            "index": "182",
+            "comment": "버",
+            "code": "버",
+            "mark": {
+                "x": 1968,
+                "y": 471,
+                "width": 153,
+                "height": 188,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "2264363a-b08a-4eca-95db-6a42543393ab",
+            "index": "183",
+            "comment": "지",
+            "code": "지",
+            "mark": {
+                "x": 1965,
+                "y": 697,
+                "width": 148,
+                "height": 177,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "0f1b1513-01c4-421e-86d5-ad879019ff3a",
+            "index": "184",
+            "comment": "쾅",
+            "code": "cf85",
+            "mark": {
+                "x": 1969,
+                "y": 897,
+                "width": 153,
+                "height": 180,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "e02cd48b-fd3e-4ca7-bf1f-6ed2290832d5",
+            "index": "185",
+            "comment": "츠",
+            "code": "츠",
+            "mark": {
+                "x": 1991,
+                "y": 1101,
+                "width": 123,
+                "height": 161,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "200e4d8d-5371-4165-bab5-a8d59d84d264",
+            "index": "186",
+            "comment": "나",
+            "code": "나",
+            "mark": {
+                "x": 2000,
+                "y": 1280,
+                "width": 128,
+                "height": 157,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "7d5c626e-a1f9-4708-a95a-4f33910a7f7b",
+            "index": "187",
+            "comment": "여",
+            "code": "여",
+            "mark": {
+                "x": 1981,
+                "y": 1488,
+                "width": 130,
+                "height": 179,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "a4dfb12d-d8a8-433f-914b-ddfda1a13007",
+            "index": "188",
+            "comment": "스",
+            "code": "스",
+            "mark": {
+                "x": 1987,
+                "y": 1686,
+                "width": 126,
+                "height": 144,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d8c05f44-2769-479c-b40a-ffad4079f99e",
+            "index": "189",
+            "comment": "중",
+            "code": "중",
+            "mark": {
+                "x": 1983,
+                "y": 1854,
+                "width": 125,
+                "height": 192,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "f3f4ee18-3e21-4f83-9a5e-8fd92ed3af6b",
+            "index": "190",
+            "comment": "或",
+            "code": "或",
+            "mark": {
+                "x": 1798,
+                "y": 500,
+                "width": 125,
+                "height": 148,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "e2e4e57b-4744-4b32-b7ac-47b61931b8f6",
+            "index": "191",
+            "comment": "訕",
+            "code": "8a15",
+            "mark": {
+                "x": 1793,
+                "y": 691,
+                "width": 114,
+                "height": 130,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "ca9a2b3f-04a8-4da1-bd8a-df97ffbe0101",
+            "index": "192",
+            "comment": "謗",
+            "code": "謗",
+            "mark": {
+                "x": 1792,
+                "y": 878,
+                "width": 110,
+                "height": 136,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "34ecebe4-0adb-4d3a-8f94-2bbd06a77cde",
+            "index": "193",
+            "comment": "君",
+            "code": "君",
+            "mark": {
+                "x": 1788,
+                "y": 1086,
+                "width": 107,
+                "height": 122,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d972ad3f-6c14-4efa-a69a-50e267a7ad03",
+            "index": "194",
+            "comment": "相",
+            "code": "76f8",
+            "mark": {
+                "x": 1808.5427136371657,
+                "y": 1278.9107142468497,
+                "width": 88.56722397831368,
+                "height": 123.99411356963924,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d2542f6b-2a1d-42b7-b033-11731239b28b",
+            "index": "195",
+            "comment": "或",
+            "code": "或",
+            "mark": {
+                "x": 1783,
+                "y": 1468,
+                "width": 133,
+                "height": 137,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "f9740cac-fc91-404a-bff4-589c27371c0a",
+            "index": "196",
+            "comment": "貶",
+            "code": "貶",
+            "mark": {
+                "x": 1791,
+                "y": 1678,
+                "width": 134,
+                "height": 140,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "1c22af09-75ba-4772-8b5b-5bf6d6164b70",
+            "index": "197",
+            "comment": "후",
+            "code": "후",
+            "mark": {
+                "x": 1625,
+                "y": 477,
+                "width": 137,
+                "height": 192,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "953527e2-3680-4d1a-8442-f3f5de1993db",
+            "index": "198",
+            "comment": "ᄲᅡᆫ",
+            "code": "1132116111ab",
+            "mark": {
+                "x": 1634,
+                "y": 697.3560978798471,
+                "width": 135,
+                "height": 146,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "b1561e49-b325-495a-a136-4e94d9d89046",
+            "index": "199",
+            "comment": "ᄫᅡᆼ",
+            "code": "ᄫᅡᆼ",
+            "mark": {
+                "x": 1646,
+                "y": 873,
+                "width": 136,
+                "height": 164,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "b8671a07-7771-40cc-915f-f4c448470602",
+            "index": "200",
+            "comment": "쥰",
+            "code": "쥰",
+            "mark": {
+                "x": 1645,
+                "y": 1068,
+                "width": 122,
+                "height": 173,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d7b0a861-2e83-4b05-8bbd-1d88e095119a",
+            "index": "201",
+            "comment": "상",
+            "code": "상",
+            "mark": {
+                "x": 1637,
+                "y": 1280,
+                "width": 146,
+                "height": 170,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "61d81952-75b9-49ee-b0dd-004751e3e9d6",
+            "index": "202",
+            "comment": "후",
+            "code": "후",
+            "mark": {
+                "x": 1647,
+                "y": 1479,
+                "width": 121,
+                "height": 192,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "050baf42-6c50-4b05-8150-df749ea183b3",
+            "index": "203",
+            "comment": "변",
+            "code": "변",
+            "mark": {
+                "x": 1645,
+                "y": 1696,
+                "width": 133,
+                "height": 182,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "115297a5-c628-47d3-858a-cbbd5ca8a1bc",
+            "index": "204",
+            "comment": "人",
+            "code": "人",
+            "mark": {
+                "x": 1432,
+                "y": 487,
+                "width": 142,
+                "height": 134,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "42d29b7a-bd4e-4ce1-b451-f1baf059bd60",
+            "index": "205",
+            "comment": "妻",
+            "code": "妻",
+            "mark": {
+                "x": 1433,
+                "y": 681,
+                "width": 128,
+                "height": 147,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "4882c71f-7f74-460c-915c-c718237036c0",
+            "index": "206",
+            "comment": "女",
+            "code": "女",
+            "mark": {
+                "x": 1437,
+                "y": 900,
+                "width": 128,
+                "height": 124,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "6f61aa9f-0318-4d39-9c3e-396cd6727d2b",
+            "index": "207",
+            "comment": "姦",
+            "code": "姦",
+            "mark": {
+                "x": 1443,
+                "y": 1096,
+                "width": 126,
+                "height": 134,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "1f356535-d4bc-450f-9b11-48f2fef2a8a4",
+            "index": "208",
+            "comment": "滛",
+            "code": "滛",
+            "mark": {
+                "x": 1432,
+                "y": 1286,
+                "width": 126,
+                "height": 134,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "ea3854b8-9148-441f-ab29-fd1a0e7971cd",
+            "index": "209",
+            "comment": "인",
+            "code": "인",
+            "mark": {
+                "x": 1284,
+                "y": 481,
+                "width": 130,
+                "height": 167,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "f3050f76-94cc-4325-a213-339887a24f4c",
+            "index": "210",
+            "comment": "치",
+            "code": "치",
+            "mark": {
+                "x": 1283,
+                "y": 690,
+                "width": 122,
+                "height": 182,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "bcb1d933-da6b-4e33-954b-9dcd0473ebd0",
+            "index": "211",
+            "comment": "뤼",
+            "code": "뤼",
+            "mark": {
+                "x": 1293,
+                "y": 900,
+                "width": 104,
+                "height": 163,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "86a0b886-6ad9-4b86-980f-ac408afdc97e",
+            "index": "212",
+            "comment": "쟌",
+            "code": "쟌",
+            "mark": {
+                "x": 1270,
+                "y": 1093,
+                "width": 149,
+                "height": 150,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "50d4e63c-f592-44b5-b4d1-b83453e4f71f",
+            "index": "213",
+            "comment": "인",
+            "code": "인",
+            "mark": {
+                "x": 1276,
+                "y": 1281,
+                "width": 123,
+                "height": 158,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "61b92f19-9e1f-425a-b179-6e484f8fc865",
+            "index": "214",
+            "comment": "兇",
+            "code": "兇",
+            "mark": {
+                "x": 1105,
+                "y": 498,
+                "width": 119,
+                "height": 144,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "1ca47b16-15d2-4246-bbb5-b058c0b57907",
+            "index": "215",
+            "comment": "惡",
+            "code": "惡",
+            "mark": {
+                "x": 1106,
+                "y": 670,
+                "width": 123,
+                "height": 130,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "5e1b7b47-6022-4ffe-8020-74d7d2f219c2",
+            "index": "216",
+            "comment": "不",
+            "code": "不",
+            "mark": {
+                "x": 1109,
+                "y": 825,
+                "width": 108,
+                "height": 121,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "ee225fbe-0f8a-4beb-aeec-f450603ce85a",
+            "index": "217",
+            "comment": "可",
+            "code": "可",
+            "mark": {
+                "x": 1116,
+                "y": 970,
+                "width": 80,
+                "height": 122,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d77b69a8-a6af-4f97-b4d1-6ba2b70ec55f",
+            "index": "218",
+            "comment": "胜",
+            "code": "80dc",
+            "mark": {
+                "x": 1100,
+                "y": 1116,
+                "width": 113,
+                "height": 122,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "81db5e94-d18b-4a50-83f2-d4066eaa572b",
+            "index": "219",
+            "comment": "數",
+            "code": "數",
+            "mark": {
+                "x": 1097,
+                "y": 1264,
+                "width": 132,
+                "height": 133,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "53ed25f4-3721-47c0-8410-954fa281a3f4",
+            "index": "220",
+            "comment": "更",
+            "code": "更",
+            "mark": {
+                "x": 1108,
+                "y": 1410,
+                "width": 97,
+                "height": 101,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "25faabf7-3231-417a-b3c8-47b33b73ede3",
+            "index": "221",
+            "comment": "有",
+            "code": "有",
+            "mark": {
+                "x": 1118,
+                "y": 1525,
+                "width": 79,
+                "height": 130,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "869b4ac0-21bc-4eb7-8987-0e75e2cce68c",
+            "index": "222",
+            "comment": "一",
+            "code": "一",
+            "mark": {
+                "x": 1104,
+                "y": 1673,
+                "width": 108,
+                "height": 84,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "fb37208c-0ce1-4f85-9f2e-15ed6b072639",
+            "index": "223",
+            "comment": "種",
+            "code": "7a2e",
+            "mark": {
+                "x": 1104,
+                "y": 1776,
+                "width": 104,
+                "height": 122,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "a66ce20b-0507-414a-9ad7-90549e7e4204",
+            "index": "224",
+            "comment": "風",
+            "code": "風",
+            "mark": {
+                "x": 1090,
+                "y": 1921,
+                "width": 148,
+                "height": 151,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "7b86dbab-2eaa-41a3-bfab-ba91e35777fe",
+            "index": "225",
+            "comment": "ᄲᅲᆼ",
+            "code": "1132117211bc",
+            "mark": {
+                "x": 933,
+                "y": 483,
+                "width": 153,
+                "height": 183,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "fe6de265-0772-443c-b502-530d1cddb020",
+            "index": "226",
+            "comment": "어",
+            "code": "어",
+            "mark": {
+                "x": 947,
+                "y": 683,
+                "width": 126,
+                "height": 123,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "389f2863-085d-4ced-ae79-ec00d0216931",
+            "index": "227",
+            "comment": "부",
+            "code": "부",
+            "mark": {
+                "x": 954,
+                "y": 815,
+                "width": 119,
+                "height": 145,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "782806b4-61c0-471e-ab02-2967562bdea3",
+            "index": "228",
+            "comment": "커",
+            "code": "커",
+            "mark": {
+                "x": 946,
+                "y": 967,
+                "width": 132,
+                "height": 136,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "fd571e93-41b7-421c-83d5-a3e92c7d3b2d",
+            "index": "229",
+            "comment": "승",
+            "code": "승",
+            "mark": {
+                "x": 964,
+                "y": 1108,
+                "width": 123,
+                "height": 143,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "88b2679c-5d7f-4419-b714-407cbee225d7",
+            "index": "230",
+            "comment": "수",
+            "code": "수",
+            "mark": {
+                "x": 937,
+                "y": 1260,
+                "width": 147,
+                "height": 129,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "3405fa13-2330-48c1-b94c-4603266f1328",
+            "index": "231",
+            "comment": "긍",
+            "code": "긍",
+            "mark": {
+                "x": 960,
+                "y": 1382,
+                "width": 117,
+                "height": 117,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d400bfb5-aeac-4a78-a6de-b3772c6e77b1",
+            "index": "232",
+            "comment": "ᄋᆛ",
+            "code": "ᄋᆛ",
+            "mark": {
+                "x": 954,
+                "y": 1509,
+                "width": 133,
+                "height": 136,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "85989f4c-fc64-48cf-8aa8-7ecf60e54d54",
+            "index": "233",
+            "comment": "이",
+            "code": "이",
+            "mark": {
+                "x": 957,
+                "y": 1647,
+                "width": 124,
+                "height": 111,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "4f0c82f0-47e0-4739-8dce-b07a364c0808",
+            "index": "234",
+            "comment": "중",
+            "code": "중",
+            "mark": {
+                "x": 954,
+                "y": 1762,
+                "width": 126,
+                "height": 157,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "879fac6e-4631-4db9-930c-05a6e23e0cd1",
+            "index": "235",
+            "comment": "펑",
+            "code": "펑",
+            "mark": {
+                "x": 958,
+                "y": 1926,
+                "width": 122,
+                "height": 145,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "079f329e-0a6c-4796-aecb-3daf7de45a44",
+            "index": "236",
+            "comment": "月",
+            "mark": {
+                "x": 784.7056044478594,
+                "y": 485.3483874011591,
+                "width": 106.28066877397644,
+                "height": 168.27772555879602,
+                "type": "RECT"
+            },
+            "code": "6708"
+        },
+        {
+            "id": "96026a39-d69d-4301-9bde-100e213ec02c",
+            "index": "237",
+            "comment": "筆",
+            "code": "筆",
+            "mark": {
+                "x": 792,
+                "y": 706,
+                "width": 88,
+                "height": 154,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "3b9449b9-9d6d-4b7e-92c8-2a1a6413ee4f",
+            "index": "238",
+            "comment": "墨",
+            "code": "墨",
+            "mark": {
+                "x": 786,
+                "y": 906,
+                "width": 101,
+                "height": 135,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "30dc1939-64e5-497a-8335-e6b3967e7547",
+            "index": "239",
+            "comment": "其",
+            "code": "5176",
+            "mark": {
+                "x": 789,
+                "y": 1101,
+                "width": 82,
+                "height": 124,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "ee393d96-c61c-4546-b84a-cc7313543a84",
+            "index": "240",
+            "comment": "淫",
+            "code": "6deb",
+            "mark": {
+                "x": 758,
+                "y": 1284,
+                "width": 113,
+                "height": 127,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "1843e65d-7f0d-4986-859c-9e556481db70",
+            "index": "241",
+            "comment": "穢",
+            "code": "7a62",
+            "mark": {
+                "x": 768,
+                "y": 1480,
+                "width": 137,
+                "height": 165,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "37ada8fb-d46b-4be7-b6cf-395b0afe7eec",
+            "index": "242",
+            "comment": "ᄋᆑ",
+            "code": "ᄋᆑ",
+            "mark": {
+                "x": 631,
+                "y": 493,
+                "width": 131,
+                "height": 193,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "f8abe6d4-601f-4b67-9119-8e022a8c1bc6",
+            "index": "243",
+            "comment": "비",
+            "code": "비",
+            "mark": {
+                "x": 638,
+                "y": 722,
+                "width": 111,
+                "height": 139,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "b0bcee81-bfde-4499-b8e8-e5246365e557",
+            "index": "244",
+            "comment": "머",
+            "code": "머",
+            "mark": {
+                "x": 619,
+                "y": 891,
+                "width": 136,
+                "height": 159,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "341dac54-7af2-4d69-a22b-0281a10adaba",
+            "index": "245",
+            "comment": "치",
+            "code": "치",
+            "mark": {
+                "x": 628,
+                "y": 1082,
+                "width": 109,
+                "height": 162,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "f0fafa04-d52c-43c9-900a-7d3a9a8ccb20",
+            "index": "246",
+            "comment": "인",
+            "code": "인",
+            "mark": {
+                "x": 614,
+                "y": 1292,
+                "width": 124,
+                "height": 157,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "00432d8c-1f2a-470c-a463-cf3072132c90",
+            "index": "247",
+            "comment": "ᄋᆑ",
+            "code": "ᄋᆑ",
+            "mark": {
+                "x": 616,
+                "y": 1478,
+                "width": 135,
+                "height": 180,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "4d0a7b2d-3b09-4e25-9b5f-2bd401bae363",
+            "index": "248",
+            "comment": "의",
+            "code": "의",
+            "mark": {
+                "x": 6224,
+                "y": 2243,
+                "width": 154,
+                "height": 204,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "905e93a3-6a55-4d63-b398-723066277818",
+            "index": "249",
+            "comment": "몃",
+            "code": "몃",
+            "mark": {
+                "x": 6216,
+                "y": 2442,
+                "width": 162,
+                "height": 243,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "0753eacc-c795-408c-a2b4-b41e117c245d",
+            "index": "250",
+            "comment": "ᄀᆡ",
+            "code": "ᄀᆡ",
+            "mark": {
+                "x": 6215,
+                "y": 2689,
+                "width": 164,
+                "height": 203,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "9d03c0c6-ea89-477d-bb65-9c56ad531107",
+            "index": "251",
+            "comment": "이",
+            "code": "이",
+            "mark": {
+                "x": 6233,
+                "y": 2902,
+                "width": 140,
+                "height": 156,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "c2e8d163-0061-4542-91dd-e57a8fc55abc",
+            "index": "252",
+            "comment": "샹",
+            "code": "샹",
+            "mark": {
+                "x": 6193,
+                "y": 3062,
+                "width": 235,
+                "height": 210,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "c7f6f426-206d-4048-9eb7-e09acaa05863",
+            "index": "253",
+            "comment": "ᄒᆞᆫ",
+            "code": "ᄒᆞᆫ",
+            "mark": {
+                "x": 6210,
+                "y": 3272,
+                "width": 168,
+                "height": 242,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "63c88807-ad10-45ee-84b4-dc34dfef7839",
+            "index": "254",
+            "comment": "녀",
+            "code": "녀",
+            "mark": {
+                "x": 6215,
+                "y": 3512,
+                "width": 159,
+                "height": 203,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "8beb2048-a553-4c23-94d2-0502f084f968",
+            "index": "255",
+            "comment": "ᄌᆡ",
+            "code": "ᄌᆡ",
+            "mark": {
+                "x": 6191,
+                "y": 3712,
+                "width": 183,
+                "height": 192,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "4754731f-3dd6-4ca0-aff1-6be09cb677aa",
+            "index": "256",
+            "comment": "혹",
+            "code": "혹",
+            "mark": {
+                "x": 6208,
+                "y": 3892,
+                "width": 161,
+                "height": 288,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "5c187710-5a86-4b0e-8801-b8d880935771",
+            "index": "257",
+            "comment": "ᄉᆞ",
+            "code": "ᄉᆞ",
+            "mark": {
+                "x": 6173,
+                "y": 4176,
+                "width": 196,
+                "height": 139,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "e0989da5-2424-4ad0-9d6d-5d33629be8ae",
+            "index": "258",
+            "comment": "졍",
+            "code": "졍",
+            "mark": {
+                "x": 6221,
+                "y": 4320,
+                "width": 149,
+                "height": 238,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "674d92e8-25c8-4036-bc52-dc8af99c3965",
+            "index": "259",
+            "comment": "도",
+            "code": "도",
+            "mark": {
+                "x": 6245,
+                "y": 4573,
+                "width": 122,
+                "height": 136,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "ab7b27a0-6bcf-4e9f-8fc2-80a0617534ba",
+            "index": "260",
+            "comment": "이",
+            "code": "이",
+            "mark": {
+                "x": 6225,
+                "y": 4720,
+                "width": 151,
+                "height": 177,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "a555593d-b30c-491e-bfea-af5a3fa4d3a2",
+            "index": "261",
+            "comment": "시",
+            "code": "시",
+            "mark": {
+                "x": 6161,
+                "y": 4895,
+                "width": 206,
+                "height": 172,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "6c464b5d-ee76-49b1-879b-c3d867549f4b",
+            "index": "262",
+            "comment": "며",
+            "code": "며",
+            "mark": {
+                "x": 6210,
+                "y": 5061,
+                "width": 152,
+                "height": 153,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "ac90aa71-ea7a-49d0-9058-a393663746ec",
+            "index": "263",
+            "comment": "혹",
+            "code": "혹",
+            "mark": {
+                "x": 6209,
+                "y": 5204,
+                "width": 145,
+                "height": 230,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "903ce626-faa6-49b5-8b3a-99d12175106f",
+            "index": "264",
+            "comment": "어",
+            "code": "어",
+            "mark": {
+                "x": 5885,
+                "y": 2243,
+                "width": 136,
+                "height": 165,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "b973e7e7-47b6-4676-9cd5-7de86efb4743",
+            "index": "265",
+            "comment": "리",
+            "code": "리",
+            "mark": {
+                "x": 5878,
+                "y": 2410,
+                "width": 150,
+                "height": 210,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "7c7757f0-98d7-4ff4-8fcf-c2e2e72c5d90",
+            "index": "266",
+            "comment": "셕",
+            "code": "셕",
+            "mark": {
+                "x": 5886,
+                "y": 2612,
+                "width": 151,
+                "height": 256,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "fbe6a3c2-3c0e-45fb-9ca7-5d2b36a11e4a",
+            "index": "267",
+            "comment": "기",
+            "code": "기",
+            "mark": {
+                "x": 5891,
+                "y": 2872,
+                "width": 138,
+                "height": 158,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "e7b700fe-d0a6-445d-8b17-93c0f39479c2",
+            "index": "268",
+            "comment": "도",
+            "code": "도",
+            "mark": {
+                "x": 5913,
+                "y": 3052,
+                "width": 117,
+                "height": 149,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "28feca9a-8c5b-42d5-846e-9438b098494a",
+            "index": "269",
+            "comment": "ᄒᆞ",
+            "code": "ᄒᆞ",
+            "mark": {
+                "x": 5858,
+                "y": 3212,
+                "width": 178,
+                "height": 215,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "b6589a23-a38c-4df8-a5b3-bb0445e2194a",
+            "index": "270",
+            "comment": "며",
+            "code": "며",
+            "mark": {
+                "x": 5890,
+                "y": 3432,
+                "width": 145,
+                "height": 204,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "208bab99-e085-4efe-a8c0-835d6f1daffd",
+            "index": "271",
+            "comment": "혹",
+            "code": "혹",
+            "mark": {
+                "x": 5884,
+                "y": 3620,
+                "width": 151,
+                "height": 297,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "bc4fdd8a-dc7a-43c7-a849-d1b9d576f4b8",
+            "index": "272",
+            "comment": "젹",
+            "code": "젹",
+            "mark": {
+                "x": 5876,
+                "y": 3913,
+                "width": 154,
+                "height": 242,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "336e5a0a-f30c-498a-9cf0-10d85cffbe92",
+            "index": "273",
+            "comment": "은",
+            "code": "은",
+            "mark": {
+                "x": 5867,
+                "y": 4156,
+                "width": 160,
+                "height": 191,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "a770c065-63e8-4696-aa65-31f1cccdd3cf",
+            "index": "274",
+            "comment": "ᄌᆡ",
+            "code": "ᄌᆡ",
+            "mark": {
+                "x": 5855,
+                "y": 4351,
+                "width": 176,
+                "height": 189,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "8edbe953-2166-4a63-abf7-29aeba2a358e",
+            "index": "275",
+            "comment": "죠",
+            "code": "죠",
+            "mark": {
+                "x": 5871,
+                "y": 4533,
+                "width": 164,
+                "height": 180,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "3397ace9-1524-40fd-93e2-1b077efcaa50",
+            "index": "276",
+            "comment": "와",
+            "code": "와",
+            "mark": {
+                "x": 5880,
+                "y": 4714,
+                "width": 195,
+                "height": 215,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "bef6fe6c-1a72-4908-a46c-03ed63bac4e5",
+            "index": "277",
+            "comment": "은",
+            "code": "은",
+            "mark": {
+                "x": 5866,
+                "y": 4926,
+                "width": 166,
+                "height": 185,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "7e589ff7-b53d-4943-b6fa-276e951a1ee0",
+            "index": "278",
+            "comment": "미",
+            "code": "미",
+            "mark": {
+                "x": 5902,
+                "y": 5111,
+                "width": 116,
+                "height": 128,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "459cdfae-07c3-43fd-9407-40cf205a9d21",
+            "index": "279",
+            "comment": "ᄒᆞᆫ",
+            "code": "ᄒᆞᆫ",
+            "mark": {
+                "x": 5854,
+                "y": 5224,
+                "width": 174,
+                "height": 211,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "116fe4fe-1a6b-48a2-b1ae-d6ea89d793d5",
+            "index": "280",
+            "comment": "착",
+            "code": "착",
+            "mark": {
+                "x": 5542,
+                "y": 2245,
+                "width": 190,
+                "height": 253,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "30c4fe31-1dd2-4b6c-956b-f50c858ab262",
+            "index": "281",
+            "comment": "ᄒᆞᆫ",
+            "code": "ᄒᆞᆫ",
+            "mark": {
+                "x": 5506,
+                "y": 2484,
+                "width": 187,
+                "height": 242,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "feb83b6c-a4e7-4d2a-b707-b6ab53df403f",
+            "index": "282",
+            "comment": "일",
+            "code": "일",
+            "mark": {
+                "x": 5558,
+                "y": 2725,
+                "width": 137,
+                "height": 238,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "c5bd40be-289a-43ca-9625-b7ade9be14b4",
+            "index": "283",
+            "comment": "의",
+            "code": "의",
+            "mark": {
+                "x": 5555,
+                "y": 2965,
+                "width": 148,
+                "height": 219,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "1e2fc265-a070-47c9-9496-deed32a645d8",
+            "index": "284",
+            "comment": "지",
+            "code": "지",
+            "mark": {
+                "x": 5554,
+                "y": 3189,
+                "width": 147,
+                "height": 196,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d66106cc-d9bf-404c-b154-72fcb917fc25",
+            "index": "285",
+            "comment": "나",
+            "code": "나",
+            "mark": {
+                "x": 5555,
+                "y": 3382,
+                "width": 204,
+                "height": 173,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "b511f802-4e98-482b-833a-c31a0770eef0",
+            "index": "286",
+            "comment": "지",
+            "code": "지",
+            "mark": {
+                "x": 5536,
+                "y": 3556,
+                "width": 169,
+                "height": 176,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "09e1115f-9381-4180-9e64-41ad0b5b87ab",
+            "index": "287",
+            "comment": "못",
+            "code": "못",
+            "mark": {
+                "x": 5548,
+                "y": 3734,
+                "width": 163,
+                "height": 214,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d4ad1366-fe65-4657-944b-f53d5806932d",
+            "index": "288",
+            "comment": "ᄒᆞ",
+            "code": "ᄒᆞ",
+            "mark": {
+                "x": 5532,
+                "y": 3938,
+                "width": 176,
+                "height": 230,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "4bc78a78-a25f-42c1-afb5-01611e4eeb36",
+            "index": "289",
+            "comment": "니",
+            "code": "니",
+            "mark": {
+                "x": 5562,
+                "y": 4181,
+                "width": 130,
+                "height": 196,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "9188edf5-99e6-4226-9180-3eb2d1cd82f1",
+            "index": "290",
+            "comment": "ᄂᆡ",
+            "code": "ᄂᆡ",
+            "mark": {
+                "x": 5528,
+                "y": 4368,
+                "width": 160,
+                "height": 184,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "5a3843ef-c141-4804-87c0-4f84db292325",
+            "index": "291",
+            "comment": "비",
+            "code": "비",
+            "mark": {
+                "x": 5532,
+                "y": 4553,
+                "width": 152,
+                "height": 178,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "8b5a0424-9206-460c-9063-81ad408d0917",
+            "index": "292",
+            "comment": "록",
+            "code": "록",
+            "mark": {
+                "x": 5532,
+                "y": 4729,
+                "width": 152,
+                "height": 257,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "9f90f74a-b764-4f7a-bb58-fa412251db0e",
+            "index": "293",
+            "comment": "긔",
+            "code": "긔",
+            "mark": {
+                "x": 5522,
+                "y": 4981,
+                "width": 164,
+                "height": 178,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "bf8cffb9-16dc-45f6-bdb9-dbd5eed451e6",
+            "index": "294",
+            "comment": "록",
+            "code": "록",
+            "mark": {
+                "x": 5533,
+                "y": 5156,
+                "width": 149,
+                "height": 255,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "9b6c5133-4b16-4636-8203-f8bb9320ac92",
+            "index": "295",
+            "comment": "ᄒᆞ",
+            "code": "ᄒᆞ",
+            "mark": {
+                "x": 5142,
+                "y": 2243,
+                "width": 178,
+                "height": 241,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "91615a67-cb4f-4e4b-bc0f-18c51ff34b35",
+            "index": "296",
+            "comment": "여",
+            "code": "여",
+            "mark": {
+                "x": 5171,
+                "y": 2485,
+                "width": 145,
+                "height": 209,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "92d2581e-c12a-4375-868b-de85b5f2e241",
+            "index": "297",
+            "comment": "갈",
+            "code": "갈",
+            "mark": {
+                "x": 5167,
+                "y": 2684,
+                "width": 185,
+                "height": 248,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "923c5612-d45c-4115-82d6-ec1eec32ae3c",
+            "index": "298",
+            "comment": "지",
+            "code": "지",
+            "mark": {
+                "x": 5166,
+                "y": 2938,
+                "width": 153,
+                "height": 186,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "e6f6c4cc-8781-4e98-b4d5-811fa4fc66c3",
+            "index": "299",
+            "comment": "라",
+            "code": "라",
+            "mark": {
+                "x": 5150,
+                "y": 3121,
+                "width": 204,
+                "height": 246,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "3cf1aaa9-a797-406c-9d77-874cd72ba28b",
+            "index": "300",
+            "comment": "도",
+            "code": "도",
+            "mark": {
+                "x": 5179,
+                "y": 3372,
+                "width": 152,
+                "height": 159,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d34ffed7-9d9e-4a48-b749-038eced30499",
+            "index": "301",
+            "comment": "ᄒᆞᆫ",
+            "code": "ᄒᆞᆫ",
+            "mark": {
+                "x": 5153,
+                "y": 3533,
+                "width": 173,
+                "height": 266,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "442a336d-5a18-4449-99fb-4c13b3a6c7f9",
+            "index": "302",
+            "comment": "가",
+            "code": "가",
+            "mark": {
+                "x": 5168,
+                "y": 3802,
+                "width": 191,
+                "height": 149,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "25e2c871-c087-43d0-9a3f-6cbce9c8e440",
+            "index": "303",
+            "comment": "지",
+            "code": "지",
+            "mark": {
+                "x": 5183,
+                "y": 3951,
+                "width": 147,
+                "height": 187,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "b2a382ad-9175-4dd7-80e4-bf103a50b8ec",
+            "index": "304",
+            "comment": "긔",
+            "code": "긔",
+            "mark": {
+                "x": 5177,
+                "y": 4131,
+                "width": 157,
+                "height": 201,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "13154b34-f488-4959-8d2c-d83a9a699f9d",
+            "index": "305",
+            "comment": "이",
+            "code": "이",
+            "mark": {
+                "x": 5185,
+                "y": 4329,
+                "width": 144,
+                "height": 176,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "6fdd2cb9-f6ec-4248-a243-93b14a0b6233",
+            "index": "306",
+            "comment": "ᄒᆞᆫ",
+            "code": "ᄒᆞᆫ",
+            "mark": {
+                "x": 5148,
+                "y": 4482,
+                "width": 182,
+                "height": 257,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "24d391dc-a9b9-4c29-8fc4-4bd88f28ce23",
+            "index": "307",
+            "comment": "글",
+            "code": "글",
+            "mark": {
+                "x": 5172,
+                "y": 4749,
+                "width": 158,
+                "height": 224,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "66db735f-bbfe-4be7-a590-a614230b3ca6",
+            "index": "308",
+            "comment": "이",
+            "code": "이",
+            "mark": {
+                "x": 5170,
+                "y": 4980,
+                "width": 154,
+                "height": 201,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "0a110be1-d60f-4546-b460-ba9d9d55922e",
+            "index": "309",
+            "comment": "라",
+            "code": "라",
+            "mark": {
+                "x": 5167,
+                "y": 5181,
+                "width": 222,
+                "height": 245,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "a7d3e44c-caf3-49df-8758-6e4b775b4df2",
+            "index": "310",
+            "comment": "혜",
+            "code": "혜",
+            "mark": {
+                "x": 4773,
+                "y": 2251,
+                "width": 179,
+                "height": 230,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "7aa3420e-c335-42bc-8216-f87a5419a449",
+            "index": "311",
+            "comment": "지",
+            "code": "지",
+            "mark": {
+                "x": 4799,
+                "y": 2482,
+                "width": 155,
+                "height": 190,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "f5e02bf5-84c7-41ba-bdb0-19ec865144d9",
+            "index": "312",
+            "comment": "못",
+            "code": "못",
+            "mark": {
+                "x": 4806,
+                "y": 2675,
+                "width": 149,
+                "height": 207,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "3e290683-5c3e-4939-9198-7c0255e1328f",
+            "index": "313",
+            "comment": "ᄒᆞ",
+            "code": "ᄒᆞ",
+            "mark": {
+                "x": 4773,
+                "y": 2877,
+                "width": 182,
+                "height": 234,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "fe0b4027-bac6-4b14-bd83-8b299dc402f4",
+            "index": "314",
+            "comment": "리",
+            "code": "리",
+            "mark": {
+                "x": 4795,
+                "y": 3112,
+                "width": 162,
+                "height": 189,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "18befb6b-b802-423c-9512-8f32c763c239",
+            "index": "315",
+            "comment": "라",
+            "code": "라",
+            "mark": {
+                "x": 4789,
+                "y": 3299,
+                "width": 209,
+                "height": 226,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "018c60de-75e2-4d04-997d-2c36fc2c1da1",
+            "index": "316",
+            "comment": "셕",
+            "code": "셕",
+            "mark": {
+                "x": 4784,
+                "y": 3525,
+                "width": 167,
+                "height": 236,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "df614d5a-66da-4464-9e4d-caa1e62f090a",
+            "index": "317",
+            "comment": "뒤",
+            "code": "뒤",
+            "mark": {
+                "x": 4790,
+                "y": 3751,
+                "width": 158,
+                "height": 211,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "f1860b74-416a-4e73-9cab-10c3c4feac5d",
+            "index": "318",
+            "comment": "과",
+            "code": "과",
+            "mark": {
+                "x": 4794,
+                "y": 3953,
+                "width": 210,
+                "height": 174,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "182049cf-4e41-47b6-a162-7297ffc0dec9",
+            "index": "319",
+            "comment": "연",
+            "code": "연",
+            "mark": {
+                "x": 4793,
+                "y": 4127,
+                "width": 161,
+                "height": 213,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "a53dada4-5fa6-4174-999e-2ee7cb336493",
+            "index": "320",
+            "comment": "답",
+            "code": "답",
+            "mark": {
+                "x": 4793,
+                "y": 4345,
+                "width": 191,
+                "height": 240,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "5a1537f6-1dc0-4411-b9d6-57a40f4b474b",
+            "index": "321",
+            "comment": "ᄒᆞ",
+            "code": "ᄒᆞ",
+            "mark": {
+                "x": 4773,
+                "y": 4590,
+                "width": 177,
+                "height": 222,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "2a6ee04d-c16d-47f6-aecb-8612ed495afa",
+            "index": "322",
+            "comment": "ᄃᆡ",
+            "code": "ᄃᆡ",
+            "mark": {
+                "x": 4803,
+                "y": 4810,
+                "width": 155,
+                "height": 210,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "79574ad2-91c8-4bf1-aa99-57a77d85b4bd",
+            "index": "323",
+            "comment": "우",
+            "code": "우",
+            "mark": {
+                "x": 4774,
+                "y": 5015,
+                "width": 187,
+                "height": 190,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "49f475bf-1ade-4953-985e-ec71b9382f80",
+            "index": "324",
+            "comment": "리",
+            "code": "리",
+            "mark": {
+                "x": 4808,
+                "y": 5206,
+                "width": 154,
+                "height": 221,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "8450bc44-a8da-4aa6-b20b-48c0feb989bf",
+            "index": "325",
+            "comment": "스",
+            "code": "스",
+            "mark": {
+                "x": 4461,
+                "y": 2247,
+                "width": 162,
+                "height": 155,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "4b6b2ecc-4793-4c3d-8ed9-592349cbcc2c",
+            "index": "326",
+            "comment": "승",
+            "code": "승",
+            "mark": {
+                "x": 4461,
+                "y": 2412,
+                "width": 152,
+                "height": 209,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "e800b234-7331-4d00-88c1-e4a37efaa194",
+            "index": "327",
+            "comment": "은",
+            "code": "은",
+            "mark": {
+                "x": 4439,
+                "y": 2636,
+                "width": 168,
+                "height": 177,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d68c25bf-2a71-4e06-a4a5-cce6daeddb51",
+            "index": "328",
+            "comment": "엇",
+            "code": "엇",
+            "mark": {
+                "x": 4446,
+                "y": 2808,
+                "width": 157,
+                "height": 221,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "3a95eead-d39a-4f93-85d8-46b719c2484f",
+            "index": "329",
+            "comment": "지",
+            "code": "지",
+            "mark": {
+                "x": 4441,
+                "y": 3034,
+                "width": 162,
+                "height": 180,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "b7960fe5-03d9-4228-90f4-70f5d1d22ab1",
+            "index": "330",
+            "comment": "굿",
+            "code": "굿",
+            "mark": {
+                "x": 4419,
+                "y": 3215,
+                "width": 192,
+                "height": 211,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "f985e6ee-3e8e-4c81-8b94-a6bb8aaeb9bf",
+            "index": "331",
+            "comment": "ᄃᆞ",
+            "code": "ᄃᆞ",
+            "mark": {
+                "x": 4462,
+                "y": 3439,
+                "width": 152,
+                "height": 168,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "c8ce103b-60aa-47d9-9bac-314bdcb0514c",
+            "index": "332",
+            "comment": "여",
+            "code": "여",
+            "mark": {
+                "x": 4446,
+                "y": 3611,
+                "width": 165,
+                "height": 210,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "38fbdc9f-d3cc-495e-81e6-6e2b5dfce3df",
+            "index": "333",
+            "comment": "이",
+            "code": "이",
+            "mark": {
+                "x": 4469,
+                "y": 3833,
+                "width": 132,
+                "height": 131,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "1779dcf3-9e14-480d-9627-18b193da2188",
+            "index": "334",
+            "comment": "ᄃᆡ",
+            "code": "ᄃᆡ",
+            "mark": {
+                "x": 4444,
+                "y": 3965,
+                "width": 167,
+                "height": 201,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d2558aff-4ea0-4e7c-9c8f-2415ff87d1dc",
+            "index": "335",
+            "comment": "지",
+            "code": "지",
+            "mark": {
+                "x": 4457,
+                "y": 4174,
+                "width": 144,
+                "height": 183,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "22474c7e-62fe-491e-ad73-e76c86ec2f52",
+            "index": "336",
+            "comment": "어",
+            "code": "어",
+            "mark": {
+                "x": 4463,
+                "y": 4371,
+                "width": 132,
+                "height": 154,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "b9c40fbe-93a4-4128-b8ad-8d604c6422b1",
+            "index": "337",
+            "comment": "리",
+            "code": "리",
+            "mark": {
+                "x": 4440,
+                "y": 4528,
+                "width": 161,
+                "height": 168,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "95b07dd3-276a-46c9-a5da-5544a5e88154",
+            "index": "338",
+            "comment": "셕",
+            "code": "셕",
+            "mark": {
+                "x": 4448,
+                "y": 4687,
+                "width": 155,
+                "height": 238,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "cac6f72b-ddba-4ef6-a6f1-8e55f9847b5d",
+            "index": "339",
+            "comment": "으",
+            "code": "으",
+            "mark": {
+                "x": 4433,
+                "y": 4916,
+                "width": 163,
+                "height": 149,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "575b1215-917c-441f-93a2-16b8e13e99e3",
+            "index": "340",
+            "comment": "뇨",
+            "code": "뇨",
+            "mark": {
+                "x": 4463,
+                "y": 5063,
+                "width": 137,
+                "height": 163,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "11f2d833-9650-43ac-844b-f5d20c00e0aa",
+            "index": "341",
+            "comment": "ᄂᆡ",
+            "code": "ᄂᆡ",
+            "mark": {
+                "x": 4451,
+                "y": 5226,
+                "width": 153,
+                "height": 208,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "94c0382b-21fa-4fe0-a151-8dc1a09b863b",
+            "index": "342",
+            "comment": "ᄉᆡᆼ",
+            "code": "ᄉᆡᆼ",
+            "mark": {
+                "x": 4074,
+                "y": 2245,
+                "width": 193,
+                "height": 232,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "76c5c526-513e-41d6-89de-10899a2e71bb",
+            "index": "343",
+            "comment": "각",
+            "code": "각",
+            "mark": {
+                "x": 4104,
+                "y": 2477,
+                "width": 174,
+                "height": 194,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d5482b69-cc24-4aa1-b517-e503c6cefd51",
+            "index": "344",
+            "comment": "건",
+            "code": "건",
+            "mark": {
+                "x": 4094,
+                "y": 2662,
+                "width": 153,
+                "height": 211,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "4b781a1c-aaba-4225-852b-3987b0f10a85",
+            "index": "345",
+            "comment": "ᄃᆡ",
+            "code": "ᄃᆡ",
+            "mark": {
+                "x": 4093,
+                "y": 2873,
+                "width": 158,
+                "height": 175,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "4158c8a0-697f-497d-8155-4d06db1768d0",
+            "index": "346",
+            "comment": "ᄌᆞ",
+            "code": "ᄌᆞ",
+            "mark": {
+                "x": 4048,
+                "y": 3044,
+                "width": 216,
+                "height": 168,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "795028e7-cc55-44b6-a14e-217c8fc27f51",
+            "index": "347",
+            "comment": "ᄅᆡ",
+            "code": "ᄅᆡ",
+            "mark": {
+                "x": 4114,
+                "y": 3218,
+                "width": 153,
+                "height": 193,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "4d4447c6-73cf-4568-b214-742a289f6ef1",
+            "index": "348",
+            "comment": "로",
+            "code": "로",
+            "mark": {
+                "x": 4140,
+                "y": 3411,
+                "width": 121,
+                "height": 184,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "cf9bbbb5-99c6-4628-af45-edaeb389cd92",
+            "index": "349",
+            "comment": "야",
+            "code": "야",
+            "mark": {
+                "x": 4117,
+                "y": 3596,
+                "width": 187,
+                "height": 197,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "6f99882d-5a4f-4570-a793-12a8684426d2",
+            "index": "350",
+            "comment": "ᄉᆞ",
+            "code": "ᄉᆞ",
+            "mark": {
+                "x": 4042,
+                "y": 3794,
+                "width": 215,
+                "height": 149,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "0f9b1d60-48b9-49b6-a262-d85d46db95b2",
+            "index": "351",
+            "comment": "의",
+            "code": "의",
+            "mark": {
+                "x": 4114,
+                "y": 3953,
+                "width": 143,
+                "height": 199,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "28a6c8cd-a012-4a92-a188-3bd6d9821a0f",
+            "index": "352",
+            "comment": "국",
+            "code": "국",
+            "mark": {
+                "x": 4089,
+                "y": 4148,
+                "width": 169,
+                "height": 228,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "181bde7a-dbf0-4cb1-b54a-429d5e1a2ae5",
+            "index": "353",
+            "comment": "죠",
+            "code": "죠",
+            "mark": {
+                "x": 4078,
+                "y": 4377,
+                "width": 179,
+                "height": 180,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "45c0a408-0ede-4891-9659-b4cd7681aa17",
+            "index": "354",
+            "comment": "년",
+            "code": "년",
+            "mark": {
+                "x": 4089,
+                "y": 4553,
+                "width": 167,
+                "height": 217,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "392b7a93-9ae8-426a-96a1-e410169b9fec",
+            "index": "355",
+            "comment": "ᄃᆡ",
+            "code": "ᄃᆡ",
+            "mark": {
+                "x": 4101,
+                "y": 4770,
+                "width": 155,
+                "height": 185,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "2c0662ab-e96a-4189-a346-d2985d50e871",
+            "index": "356",
+            "comment": "ᄂᆞᆫ",
+            "code": "ᄂᆞᆫ",
+            "mark": {
+                "x": 4088,
+                "y": 4951,
+                "width": 175,
+                "height": 153,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "fd78c1a9-4621-4ed3-88e9-837e702de95c",
+            "index": "357",
+            "comment": "한",
+            "code": "한",
+            "mark": {
+                "x": 4103,
+                "y": 5102,
+                "width": 186,
+                "height": 193,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "42359274-3667-493a-a863-928e99087e4f",
+            "index": "358",
+            "comment": "라",
+            "code": "라",
+            "mark": {
+                "x": 4126,
+                "y": 5290,
+                "width": 176,
+                "height": 161,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "3d8191d2-a31e-4537-ad63-ea3caa98dac9",
+            "index": "359",
+            "comment": "라",
+            "code": "라",
+            "mark": {
+                "x": 3741,
+                "y": 2243,
+                "width": 204,
+                "height": 221,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "28de2df5-ab91-4fa5-9d76-a589c0c3c299",
+            "index": "360",
+            "comment": "와",
+            "code": "와",
+            "mark": {
+                "x": 3754,
+                "y": 2452,
+                "width": 189,
+                "height": 213,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "f67a3744-d894-4b69-8e78-c13a657d867d",
+            "index": "361",
+            "comment": "당",
+            "code": "당",
+            "mark": {
+                "x": 3740,
+                "y": 2653,
+                "width": 198,
+                "height": 239,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "142757db-5a61-41d0-8f93-534ee8aab133",
+            "index": "362",
+            "comment": "라",
+            "code": "라",
+            "mark": {
+                "x": 3747,
+                "y": 2898,
+                "width": 178,
+                "height": 153,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "f8bac32d-08b9-4b41-8a6c-7f2f68c8488d",
+            "index": "363",
+            "comment": "라",
+            "code": "라",
+            "mark": {
+                "x": 3736,
+                "y": 3048,
+                "width": 213,
+                "height": 228,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "077b88bd-6c1f-429f-98e0-5a5d1ab773e7",
+            "index": "364",
+            "comment": "의",
+            "code": "의",
+            "mark": {
+                "x": 3741,
+                "y": 3263,
+                "width": 153,
+                "height": 217,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "bb39cacb-c354-4dd8-bfef-ad99562af13f",
+            "index": "365",
+            "comment": "명",
+            "code": "명",
+            "mark": {
+                "x": 3728,
+                "y": 3477,
+                "width": 160,
+                "height": 247,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "a7c775c9-fa3c-4f22-82f5-9bf41c008fc2",
+            "index": "366",
+            "comment": "ᄉᆡᆨ",
+            "code": "ᄉᆡᆨ",
+            "mark": {
+                "x": 3689,
+                "y": 3722,
+                "width": 196,
+                "height": 221,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "44ec91a9-75cf-4c52-b896-09b5c6b811f0",
+            "index": "367",
+            "comment": "을",
+            "code": "을",
+            "mark": {
+                "x": 3722,
+                "y": 3940,
+                "width": 165,
+                "height": 247,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "aeb1f022-f9cb-4695-a125-7fd203eeb6c1",
+            "index": "368",
+            "comment": "비",
+            "code": "비",
+            "mark": {
+                "x": 3721,
+                "y": 4190,
+                "width": 158,
+                "height": 179,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "7396b11f-59c4-4e59-be2c-be5d9a3b768e",
+            "index": "369",
+            "comment": "러",
+            "code": "러",
+            "mark": {
+                "x": 3723,
+                "y": 4362,
+                "width": 161,
+                "height": 216,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "600dcf83-29b6-40b7-b635-70c97828d64b",
+            "index": "370",
+            "comment": "ᄡᅳ",
+            "code": "ᄡᅳ",
+            "mark": {
+                "x": 3709,
+                "y": 4566,
+                "width": 182,
+                "height": 176,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "b1e51685-76eb-4555-b546-741bf2242d14",
+            "index": "371",
+            "comment": "지",
+            "code": "지",
+            "mark": {
+                "x": 3726,
+                "y": 4736,
+                "width": 161,
+                "height": 178,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "1329be8d-1d6c-4e51-9d86-9c3e43c47462",
+            "index": "372",
+            "comment": "아",
+            "code": "아",
+            "mark": {
+                "x": 3723,
+                "y": 4919,
+                "width": 192,
+                "height": 142,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "2833dc62-a274-4a3b-bf48-e5579cb27d16",
+            "index": "373",
+            "comment": "닌",
+            "code": "닌",
+            "mark": {
+                "x": 3777,
+                "y": 5071,
+                "width": 111,
+                "height": 159,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "bc978235-67f2-48ab-bfca-75e640a9ea49",
+            "index": "374",
+            "comment": "ᄇᆡ",
+            "code": "ᄇᆡ",
+            "mark": {
+                "x": 3749,
+                "y": 5234,
+                "width": 152,
+                "height": 199,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "68a435fe-6103-4895-9fcf-c718f4ff69e3",
+            "index": "375",
+            "comment": "업",
+            "code": "업",
+            "mark": {
+                "x": 3089,
+                "y": 2199,
+                "width": 160,
+                "height": 249,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "cbdbca06-a662-4d1e-8a06-d254b58795c2",
+            "index": "376",
+            "comment": "ᄉᆞ",
+            "code": "ᄉᆞ",
+            "mark": {
+                "x": 3028,
+                "y": 2448,
+                "width": 227,
+                "height": 133,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d9f011d3-3a7f-4bbc-8309-28922182a2e0",
+            "index": "377",
+            "comment": "ᄃᆡ",
+            "code": "ᄃᆡ",
+            "mark": {
+                "x": 3105,
+                "y": 2581,
+                "width": 160,
+                "height": 212,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "a35754e8-d053-40d9-8040-ddc21f4a33ed",
+            "index": "378",
+            "comment": "나",
+            "code": "나",
+            "mark": {
+                "x": 3108,
+                "y": 2778,
+                "width": 214,
+                "height": 163,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "6c7fd70c-af7a-47e5-a073-ae8b827f286e",
+            "index": "379",
+            "comment": "의",
+            "code": "의",
+            "mark": {
+                "x": 3118,
+                "y": 2937,
+                "width": 151,
+                "height": 181,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "c1babb85-e9be-4b2b-85ab-59d4bf17f081",
+            "index": "380",
+            "comment": "셕",
+            "code": "셕",
+            "mark": {
+                "x": 3116,
+                "y": 3105,
+                "width": 147,
+                "height": 260,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "1e6ed905-712f-4f9d-87b8-efa64d9212c0",
+            "index": "381",
+            "comment": "두",
+            "code": "두",
+            "mark": {
+                "x": 3094,
+                "y": 3366,
+                "width": 169,
+                "height": 226,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "8f3b8b8e-e00d-412e-82d3-a411484db724",
+            "index": "382",
+            "comment": "의",
+            "code": "의",
+            "mark": {
+                "x": 3106,
+                "y": 3591,
+                "width": 149,
+                "height": 205,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "5cbcffbe-ec46-4559-9647-3760feecb606",
+            "index": "383",
+            "comment": "긔",
+            "code": "긔",
+            "mark": {
+                "x": 3087,
+                "y": 3794,
+                "width": 168,
+                "height": 178,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "053aa131-4733-431c-bc36-8b47e83dbeaf",
+            "index": "384",
+            "comment": "록",
+            "code": "록",
+            "mark": {
+                "x": 3097,
+                "y": 3969,
+                "width": 163,
+                "height": 273,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "27fcf088-13a4-4659-a738-d7d31b1f7a7d",
+            "index": "385",
+            "comment": "ᄒᆞᆫ",
+            "code": "ᄒᆞᆫ",
+            "mark": {
+                "x": 3086,
+                "y": 4232,
+                "width": 184,
+                "height": 242,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "fa1a0c2b-2411-43e1-91c4-471df710eeec",
+            "index": "386",
+            "comment": "바",
+            "code": "바",
+            "mark": {
+                "x": 3110,
+                "y": 4473,
+                "width": 187,
+                "height": 153,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "394f704e-11d8-48c1-bf91-eba7ccf15e2d",
+            "index": "387",
+            "comment": "와",
+            "code": "와",
+            "mark": {
+                "x": 3113,
+                "y": 4625,
+                "width": 189,
+                "height": 214,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "19152d1b-a4ef-4e23-92b4-8cc58f91fd60",
+            "index": "388",
+            "comment": "이",
+            "code": "이",
+            "mark": {
+                "x": 3109,
+                "y": 4830,
+                "width": 153,
+                "height": 146,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "72b64bec-0e8f-4223-9e42-b3dc797d72f3",
+            "index": "389",
+            "comment": "런",
+            "code": "런",
+            "mark": {
+                "x": 3093,
+                "y": 4971,
+                "width": 165,
+                "height": 206,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d3fdbde6-2d07-4a10-8d89-1e07396bcb9c",
+            "index": "390",
+            "comment": "례",
+            "code": "례",
+            "mark": {
+                "x": 3065,
+                "y": 5177,
+                "width": 186,
+                "height": 226,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "8c2b9fc4-6574-42b4-a8fa-30b12d46ea53",
+            "index": "391",
+            "comment": "투",
+            "code": "투",
+            "mark": {
+                "x": 2738,
+                "y": 2205,
+                "width": 172,
+                "height": 228,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "83f097ef-dc6b-4fd3-a0dc-82c49bc3ef2d",
+            "index": "392",
+            "comment": "ᄅᆞᆯ",
+            "code": "ᄅᆞᆯ",
+            "mark": {
+                "x": 2745,
+                "y": 2429,
+                "width": 167,
+                "height": 254,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "bb4efac2-e773-45ca-bbf6-d50bf3ad7b3b",
+            "index": "393",
+            "comment": "비",
+            "code": "비",
+            "mark": {
+                "x": 2738,
+                "y": 2686,
+                "width": 166,
+                "height": 171,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "91bfb791-824f-4b4a-abf3-4155ebac9764",
+            "index": "394",
+            "comment": "러",
+            "code": "러",
+            "mark": {
+                "x": 2740,
+                "y": 2856,
+                "width": 164,
+                "height": 207,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "4cabff98-0365-4b90-9e70-45eb27c9d0f5",
+            "index": "395",
+            "comment": "ᄡᅳ",
+            "code": "ᄡᅳ",
+            "mark": {
+                "x": 2721,
+                "y": 3052,
+                "width": 187,
+                "height": 170,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "8ae412fb-d9eb-45fe-aca8-d642de192c82",
+            "index": "396",
+            "comment": "지",
+            "code": "지",
+            "mark": {
+                "x": 2745,
+                "y": 3214,
+                "width": 161,
+                "height": 175,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "e3b3b0eb-ae97-413a-814d-8b0917c382b5",
+            "index": "397",
+            "comment": "아",
+            "code": "아",
+            "mark": {
+                "x": 2757,
+                "y": 3392,
+                "width": 209,
+                "height": 154,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "97bfe941-7ae4-4ce9-9d1a-8d6d0f42bb87",
+            "index": "398",
+            "comment": "니",
+            "code": "니",
+            "mark": {
+                "x": 2785,
+                "y": 3551,
+                "width": 117,
+                "height": 144,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "1f26183f-4707-46ba-9de7-08c8ad7aac6c",
+            "index": "399",
+            "comment": "ᄒᆞ",
+            "code": "ᄒᆞ",
+            "mark": {
+                "x": 2715,
+                "y": 3687,
+                "width": 195,
+                "height": 229,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "b86f9e7a-ceb3-4ece-9b03-4091fd41a226",
+            "index": "400",
+            "comment": "고",
+            "code": "고",
+            "mark": {
+                "x": 2791,
+                "y": 3921,
+                "width": 119,
+                "height": 131,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "71ee361d-a00d-4dd3-bce6-e2c65a06b574",
+            "index": "401",
+            "comment": "다",
+            "code": "다",
+            "mark": {
+                "x": 2751,
+                "y": 4056,
+                "width": 213,
+                "height": 176,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "37548629-52dc-4f30-9424-00d4f838b768",
+            "index": "402",
+            "comment": "만",
+            "code": "만",
+            "mark": {
+                "x": 2768,
+                "y": 4220,
+                "width": 181,
+                "height": 173,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "2856b61f-dd02-458b-9ad7-b0b11f8fdd9b",
+            "index": "403",
+            "comment": "ᄌᆞ",
+            "code": "ᄌᆞ",
+            "mark": {
+                "x": 2707,
+                "y": 4399,
+                "width": 209,
+                "height": 167,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "16ec40d7-3d5a-4760-8130-8c131483ee8b",
+            "index": "404",
+            "comment": "긔",
+            "code": "긔",
+            "mark": {
+                "x": 2756,
+                "y": 4569,
+                "width": 156,
+                "height": 174,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "50d97bbd-9d1f-4890-aa2e-9997cae20abf",
+            "index": "405",
+            "comment": "의",
+            "code": "의",
+            "mark": {
+                "x": 2755,
+                "y": 4734,
+                "width": 152,
+                "height": 196,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "6fbb76cc-f703-4433-8efd-c21b13f39cfd",
+            "index": "406",
+            "comment": "ᄉᆞ",
+            "code": "ᄉᆞ",
+            "mark": {
+                "x": 2657,
+                "y": 4923,
+                "width": 247,
+                "height": 135,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "4d57f847-bb17-4a27-a23f-bf1876e50495",
+            "index": "407",
+            "comment": "톄",
+            "code": "톄",
+            "mark": {
+                "x": 2728,
+                "y": 5051,
+                "width": 176,
+                "height": 194,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "e974961d-a8db-49a3-8f90-a032fdffcfc4",
+            "index": "408",
+            "comment": "와",
+            "code": "와",
+            "mark": {
+                "x": 2750,
+                "y": 5241,
+                "width": 195,
+                "height": 199,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "433bda04-8a1e-472e-ad9d-2a841bd657fa",
+            "index": "409",
+            "comment": "졍",
+            "code": "졍",
+            "mark": {
+                "x": 2406,
+                "y": 2207,
+                "width": 150,
+                "height": 239,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "6a081224-890b-4c4e-8dce-53d4c0076139",
+            "index": "410",
+            "comment": "니",
+            "code": "니",
+            "mark": {
+                "x": 2419,
+                "y": 2448,
+                "width": 140,
+                "height": 184,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "123ceb7a-11ed-4f31-a739-83d53defc740",
+            "index": "411",
+            "comment": "ᄃᆡ",
+            "code": "ᄃᆡ",
+            "mark": {
+                "x": 2415,
+                "y": 2630,
+                "width": 141,
+                "height": 154,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "37093256-7814-4d9c-87a4-c57a7ee48f05",
+            "index": "412",
+            "comment": "로",
+            "code": "로",
+            "mark": {
+                "x": 2448,
+                "y": 2798,
+                "width": 110,
+                "height": 163,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "c0c4bea0-5759-4b7f-bddc-f93f3c59bb2f",
+            "index": "413",
+            "comment": "만",
+            "code": "만",
+            "mark": {
+                "x": 2417,
+                "y": 2967,
+                "width": 188,
+                "height": 187,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "36839638-1a81-4732-a4a7-0767c2035070",
+            "index": "414",
+            "comment": "ᄒᆞ",
+            "code": "ᄒᆞ",
+            "mark": {
+                "x": 2398,
+                "y": 3155,
+                "width": 177,
+                "height": 222,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "157b3e53-e966-41d3-8ad3-e396947cb22d",
+            "index": "415",
+            "comment": "여",
+            "code": "여",
+            "mark": {
+                "x": 2423,
+                "y": 3387,
+                "width": 148,
+                "height": 209,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "6424f30a-4fd5-41d0-adad-2482a1e2b4d5",
+            "index": "416",
+            "comment": "시",
+            "code": "시",
+            "mark": {
+                "x": 2367,
+                "y": 3591,
+                "width": 202,
+                "height": 177,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "f747f375-0909-4374-9121-00e177ea9fa5",
+            "index": "417",
+            "comment": "니",
+            "code": "니",
+            "mark": {
+                "x": 2435,
+                "y": 3773,
+                "width": 134,
+                "height": 183,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "3c5fadf7-9aef-463e-95a6-04d98caee674",
+            "index": "418",
+            "comment": "도",
+            "code": "도",
+            "mark": {
+                "x": 2440,
+                "y": 3953,
+                "width": 128,
+                "height": 144,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "254c6261-f90b-43d0-ba7b-6cd3c7765d42",
+            "index": "419",
+            "comment": "로",
+            "code": "로",
+            "mark": {
+                "x": 2437,
+                "y": 4097,
+                "width": 129,
+                "height": 203,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "11ddf489-3bfc-47b7-9d7f-be60deacc224",
+            "index": "420",
+            "comment": "혀",
+            "code": "혀",
+            "mark": {
+                "x": 2409,
+                "y": 4299,
+                "width": 160,
+                "height": 234,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "1c08d5f5-d563-4a19-90bf-5b9658f0b902",
+            "index": "421",
+            "comment": "신",
+            "code": "신",
+            "mark": {
+                "x": 2387,
+                "y": 4528,
+                "width": 179,
+                "height": 196,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d28a8d49-2090-4053-b036-ec9695806145",
+            "index": "422",
+            "comment": "긔",
+            "code": "긔",
+            "mark": {
+                "x": 2405,
+                "y": 4732,
+                "width": 158,
+                "height": 180,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "9c8f6705-5298-4b3d-b00f-16c1bc50d6ea",
+            "index": "423",
+            "comment": "ᄒᆞᆨ",
+            "code": "ᄒᆞᆨ",
+            "mark": {
+                "x": 2383,
+                "y": 4884,
+                "width": 182,
+                "height": 262,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "37d44ad0-b56a-44fd-b9d1-fe92b43a60c6",
+            "index": "424",
+            "comment": "고",
+            "code": "고",
+            "mark": {
+                "x": 2460,
+                "y": 5085,
+                "width": 111,
+                "height": 110,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "8522d405-2aae-4301-bee1-b58e076de442",
+            "index": "425",
+            "comment": "희",
+            "code": "희",
+            "mark": {
+                "x": 2415,
+                "y": 5186,
+                "width": 153,
+                "height": 241,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "78d8deef-fc26-4367-88c0-512477da2c59",
+            "index": "426",
+            "comment": "한",
+            "code": "한",
+            "mark": {
+                "x": 2057,
+                "y": 2203,
+                "width": 193,
+                "height": 223,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d990870f-b0d6-4072-b4d4-c75a31a99b38",
+            "index": "427",
+            "comment": "ᄒᆞᆫ",
+            "code": "ᄒᆞᆫ",
+            "mark": {
+                "x": 2041,
+                "y": 2428,
+                "width": 178,
+                "height": 254,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "e8142478-ae7b-4fbd-8fb3-e27b51fbb802",
+            "index": "428",
+            "comment": "별",
+            "code": "별",
+            "mark": {
+                "x": 2052,
+                "y": 2681,
+                "width": 166,
+                "height": 251,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "890fd305-2a8e-430e-8e25-6cdea64e9c8d",
+            "index": "429",
+            "comment": "닐",
+            "code": "닐",
+            "mark": {
+                "x": 2085,
+                "y": 2936,
+                "width": 128,
+                "height": 234,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "0f1fdb30-098f-4c59-b8af-1e4bed644a72",
+            "index": "430",
+            "comment": "이",
+            "code": "이",
+            "mark": {
+                "x": 2082,
+                "y": 3182,
+                "width": 127,
+                "height": 136,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "4a0a4ea8-fbae-49d0-b2fc-be3b098687a0",
+            "index": "431",
+            "comment": "라",
+            "code": "라",
+            "mark": {
+                "x": 2067,
+                "y": 3334,
+                "width": 208,
+                "height": 206,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d8392ae6-0928-4cd8-97f9-a69f0e512139",
+            "index": "432",
+            "comment": "ᄒᆞ",
+            "code": "ᄒᆞ",
+            "mark": {
+                "x": 2036,
+                "y": 3519,
+                "width": 185,
+                "height": 228,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "e8efc118-1d96-4030-816f-b9a9c679140b",
+            "index": "433",
+            "comment": "믈",
+            "code": "믈",
+            "mark": {
+                "x": 2033,
+                "y": 3753,
+                "width": 188,
+                "height": 239,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "4a36d6ed-219a-4293-81f9-cedb33a76f40",
+            "index": "434",
+            "comment": "며",
+            "code": "며",
+            "mark": {
+                "x": 2055,
+                "y": 3988,
+                "width": 162,
+                "height": 203,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "c92f9f4b-8335-4829-82da-3832726a386a",
+            "index": "435",
+            "comment": "ᄯᅩ",
+            "code": "ᄯᅩ",
+            "mark": {
+                "x": 2038,
+                "y": 4183,
+                "width": 181,
+                "height": 152,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "4bacf457-7c4c-41c6-a54c-a96b73d0f994",
+            "index": "436",
+            "comment": "그",
+            "code": "그",
+            "mark": {
+                "x": 2064,
+                "y": 4353,
+                "width": 151,
+                "height": 119,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d4f823ba-52d5-49f6-bd7f-d0b0f2a5d319",
+            "index": "437",
+            "comment": "런",
+            "code": "런",
+            "mark": {
+                "x": 2051,
+                "y": 4471,
+                "width": 171,
+                "height": 226,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "dc436725-effa-41c3-b137-0509e9fb1eb9",
+            "index": "438",
+            "comment": "야",
+            "code": "야",
+            "mark": {
+                "x": 2071,
+                "y": 4699,
+                "width": 189,
+                "height": 202,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "0d78f4f5-27c3-42f3-8d4d-cda50d508c09",
+            "index": "439",
+            "comment": "ᄉᆞ",
+            "code": "ᄉᆞ",
+            "mark": {
+                "x": 1969,
+                "y": 4897,
+                "width": 251,
+                "height": 138,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "4e579397-bc54-47d5-95c6-7c4260aadd97",
+            "index": "440",
+            "comment": "즁",
+            "code": "즁",
+            "mark": {
+                "x": 2072,
+                "y": 5038,
+                "width": 157,
+                "height": 320,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "91a18910-7358-4c8a-b2c2-a2a30c5ffb9d",
+            "index": "441",
+            "comment": "의",
+            "code": "의",
+            "mark": {
+                "x": 1696,
+                "y": 2200,
+                "width": 151,
+                "height": 180,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "4f24d375-4206-41b6-af37-fb448b1cd3c8",
+            "index": "442",
+            "comment": "ᄃᆞᆫ",
+            "code": "ᄃᆞᆫ",
+            "mark": {
+                "x": 1692,
+                "y": 2381,
+                "width": 164,
+                "height": 174,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "055f1ed7-f4c1-41a9-ada2-59c6a7caa0cf",
+            "index": "443",
+            "comment": "혹",
+            "code": "혹",
+            "mark": {
+                "x": 1699,
+                "y": 2561,
+                "width": 159,
+                "height": 278,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "b6a0469b-8880-45f3-955e-beceb75e67ab",
+            "index": "444",
+            "comment": "인",
+            "code": "인",
+            "mark": {
+                "x": 1722,
+                "y": 2848,
+                "width": 129,
+                "height": 167,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "a0c720c2-ec80-4367-a5ee-317563c64913",
+            "index": "445",
+            "comment": "군",
+            "code": "군",
+            "mark": {
+                "x": 1675,
+                "y": 3025,
+                "width": 189,
+                "height": 199,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "0a377f49-511f-42bf-8556-516529f3224e",
+            "index": "446",
+            "comment": "과",
+            "code": "과",
+            "mark": {
+                "x": 1705,
+                "y": 3224,
+                "width": 193,
+                "height": 217,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "ce5dc057-9708-4093-9b09-3745a2cca5b2",
+            "index": "447",
+            "comment": "졍",
+            "code": "졍",
+            "mark": {
+                "x": 1712,
+                "y": 3437,
+                "width": 148,
+                "height": 243,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "27cb1df8-a848-43ec-80cc-e6e2ed3f645e",
+            "index": "448",
+            "comment": "승",
+            "code": "승",
+            "mark": {
+                "x": 1724,
+                "y": 3695,
+                "width": 132,
+                "height": 193,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "7aeb1787-6214-4b51-be68-755ef79d73a2",
+            "index": "449",
+            "comment": "을",
+            "code": "을",
+            "mark": {
+                "x": 1692,
+                "y": 3901,
+                "width": 168,
+                "height": 247,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "4dec0f19-a116-4ff5-8822-c8a36db72752",
+            "index": "450",
+            "comment": "비",
+            "code": "비",
+            "mark": {
+                "x": 1695,
+                "y": 4148,
+                "width": 164,
+                "height": 197,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "5a6efae3-4b62-4c35-a587-c761b4d6aace",
+            "index": "451",
+            "comment": "방",
+            "code": "방",
+            "mark": {
+                "x": 1706,
+                "y": 4346,
+                "width": 195,
+                "height": 228,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "8ba91544-3fe4-494d-8461-8eb6bb7cf3b0",
+            "index": "452",
+            "comment": "ᄒᆞ",
+            "code": "ᄒᆞ",
+            "mark": {
+                "x": 1679,
+                "y": 4570,
+                "width": 182,
+                "height": 220,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "33bd5d1b-22ad-4781-903e-4ae6025a03c3",
+            "index": "453",
+            "comment": "며",
+            "code": "며",
+            "mark": {
+                "x": 1699,
+                "y": 4794,
+                "width": 151,
+                "height": 198,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "caa25580-a9fb-43dd-9b9d-11098a3c21e5",
+            "index": "454",
+            "comment": "혹",
+            "code": "혹",
+            "mark": {
+                "x": 1678,
+                "y": 4982,
+                "width": 171,
+                "height": 257,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "ed22fead-e3f8-454d-a7a5-078d23f3d405",
+            "index": "455",
+            "comment": "사",
+            "code": "사",
+            "mark": {
+                "x": 1656,
+                "y": 5237,
+                "width": 233,
+                "height": 180,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "3dfcf3b9-a39b-4772-8c66-7950c1515ab2",
+            "index": "456",
+            "comment": "ᄅᆞᆷ",
+            "code": "ᄅᆞᆷ",
+            "mark": {
+                "x": 1353,
+                "y": 2198,
+                "width": 142,
+                "height": 231,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "bb204f98-91a2-490b-afc1-767b9152f9ba",
+            "index": "457",
+            "comment": "의",
+            "code": "의",
+            "mark": {
+                "x": 1348,
+                "y": 2428,
+                "width": 152,
+                "height": 203,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "2f5287e5-1bb8-4ffe-b30b-49123395254c",
+            "index": "458",
+            "comment": "안",
+            "code": "안",
+            "mark": {
+                "x": 1350,
+                "y": 2626,
+                "width": 189,
+                "height": 174,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "2c64839e-6c8f-47f7-9b65-1cb4b5482b9a",
+            "index": "459",
+            "comment": "ᄒᆡ",
+            "code": "ᄒᆡ",
+            "mark": {
+                "x": 1329,
+                "y": 2799,
+                "width": 172,
+                "height": 212,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "81e392e8-bb44-40b9-bc73-86388c1c4ce6",
+            "index": "460",
+            "comment": "와",
+            "code": "와",
+            "mark": {
+                "x": 1358,
+                "y": 3009,
+                "width": 186,
+                "height": 208,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "8046e95c-8b11-40d4-94b3-9ae3b93ccc09",
+            "index": "461",
+            "comment": "녀",
+            "code": "녀",
+            "mark": {
+                "x": 1341,
+                "y": 3207,
+                "width": 158,
+                "height": 177,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "6c825d6f-325e-467f-97c4-6922844cca5e",
+            "index": "462",
+            "comment": "ᄌᆞ",
+            "code": "ᄌᆞ",
+            "mark": {
+                "x": 1291,
+                "y": 3385,
+                "width": 210,
+                "height": 164,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "95b849a4-b612-4586-9c19-683bef22ff66",
+            "index": "463",
+            "comment": "ᄅᆞᆯ",
+            "code": "ᄅᆞᆯ",
+            "mark": {
+                "x": 1354,
+                "y": 3558,
+                "width": 145,
+                "height": 228,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "c4b946f8-6292-4bed-b9de-4755a3631b01",
+            "index": "464",
+            "comment": "폄",
+            "code": "폄",
+            "mark": {
+                "x": 1339,
+                "y": 3788,
+                "width": 160,
+                "height": 242,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "560e4fac-12a2-48b7-8d16-8779ef1c8b49",
+            "index": "465",
+            "comment": "론",
+            "code": "론",
+            "mark": {
+                "x": 1352,
+                "y": 4032,
+                "width": 147,
+                "height": 202,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "ab8ed5c4-469e-4d00-8e1b-b49a3bdf0e56",
+            "index": "466",
+            "comment": "ᄒᆞ",
+            "code": "ᄒᆞ",
+            "mark": {
+                "x": 1330,
+                "y": 4232,
+                "width": 168,
+                "height": 191,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "77088031-9ebc-4ad7-8f6b-edd7eb1b6c3c",
+            "index": "467",
+            "comment": "ᄆᆡ",
+            "code": "ᄆᆡ",
+            "mark": {
+                "x": 1348,
+                "y": 4421,
+                "width": 150,
+                "height": 206,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "811ead91-d5df-481d-91b6-4bbcbd56c5e5",
+            "index": "468",
+            "comment": "간",
+            "code": "간",
+            "mark": {
+                "x": 1358,
+                "y": 4624,
+                "width": 170,
+                "height": 179,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d2c51202-09c4-4ec3-b468-cb4a08264ac1",
+            "index": "469",
+            "comment": "음",
+            "code": "음",
+            "mark": {
+                "x": 1336,
+                "y": 4807,
+                "width": 166,
+                "height": 223,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "363e280e-7903-4167-8589-7d255c13e188",
+            "index": "470",
+            "comment": "ᄒᆞ",
+            "code": "ᄒᆞ",
+            "mark": {
+                "x": 1308,
+                "y": 5028,
+                "width": 186,
+                "height": 221,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d6b45271-40c9-49e4-b119-7321a8658c3f",
+            "index": "471",
+            "comment": "고",
+            "code": "고",
+            "mark": {
+                "x": 1386,
+                "y": 5262,
+                "width": 101,
+                "height": 129,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "7539c91a-4abc-428f-9405-7af39ba43e35",
+            "index": "472",
+            "comment": "흉",
+            "code": "흉",
+            "mark": {
+                "x": 992,
+                "y": 2201,
+                "width": 165,
+                "height": 302,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "b6c9b611-29fe-4c28-8683-4914ba878d31",
+            "index": "473",
+            "comment": "악",
+            "code": "악",
+            "mark": {
+                "x": 1018,
+                "y": 2506,
+                "width": 186,
+                "height": 196,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "a225ce3c-4ad0-4a3f-a439-b2261eac82be",
+            "index": "474",
+            "comment": "ᄒᆞ",
+            "code": "ᄒᆞ",
+            "mark": {
+                "x": 986,
+                "y": 2695,
+                "width": 171,
+                "height": 204,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "bd17a213-137d-462e-b135-31d9898f68c6",
+            "index": "475",
+            "comment": "믈",
+            "code": "믈",
+            "mark": {
+                "x": 987,
+                "y": 2911,
+                "width": 172,
+                "height": 242,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "8437e308-f6d9-424e-9ef0-d98dd9b8564b",
+            "index": "476",
+            "comment": "불",
+            "code": "불",
+            "mark": {
+                "x": 972,
+                "y": 3158,
+                "width": 181,
+                "height": 290,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "ce333cdf-67b2-485c-a9bb-5d472b869689",
+            "index": "477",
+            "comment": "가",
+            "code": "가",
+            "mark": {
+                "x": 1005,
+                "y": 3450,
+                "width": 190,
+                "height": 182,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "788b9cf1-2947-499d-b277-8fa4461203d3",
+            "index": "478",
+            "comment": "승",
+            "code": "승",
+            "mark": {
+                "x": 996,
+                "y": 3627,
+                "width": 159,
+                "height": 207,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "f19fdc4d-b619-446b-bb47-7fab0ffd7661",
+            "index": "479",
+            "comment": "수",
+            "code": "수",
+            "mark": {
+                "x": 948,
+                "y": 3843,
+                "width": 208,
+                "height": 188,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "a5e1005a-1c86-4d63-8326-dde4e087b8f0",
+            "index": "480",
+            "comment": "오",
+            "code": "오",
+            "mark": {
+                "x": 1029,
+                "y": 4033,
+                "width": 120,
+                "height": 134,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "78400735-23f4-49ac-a276-d43641573f82",
+            "index": "481",
+            "comment": "다",
+            "code": "다",
+            "mark": {
+                "x": 988,
+                "y": 4173,
+                "width": 194,
+                "height": 165,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "0cf583c2-ba77-4d42-866c-7b4f9151a5c3",
+            "index": "482",
+            "comment": "시",
+            "code": "시",
+            "mark": {
+                "x": 959,
+                "y": 4336,
+                "width": 191,
+                "height": 164,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "c34750ea-e992-4d08-82ef-c5245d0ff09b",
+            "index": "483",
+            "comment": "ᄒᆞᆫ",
+            "code": "ᄒᆞᆫ",
+            "mark": {
+                "x": 958,
+                "y": 4481,
+                "width": 185,
+                "height": 260,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "63d6ee56-8ce6-477c-91aa-e975aaa6905d",
+            "index": "484",
+            "comment": "가",
+            "code": "가",
+            "mark": {
+                "x": 996,
+                "y": 4745,
+                "width": 174,
+                "height": 142,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "a0f9e529-4358-48f7-8681-7078741452f4",
+            "index": "485",
+            "comment": "지",
+            "code": "지",
+            "mark": {
+                "x": 991,
+                "y": 4889,
+                "width": 154,
+                "height": 212,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "f5347fda-0f7f-4706-8083-94c2d8a814d4",
+            "index": "486",
+            "comment": "풍",
+            "code": "풍",
+            "mark": {
+                "x": 973,
+                "y": 5096,
+                "width": 170,
+                "height": 279,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "c7df6780-0cb9-4452-9d1f-b9808f29c76b",
+            "index": "487",
+            "comment": "월",
+            "code": "월",
+            "mark": {
+                "x": 624,
+                "y": 2208,
+                "width": 154,
+                "height": 283,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "dcef7790-6278-4ff1-96f6-42646e5cd40d",
+            "index": "488",
+            "comment": "을",
+            "code": "을",
+            "mark": {
+                "x": 613,
+                "y": 2498,
+                "width": 162,
+                "height": 251,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "b752e973-925e-45b4-a806-69fbfb5e6274",
+            "index": "489",
+            "comment": "의",
+            "code": "의",
+            "mark": {
+                "x": 621,
+                "y": 2750,
+                "width": 151,
+                "height": 211,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "122e8ae9-d27b-4855-9b1b-a7ae77866346",
+            "index": "490",
+            "comment": "론",
+            "code": "론",
+            "mark": {
+                "x": 614,
+                "y": 2951,
+                "width": 157,
+                "height": 223,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "e0216e26-dde6-4c37-90f2-60dd2cb89a3a",
+            "index": "491",
+            "comment": "ᄒᆞᆫ",
+            "code": "ᄒᆞᆫ",
+            "mark": {
+                "x": 604,
+                "y": 3176,
+                "width": 168,
+                "height": 241,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "8921eb17-52c0-4ae3-b3da-2a18a09c2ff0",
+            "index": "492",
+            "comment": "필",
+            "code": "필",
+            "mark": {
+                "x": 623,
+                "y": 3416,
+                "width": 152,
+                "height": 252,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "bd70ff4c-0d17-4d4f-b765-b36369563bfa",
+            "index": "493",
+            "comment": "묵",
+            "code": "묵",
+            "mark": {
+                "x": 592,
+                "y": 3681,
+                "width": 181,
+                "height": 235,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "401e8cf3-e4a0-491d-80ca-31b27503f12f",
+            "index": "494",
+            "comment": "이",
+            "code": "이",
+            "mark": {
+                "x": 620,
+                "y": 3913,
+                "width": 151,
+                "height": 184,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "35421e03-69cc-4475-8d89-7f950a42adfe",
+            "index": "495",
+            "comment": "이",
+            "code": "이",
+            "mark": {
+                "x": 609,
+                "y": 4099,
+                "width": 157,
+                "height": 174,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "2e1ecec1-b775-4427-8fa8-08559e84c510",
+            "index": "496",
+            "comment": "시",
+            "code": "시",
+            "mark": {
+                "x": 569,
+                "y": 4267,
+                "width": 190,
+                "height": 184,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "26be5405-a2b4-405f-b335-44f6cdfcd421",
+            "index": "497",
+            "comment": "니",
+            "code": "니",
+            "mark": {
+                "x": 617,
+                "y": 4443,
+                "width": 142,
+                "height": 196,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "91cb1325-e8c3-414f-a8b4-45a37c8d0e1b",
+            "index": "498",
+            "comment": "그",
+            "code": "그",
+            "mark": {
+                "x": 595,
+                "y": 4638,
+                "width": 160,
+                "height": 124,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "d306e8fc-592e-48a9-bf0b-ace3cd4ca10d",
+            "index": "499",
+            "comment": "음",
+            "code": "음",
+            "mark": {
+                "x": 586,
+                "y": 4759,
+                "width": 167,
+                "height": 203,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "2f4c672f-e14e-48e7-84ed-880d691aaac5",
+            "index": "500",
+            "comment": "판",
+            "code": "판",
+            "mark": {
+                "x": 609,
+                "y": 4961,
+                "width": 169,
+                "height": 219,
+                "type": "RECT"
+            }
+        },
+        {
+            "id": "9ad9766f-2ab6-4a2e-a2ce-ee2ee0c39e74",
+            "index": "501",
+            "comment": "ᄒᆞ",
+            "code": "ᄒᆞ",
+            "mark": {
+                "x": 590,
+                "y": 5185,
+                "width": 169,
+                "height": 201,
+                "type": "RECT"
+            }
+        }
+    ]
+}

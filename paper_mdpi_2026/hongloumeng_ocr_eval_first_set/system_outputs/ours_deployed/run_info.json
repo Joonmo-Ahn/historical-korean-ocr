@@ -1,0 +1,5 @@
+{
+ "system": "Deployed pipeline of the article (two detectors, two recognizers, merge rule, column ordering)",
+ "reading_order_mode": "column",
+ "note": "final = output of the pipeline; candidates = boxes of each detector before the merge with the reading of both recognizers, used by code/merge_audit.py"
+}

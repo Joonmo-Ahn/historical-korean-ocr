@@ -1,0 +1,6 @@
+{
+ "system": "Variant of the deployed pipeline",
+ "what_differs": "Kuk-Hanmun detector trained on non-binarized synthetic pages, epoch 1 (18,000 iterations; the run diverged afterwards)",
+ "reading_order_mode": "column",
+ "note": "same format as system_outputs/ours_deployed"
+}

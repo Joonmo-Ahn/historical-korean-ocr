@@ -1,0 +1,15282 @@
+{
+ "image": "K4-6864_001_紅樓夢_홍루몽(54) (1)_0008.jpg",
+ "key": "K4-6864_001_紅樓夢_홍루몽(54)_(1)_0008",
+ "width": 6950,
+ "height": 6100,
+ "mode": "column",
+ "counts": {
+  "raw_old": 351,
+  "raw_kuk_orig": 442,
+  "raw_kuk_bin": 160,
+  "old": 351,
+  "kuk_orig": 442,
+  "kuk_bin": 160,
+  "kuk_selected": "orig",
+  "kuk_after_merge": 101,
+  "final": 452
+ },
+ "errors": [],
+ "final": [
+  {
+   "text": "쟝",
+   "box": [
+    6164.0,
+    873.0,
+    6304.0,
+    1007.0
+   ],
+   "det_score": 0.9996,
+   "branch": "old",
+   "src": [
+    "old",
+    32
+   ],
+   "global_order": 1,
+   "line_order": 0,
+   "order_in_line": 0
+  },
+  {
+   "text": "궈",
+   "box": [
+    6165.0,
+    578.0,
+    6275.0,
+    707.0
+   ],
+   "det_score": 0.9994,
+   "branch": "old",
+   "src": [
+    "old",
+    59
+   ],
+   "global_order": 2,
+   "line_order": 0,
+   "order_in_line": 1
+  },
+  {
+   "text": "이",
+   "box": [
+    6178.0,
+    1016.0,
+    6286.0,
+    1141.0
+   ],
+   "det_score": 0.9991,
+   "branch": "old",
+   "src": [
+    "old",
+    110
+   ],
+   "global_order": 3,
+   "line_order": 0,
+   "order_in_line": 2
+  },
+  {
+   "text": "쾌",
+   "box": [
+    6168.0,
+    1142.0,
+    6284.0,
+    1280.0
+   ],
+   "det_score": 0.9991,
+   "branch": "old",
+   "src": [
+    "old",
+    117
+   ],
+   "global_order": 4,
+   "line_order": 0,
+   "order_in_line": 3
+  },
+  {
+   "text": "다",
+   "box": [
+    6169.0,
+    1276.0,
+    6304.0,
+    1398.0
+   ],
+   "det_score": 0.999,
+   "branch": "old",
+   "src": [
+    "old",
+    129
+   ],
+   "global_order": 5,
+   "line_order": 0,
+   "order_in_line": 4
+  },
+  {
+   "text": "면",
+   "box": [
+    6171.0,
+    1649.0,
+    6293.0,
+    1804.0
+   ],
+   "det_score": 0.999,
+   "branch": "old",
+   "src": [
+    "old",
+    135
+   ],
+   "global_order": 6,
+   "line_order": 0,
+   "order_in_line": 5
+  },
+  {
+   "text": "시",
+   "box": [
+    6157.0,
+    1394.0,
+    6281.0,
+    1509.0
+   ],
+   "det_score": 0.999,
+   "branch": "old",
+   "src": [
+    "old",
+    137
+   ],
+   "global_order": 7,
+   "line_order": 0,
+   "order_in_line": 6
+  },
+  {
+   "text": "징",
+   "box": [
+    6169.0,
+    442.0,
+    6275.0,
+    572.0
+   ],
+   "det_score": 0.9989,
+   "branch": "old",
+   "src": [
+    "old",
+    141
+   ],
+   "global_order": 8,
+   "line_order": 0,
+   "order_in_line": 7
+  },
+  {
+   "text": "후",
+   "box": [
+    6164.0,
+    708.0,
+    6275.0,
+    860.0
+   ],
+   "det_score": 0.9989,
+   "branch": "old",
+   "src": [
+    "old",
+    144
+   ],
+   "global_order": 9,
+   "line_order": 0,
+   "order_in_line": 8
+  },
+  {
+   "text": "ᄡᅣᆼ",
+   "box": [
+    6170.0,
+    1515.0,
+    6316.0,
+    1637.0
+   ],
+   "det_score": 0.922,
+   "branch": "old",
+   "src": [
+    "old",
+    328
+   ],
+   "global_order": 10,
+   "line_order": 0,
+   "order_in_line": 9
+  },
+  {
+   "text": "面",
+   "box": [
+    6340.0,
+    1665.0,
+    6446.0,
+    1767.0
+   ],
+   "det_score": 0.4536,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    278
+   ],
+   "global_order": 11,
+   "line_order": 0,
+   "order_in_line": 10
+  },
+  {
+   "text": "過",
+   "box": [
+    6317.0,
+    572.0,
+    6424.0,
+    688.0
+   ],
+   "det_score": 0.4289,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    289
+   ],
+   "global_order": 12,
+   "line_order": 0,
+   "order_in_line": 11
+  },
+  {
+   "text": "石",
+   "box": [
+    6337.0,
+    1404.0,
+    6421.0,
+    1492.0
+   ],
+   "det_score": 0.3798,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    304
+   ],
+   "global_order": 13,
+   "line_order": 0,
+   "order_in_line": 12
+  },
+  {
+   "text": "大",
+   "box": [
+    6328.0,
+    1275.0,
+    6450.0,
+    1386.0
+   ],
+   "det_score": 0.3098,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    328
+   ],
+   "global_order": 14,
+   "line_order": 0,
+   "order_in_line": 13
+  },
+  {
+   "text": "絰",
+   "box": [
+    6303.0,
+    439.0,
+    6410.0,
+    559.0
+   ],
+   "det_score": 0.2463,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    352
+   ],
+   "global_order": 15,
+   "line_order": 0,
+   "order_in_line": 14
+  },
+  {
+   "text": "上",
+   "box": [
+    6345.0,
+    1522.0,
+    6434.0,
+    1623.0
+   ],
+   "det_score": 0.2162,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    360
+   ],
+   "global_order": 16,
+   "line_order": 0,
+   "order_in_line": 15
+  },
+  {
+   "text": "見",
+   "box": [
+    6324.0,
+    871.0,
+    6456.0,
+    1001.0
+   ],
+   "det_score": 0.1167,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    408
+   ],
+   "global_order": 17,
+   "line_order": 0,
+   "order_in_line": 16
+  },
+  {
+   "text": "塊",
+   "box": [
+    6324.0,
+    1133.0,
+    6456.0,
+    1259.0
+   ],
+   "det_score": 0.0879,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    427
+   ],
+   "global_order": 18,
+   "line_order": 0,
+   "order_in_line": 17
+  },
+  {
+   "text": "가",
+   "box": [
+    6234.0,
+    2170.0,
+    6427.0,
+    2346.0
+   ],
+   "det_score": 0.9983,
+   "branch": "old",
+   "src": [
+    "old",
+    202
+   ],
+   "global_order": 19,
+   "line_order": 0,
+   "order_in_line": 18
+  },
+  {
+   "text": "ᄒᆞᆫ",
+   "box": [
+    6196.0,
+    3212.0,
+    6389.0,
+    3458.0
+   ],
+   "det_score": 0.9995,
+   "branch": "old",
+   "src": [
+    "old",
+    51
+   ],
+   "global_order": 20,
+   "line_order": 0,
+   "order_in_line": 19
+  },
+  {
+   "text": "연",
+   "box": [
+    6232.0,
+    2635.0,
+    6386.0,
+    2853.0
+   ],
+   "det_score": 0.9993,
+   "branch": "old",
+   "src": [
+    "old",
+    86
+   ],
+   "global_order": 21,
+   "line_order": 0,
+   "order_in_line": 20
+  },
+  {
+   "text": "이",
+   "box": [
+    6236.0,
+    4322.0,
+    6388.0,
+    4504.0
+   ],
+   "det_score": 0.999,
+   "branch": "old",
+   "src": [
+    "old",
+    128
+   ],
+   "global_order": 22,
+   "line_order": 0,
+   "order_in_line": 21
+  },
+  {
+   "text": "덩",
+   "box": [
+    6234.0,
+    3466.0,
+    6386.0,
+    3707.0
+   ],
+   "det_score": 0.9986,
+   "branch": "old",
+   "src": [
+    "old",
+    180
+   ],
+   "global_order": 23,
+   "line_order": 0,
+   "order_in_line": 22
+  },
+  {
+   "text": "큰",
+   "box": [
+    6222.0,
+    3891.0,
+    6396.0,
+    4069.0
+   ],
+   "det_score": 0.9985,
+   "branch": "old",
+   "src": [
+    "old",
+    188
+   ],
+   "global_order": 24,
+   "line_order": 0,
+   "order_in_line": 23
+  },
+  {
+   "text": "이",
+   "box": [
+    6246.0,
+    3709.0,
+    6388.0,
+    3891.0
+   ],
+   "det_score": 0.9985,
+   "branch": "old",
+   "src": [
+    "old",
+    190
+   ],
+   "global_order": 25,
+   "line_order": 0,
+   "order_in_line": 24
+  },
+  {
+   "text": "돌",
+   "box": [
+    6245.0,
+    4075.0,
+    6398.0,
+    4318.0
+   ],
+   "det_score": 0.9983,
+   "branch": "old",
+   "src": [
+    "old",
+    201
+   ],
+   "global_order": 26,
+   "line_order": 0,
+   "order_in_line": 25
+  },
+  {
+   "text": "시",
+   "box": [
+    6201.0,
+    4671.0,
+    6383.0,
+    4842.0
+   ],
+   "det_score": 0.9981,
+   "branch": "old",
+   "src": [
+    "old",
+    212
+   ],
+   "global_order": 27,
+   "line_order": 0,
+   "order_in_line": 26
+  },
+  {
+   "text": "ᄃᆡ",
+   "box": [
+    6221.0,
+    4840.0,
+    6381.0,
+    5026.0
+   ],
+   "det_score": 0.998,
+   "branch": "old",
+   "src": [
+    "old",
+    220
+   ],
+   "global_order": 28,
+   "line_order": 0,
+   "order_in_line": 27
+  },
+  {
+   "text": "홀",
+   "box": [
+    6231.0,
+    2329.0,
+    6389.0,
+    2634.0
+   ],
+   "det_score": 0.9979,
+   "branch": "old",
+   "src": [
+    "old",
+    222
+   ],
+   "global_order": 29,
+   "line_order": 0,
+   "order_in_line": 28
+  },
+  {
+   "text": "이",
+   "box": [
+    6250.0,
+    4503.0,
+    6390.0,
+    4678.0
+   ],
+   "det_score": 0.9972,
+   "branch": "old",
+   "src": [
+    "old",
+    245
+   ],
+   "global_order": 30,
+   "line_order": 0,
+   "order_in_line": 29
+  },
+  {
+   "text": "보",
+   "box": [
+    6252.0,
+    2861.0,
+    6386.0,
+    3063.0
+   ],
+   "det_score": 0.993,
+   "branch": "old",
+   "src": [
+    "old",
+    298
+   ],
+   "global_order": 31,
+   "line_order": 0,
+   "order_in_line": 30
+  },
+  {
+   "text": "니",
+   "box": [
+    6265.0,
+    3065.0,
+    6381.0,
+    3211.0
+   ],
+   "det_score": 0.992,
+   "branch": "old",
+   "src": [
+    "old",
+    302
+   ],
+   "global_order": 32,
+   "line_order": 0,
+   "order_in_line": 31
+  },
+  {
+   "text": "우",
+   "box": [
+    6194.0,
+    5022.0,
+    6375.0,
+    5182.0
+   ],
+   "det_score": 0.991,
+   "branch": "old",
+   "src": [
+    "old",
+    307
+   ],
+   "global_order": 33,
+   "line_order": 0,
+   "order_in_line": 32
+  },
+  {
+   "text": "ᄒᆡ",
+   "box": [
+    6202.0,
+    5165.0,
+    6384.0,
+    5363.0
+   ],
+   "det_score": 0.9699,
+   "branch": "old",
+   "src": [
+    "old",
+    324
+   ],
+   "global_order": 34,
+   "line_order": 0,
+   "order_in_line": 33
+  },
+  {
+   "text": "변",
+   "box": [
+    5821.0,
+    1110.0,
+    5931.0,
+    1247.0
+   ],
+   "det_score": 0.9996,
+   "branch": "old",
+   "src": [
+    "old",
+    23
+   ],
+   "global_order": 35,
+   "line_order": 1,
+   "order_in_line": 0
+  },
+  {
+   "text": "지",
+   "box": [
+    5818.0,
+    581.0,
+    5942.0,
+    741.0
+   ],
+   "det_score": 0.9996,
+   "branch": "old",
+   "src": [
+    "old",
+    30
+   ],
+   "global_order": 36,
+   "line_order": 1,
+   "order_in_line": 1
+  },
+  {
+   "text": "밍",
+   "box": [
+    5830.0,
+    956.0,
+    5932.0,
+    1094.0
+   ],
+   "det_score": 0.9995,
+   "branch": "old",
+   "src": [
+    "old",
+    42
+   ],
+   "global_order": 37,
+   "line_order": 1,
+   "order_in_line": 2
+  },
+  {
+   "text": "분",
+   "box": [
+    5829.0,
+    758.0,
+    5938.0,
+    941.0
+   ],
+   "det_score": 0.9993,
+   "branch": "old",
+   "src": [
+    "old",
+    76
+   ],
+   "global_order": 38,
+   "line_order": 1,
+   "order_in_line": 3
+  },
+  {
+   "text": "쉬",
+   "box": [
+    5820.0,
+    1256.0,
+    5930.0,
+    1415.0
+   ],
+   "det_score": 0.9991,
+   "branch": "old",
+   "src": [
+    "old",
+    106
+   ],
+   "global_order": 39,
+   "line_order": 1,
+   "order_in_line": 4
+  },
+  {
+   "text": "즈",
+   "box": [
+    5837.0,
+    450.0,
+    5951.0,
+    552.0
+   ],
+   "det_score": 0.9956,
+   "branch": "old",
+   "src": [
+    "old",
+    275
+   ],
+   "global_order": 40,
+   "line_order": 1,
+   "order_in_line": 5
+  },
+  {
+   "text": "跡",
+   "box": [
+    5979.0,
+    592.0,
+    6093.0,
+    714.0
+   ],
+   "det_score": 0.8405,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    138
+   ],
+   "global_order": 41,
+   "line_order": 1,
+   "order_in_line": 6
+  },
+  {
+   "text": "明",
+   "box": [
+    5977.0,
+    941.0,
+    6088.0,
+    1059.0
+   ],
+   "det_score": 0.6269,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    214
+   ],
+   "global_order": 42,
+   "line_order": 1,
+   "order_in_line": 7
+  },
+  {
+   "text": "字",
+   "box": [
+    5987.0,
+    446.0,
+    6087.0,
+    573.0
+   ],
+   "det_score": 0.6188,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    215
+   ],
+   "global_order": 43,
+   "line_order": 1,
+   "order_in_line": 8
+  },
+  {
+   "text": "述",
+   "box": [
+    5968.0,
+    1283.0,
+    6103.0,
+    1396.0
+   ],
+   "det_score": 0.4988,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    263
+   ],
+   "global_order": 44,
+   "line_order": 1,
+   "order_in_line": 9
+  },
+  {
+   "text": "編",
+   "box": [
+    5965.0,
+    1125.0,
+    6103.0,
+    1244.0
+   ],
+   "det_score": 0.4896,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    266
+   ],
+   "global_order": 45,
+   "line_order": 1,
+   "order_in_line": 10
+  },
+  {
+   "text": "分",
+   "box": [
+    5980.0,
+    779.0,
+    6095.0,
+    895.0
+   ],
+   "det_score": 0.2769,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    335
+   ],
+   "global_order": 46,
+   "line_order": 1,
+   "order_in_line": 11
+  },
+  {
+   "text": "글",
+   "box": [
+    5884.0,
+    2184.0,
+    6043.0,
+    2428.0
+   ],
+   "det_score": 0.9992,
+   "branch": "old",
+   "src": [
+    "old",
+    102
+   ],
+   "global_order": 47,
+   "line_order": 1,
+   "order_in_line": 12
+  },
+  {
+   "text": "삭",
+   "box": [
+    5860.0,
+    2579.0,
+    6076.0,
+    2792.0
+   ],
+   "det_score": 0.9997,
+   "branch": "old",
+   "src": [
+    "old",
+    12
+   ],
+   "global_order": 48,
+   "line_order": 1,
+   "order_in_line": 13
+  },
+  {
+   "text": "흔",
+   "box": [
+    5871.0,
+    2996.0,
+    6046.0,
+    3226.0
+   ],
+   "det_score": 0.9997,
+   "branch": "old",
+   "src": [
+    "old",
+    16
+   ],
+   "global_order": 49,
+   "line_order": 1,
+   "order_in_line": 14
+  },
+  {
+   "text": "분",
+   "box": [
+    5842.0,
+    3656.0,
+    6047.0,
+    3904.0
+   ],
+   "det_score": 0.9997,
+   "branch": "old",
+   "src": [
+    "old",
+    18
+   ],
+   "global_order": 50,
+   "line_order": 1,
+   "order_in_line": 15
+  },
+  {
+   "text": "인",
+   "box": [
+    5891.0,
+    2787.0,
+    6048.0,
+    2994.0
+   ],
+   "det_score": 0.9995,
+   "branch": "old",
+   "src": [
+    "old",
+    43
+   ],
+   "global_order": 51,
+   "line_order": 1,
+   "order_in_line": 16
+  },
+  {
+   "text": "을",
+   "box": [
+    5871.0,
+    4953.0,
+    6045.0,
+    5200.0
+   ],
+   "det_score": 0.9991,
+   "branch": "old",
+   "src": [
+    "old",
+    121
+   ],
+   "global_order": 52,
+   "line_order": 1,
+   "order_in_line": 17
+  },
+  {
+   "text": "긔",
+   "box": [
+    5893.0,
+    5199.0,
+    6046.0,
+    5377.0
+   ],
+   "det_score": 0.9989,
+   "branch": "old",
+   "src": [
+    "old",
+    152
+   ],
+   "global_order": 53,
+   "line_order": 1,
+   "order_in_line": 18
+  },
+  {
+   "text": "젹",
+   "box": [
+    5894.0,
+    3231.0,
+    6049.0,
+    3473.0
+   ],
+   "det_score": 0.9989,
+   "branch": "old",
+   "src": [
+    "old",
+    153
+   ],
+   "global_order": 54,
+   "line_order": 1,
+   "order_in_line": 19
+  },
+  {
+   "text": "이",
+   "box": [
+    5889.0,
+    3473.0,
+    6049.0,
+    3661.0
+   ],
+   "det_score": 0.9988,
+   "branch": "old",
+   "src": [
+    "old",
+    160
+   ],
+   "global_order": 55,
+   "line_order": 1,
+   "order_in_line": 20
+  },
+  {
+   "text": "ᄌᆞ",
+   "box": [
+    5844.0,
+    2433.0,
+    6044.0,
+    2589.0
+   ],
+   "det_score": 0.9985,
+   "branch": "old",
+   "src": [
+    "old",
+    186
+   ],
+   "global_order": 56,
+   "line_order": 1,
+   "order_in_line": 21
+  },
+  {
+   "text": "ᄅᆡ",
+   "box": [
+    5895.0,
+    4500.0,
+    6047.0,
+    4699.0
+   ],
+   "det_score": 0.9983,
+   "branch": "old",
+   "src": [
+    "old",
+    203
+   ],
+   "global_order": 57,
+   "line_order": 1,
+   "order_in_line": 22
+  },
+  {
+   "text": "명",
+   "box": [
+    5902.0,
+    3907.0,
+    6044.0,
+    4159.0
+   ],
+   "det_score": 0.9973,
+   "branch": "old",
+   "src": [
+    "old",
+    243
+   ],
+   "global_order": 58,
+   "line_order": 1,
+   "order_in_line": 23
+  },
+  {
+   "text": "력",
+   "box": [
+    5895.0,
+    4693.0,
+    6048.0,
+    4954.0
+   ],
+   "det_score": 0.9959,
+   "branch": "old",
+   "src": [
+    "old",
+    269
+   ],
+   "global_order": 59,
+   "line_order": 1,
+   "order_in_line": 24
+  },
+  {
+   "text": "ᄒᆞ",
+   "box": [
+    5864.0,
+    4160.0,
+    6051.0,
+    4405.0
+   ],
+   "det_score": 0.8604,
+   "branch": "old",
+   "src": [
+    "old",
+    331
+   ],
+   "global_order": 60,
+   "line_order": 1,
+   "order_in_line": 25
+  },
+  {
+   "text": "고",
+   "box": [
+    5937.0,
+    4372.0,
+    6043.0,
+    4504.0
+   ],
+   "det_score": 0.6871,
+   "branch": "old",
+   "src": [
+    "old",
+    337
+   ],
+   "global_order": 61,
+   "line_order": 1,
+   "order_in_line": 26
+  },
+  {
+   "text": "운",
+   "box": [
+    5906.0,
+    4283.0,
+    6047.0,
+    4496.0
+   ],
+   "det_score": 0.137,
+   "branch": "old",
+   "src": [
+    "old",
+    346
+   ],
+   "global_order": 62,
+   "line_order": 1,
+   "order_in_line": 27
+  },
+  {
+   "text": "리",
+   "box": [
+    5499.0,
+    642.0,
+    5599.0,
+    783.0
+   ],
+   "det_score": 0.9995,
+   "branch": "old",
+   "src": [
+    "old",
+    44
+   ],
+   "global_order": 63,
+   "line_order": 2,
+   "order_in_line": 0
+  },
+  {
+   "text": "쿵",
+   "box": [
+    5484.0,
+    829.0,
+    5595.0,
+    973.0
+   ],
+   "det_score": 0.9994,
+   "branch": "old",
+   "src": [
+    "old",
+    60
+   ],
+   "global_order": 64,
+   "line_order": 2,
+   "order_in_line": 1
+  },
+  {
+   "text": "쿵",
+   "box": [
+    5479.0,
+    1012.0,
+    5585.0,
+    1175.0
+   ],
+   "det_score": 0.9994,
+   "branch": "old",
+   "src": [
+    "old",
+    61
+   ],
+   "global_order": 65,
+   "line_order": 2,
+   "order_in_line": 2
+  },
+  {
+   "text": "리",
+   "box": [
+    5488.0,
+    457.0,
+    5598.0,
+    605.0
+   ],
+   "det_score": 0.9991,
+   "branch": "old",
+   "src": [
+    "old",
+    119
+   ],
+   "global_order": 66,
+   "line_order": 2,
+   "order_in_line": 3
+  },
+  {
+   "text": "나",
+   "box": [
+    5481.0,
+    1549.0,
+    5621.0,
+    1696.0
+   ],
+   "det_score": 0.999,
+   "branch": "old",
+   "src": [
+    "old",
+    126
+   ],
+   "global_order": 67,
+   "line_order": 2,
+   "order_in_line": 4
+  },
+  {
+   "text": "ᄃᅶ",
+   "box": [
+    5474.0,
+    1222.0,
+    5614.0,
+    1354.0
+   ],
+   "det_score": 0.9987,
+   "branch": "old",
+   "src": [
+    "old",
+    170
+   ],
+   "global_order": 68,
+   "line_order": 2,
+   "order_in_line": 5
+  },
+  {
+   "text": "인",
+   "box": [
+    5496.0,
+    1407.0,
+    5597.0,
+    1528.0
+   ],
+   "det_score": 0.9983,
+   "branch": "old",
+   "src": [
+    "old",
+    200
+   ],
+   "global_order": 69,
+   "line_order": 2,
+   "order_in_line": 6
+  },
+  {
+   "text": "호",
+   "box": [
+    5646.0,
+    984.0,
+    5735.0,
+    1106.0
+   ],
+   "det_score": 0.2046,
+   "branch": "old",
+   "src": [
+    "old",
+    343
+   ],
+   "global_order": 70,
+   "line_order": 2,
+   "order_in_line": 7
+  },
+  {
+   "text": "歷",
+   "box": [
+    5644.0,
+    464.0,
+    5761.0,
+    592.0
+   ],
+   "det_score": 0.8503,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    132
+   ],
+   "global_order": 71,
+   "line_order": 2,
+   "order_in_line": 8
+  },
+  {
+   "text": "歷",
+   "box": [
+    5641.0,
+    634.0,
+    5757.0,
+    758.0
+   ],
+   "det_score": 0.659,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    202
+   ],
+   "global_order": 72,
+   "line_order": 2,
+   "order_in_line": 9
+  },
+  {
+   "text": "乃",
+   "box": [
+    5651.0,
+    1550.0,
+    5750.0,
+    1670.0
+   ],
+   "det_score": 0.5505,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    242
+   ],
+   "global_order": 73,
+   "line_order": 2,
+   "order_in_line": 10
+  },
+  {
+   "text": "人",
+   "box": [
+    5638.0,
+    1375.0,
+    5769.0,
+    1485.0
+   ],
+   "det_score": 0.4396,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    286
+   ],
+   "global_order": 74,
+   "line_order": 2,
+   "order_in_line": 11
+  },
+  {
+   "text": "道",
+   "box": [
+    5632.0,
+    1188.0,
+    5768.0,
+    1327.0
+   ],
+   "det_score": 0.2308,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    356
+   ],
+   "global_order": 75,
+   "line_order": 2,
+   "order_in_line": 12
+  },
+  {
+   "text": "室",
+   "box": [
+    5648.0,
+    802.0,
+    5745.0,
+    910.0
+   ],
+   "det_score": 0.1773,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    382
+   ],
+   "global_order": 76,
+   "line_order": 2,
+   "order_in_line": 13
+  },
+  {
+   "text": "록",
+   "box": [
+    5534.0,
+    2183.0,
+    5705.0,
+    2434.0
+   ],
+   "det_score": 0.9987,
+   "branch": "old",
+   "src": [
+    "old",
+    176
+   ],
+   "global_order": 77,
+   "line_order": 2,
+   "order_in_line": 14
+  },
+  {
+   "text": "ᄒᆞ",
+   "box": [
+    5525.0,
+    3338.0,
+    5711.0,
+    3579.0
+   ],
+   "det_score": 0.9995,
+   "branch": "old",
+   "src": [
+    "old",
+    49
+   ],
+   "global_order": 78,
+   "line_order": 2,
+   "order_in_line": 15
+  },
+  {
+   "text": "공",
+   "box": [
+    5564.0,
+    3990.0,
+    5714.0,
+    4210.0
+   ],
+   "det_score": 0.9995,
+   "branch": "old",
+   "src": [
+    "old",
+    57
+   ],
+   "global_order": 79,
+   "line_order": 2,
+   "order_in_line": 16
+  },
+  {
+   "text": "인",
+   "box": [
+    5555.0,
+    4611.0,
+    5721.0,
+    4810.0
+   ],
+   "det_score": 0.9994,
+   "branch": "old",
+   "src": [
+    "old",
+    65
+   ],
+   "global_order": 80,
+   "line_order": 2,
+   "order_in_line": 17
+  },
+  {
+   "text": "공",
+   "box": [
+    5562.0,
+    4210.0,
+    5721.0,
+    4424.0
+   ],
+   "det_score": 0.9994,
+   "branch": "old",
+   "src": [
+    "old",
+    67
+   ],
+   "global_order": 81,
+   "line_order": 2,
+   "order_in_line": 18
+  },
+  {
+   "text": "의",
+   "box": [
+    5568.0,
+    5181.0,
+    5717.0,
+    5402.0
+   ],
+   "det_score": 0.9993,
+   "branch": "old",
+   "src": [
+    "old",
+    78
+   ],
+   "global_order": 82,
+   "line_order": 2,
+   "order_in_line": 19
+  },
+  {
+   "text": "이",
+   "box": [
+    5563.0,
+    4816.0,
+    5716.0,
+    4997.0
+   ],
+   "det_score": 0.9993,
+   "branch": "old",
+   "src": [
+    "old",
+    81
+   ],
+   "global_order": 83,
+   "line_order": 2,
+   "order_in_line": 20
+  },
+  {
+   "text": "이",
+   "box": [
+    5562.0,
+    4996.0,
+    5714.0,
+    5181.0
+   ],
+   "det_score": 0.9991,
+   "branch": "old",
+   "src": [
+    "old",
+    108
+   ],
+   "global_order": 84,
+   "line_order": 2,
+   "order_in_line": 21
+  },
+  {
+   "text": "ᄒᆞ",
+   "box": [
+    5522.0,
+    2420.0,
+    5706.0,
+    2640.0
+   ],
+   "det_score": 0.999,
+   "branch": "old",
+   "src": [
+    "old",
+    127
+   ],
+   "global_order": 85,
+   "line_order": 2,
+   "order_in_line": 22
+  },
+  {
+   "text": "젹",
+   "box": [
+    5540.0,
+    3074.0,
+    5717.0,
+    3334.0
+   ],
+   "det_score": 0.999,
+   "branch": "old",
+   "src": [
+    "old",
+    132
+   ],
+   "global_order": 86,
+   "line_order": 2,
+   "order_in_line": 23
+  },
+  {
+   "text": "력",
+   "box": [
+    5551.0,
+    2831.0,
+    5719.0,
+    3075.0
+   ],
+   "det_score": 0.9989,
+   "branch": "old",
+   "src": [
+    "old",
+    146
+   ],
+   "global_order": 87,
+   "line_order": 2,
+   "order_in_line": 24
+  },
+  {
+   "text": "ᄂᆞᆯ",
+   "box": [
+    5548.0,
+    3771.0,
+    5713.0,
+    3984.0
+   ],
+   "det_score": 0.9984,
+   "branch": "old",
+   "src": [
+    "old",
+    196
+   ],
+   "global_order": 88,
+   "line_order": 2,
+   "order_in_line": 25
+  },
+  {
+   "text": "도",
+   "box": [
+    5584.0,
+    4432.0,
+    5713.0,
+    4602.0
+   ],
+   "det_score": 0.9978,
+   "branch": "old",
+   "src": [
+    "old",
+    230
+   ],
+   "global_order": 89,
+   "line_order": 2,
+   "order_in_line": 26
+  },
+  {
+   "text": "미",
+   "box": [
+    5554.0,
+    2642.0,
+    5707.0,
+    2831.0
+   ],
+   "det_score": 0.9976,
+   "branch": "old",
+   "src": [
+    "old",
+    232
+   ],
+   "global_order": 90,
+   "line_order": 2,
+   "order_in_line": 27
+  },
+  {
+   "text": "거",
+   "box": [
+    5560.0,
+    3582.0,
+    5708.0,
+    3770.0
+   ],
+   "det_score": 0.997,
+   "branch": "old",
+   "src": [
+    "old",
+    253
+   ],
+   "global_order": 91,
+   "line_order": 2,
+   "order_in_line": 28
+  },
+  {
+   "text": "래",
+   "box": [
+    5114.0,
+    1185.0,
+    5231.0,
+    1345.0
+   ],
+   "det_score": 0.9997,
+   "branch": "old",
+   "src": [
+    "old",
+    19
+   ],
+   "global_order": 92,
+   "line_order": 3,
+   "order_in_line": 0
+  },
+  {
+   "text": "ᄋᆑᆫ",
+   "box": [
+    5122.0,
+    1021.0,
+    5233.0,
+    1170.0
+   ],
+   "det_score": 0.9995,
+   "branch": "old",
+   "src": [
+    "old",
+    38
+   ],
+   "global_order": 93,
+   "line_order": 3,
+   "order_in_line": 1
+  },
+  {
+   "text": "ᄐᆕ",
+   "box": [
+    5120.0,
+    625.0,
+    5234.0,
+    768.0
+   ],
+   "det_score": 0.9994,
+   "branch": "old",
+   "src": [
+    "old",
+    66
+   ],
+   "global_order": 94,
+   "line_order": 3,
+   "order_in_line": 2
+  },
+  {
+   "text": "이",
+   "box": [
+    5132.0,
+    784.0,
+    5230.0,
+    888.0
+   ],
+   "det_score": 0.9993,
+   "branch": "old",
+   "src": [
+    "old",
+    85
+   ],
+   "global_order": 95,
+   "line_order": 3,
+   "order_in_line": 3
+  },
+  {
+   "text": "충",
+   "box": [
+    5107.0,
+    443.0,
+    5234.0,
+    620.0
+   ],
+   "det_score": 0.9979,
+   "branch": "old",
+   "src": [
+    "old",
+    223
+   ],
+   "global_order": 96,
+   "line_order": 3,
+   "order_in_line": 4
+  },
+  {
+   "text": "칸",
+   "box": [
+    5116.0,
+    897.0,
+    5251.0,
+    1011.0
+   ],
+   "det_score": 0.9971,
+   "branch": "old",
+   "src": [
+    "old",
+    251
+   ],
+   "global_order": 97,
+   "line_order": 3,
+   "order_in_line": 5
+  },
+  {
+   "text": "채",
+   "box": [
+    5123.0,
+    1601.0,
+    5242.0,
+    1761.0
+   ],
+   "det_score": 0.997,
+   "branch": "old",
+   "src": [
+    "old",
+    254
+   ],
+   "global_order": 98,
+   "line_order": 3,
+   "order_in_line": 6
+  },
+  {
+   "text": "우",
+   "box": [
+    5118.0,
+    1462.0,
+    5237.0,
+    1596.0
+   ],
+   "det_score": 0.9969,
+   "branch": "old",
+   "src": [
+    "old",
+    257
+   ],
+   "global_order": 99,
+   "line_order": 3,
+   "order_in_line": 7
+  },
+  {
+   "text": "스",
+   "box": [
+    5129.0,
+    1346.0,
+    5239.0,
+    1456.0
+   ],
+   "det_score": 0.9592,
+   "branch": "old",
+   "src": [
+    "old",
+    327
+   ],
+   "global_order": 100,
+   "line_order": 3,
+   "order_in_line": 8
+  },
+  {
+   "text": "틧",
+   "box": [
+    5337.0,
+    624.0,
+    5404.0,
+    732.0
+   ],
+   "det_score": 0.2089,
+   "branch": "old",
+   "src": [
+    "old",
+    342
+   ],
+   "global_order": 101,
+   "line_order": 3,
+   "order_in_line": 9
+  },
+  {
+   "text": "才",
+   "box": [
+    5286.0,
+    1623.0,
+    5386.0,
+    1750.0
+   ],
+   "det_score": 0.5778,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    230
+   ],
+   "global_order": 102,
+   "line_order": 3,
+   "order_in_line": 10
+  },
+  {
+   "text": "従",
+   "box": [
+    5288.0,
+    476.0,
+    5405.0,
+    598.0
+   ],
+   "det_score": 0.5461,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    244
+   ],
+   "global_order": 103,
+   "line_order": 3,
+   "order_in_line": 11
+  },
+  {
+   "text": "無",
+   "box": [
+    5284.0,
+    1486.0,
+    5402.0,
+    1606.0
+   ],
+   "det_score": 0.361,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    309
+   ],
+   "global_order": 104,
+   "line_order": 3,
+   "order_in_line": 12
+  },
+  {
+   "text": "是",
+   "box": [
+    5277.0,
+    1351.0,
+    5414.0,
+    1472.0
+   ],
+   "det_score": 0.359,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    310
+   ],
+   "global_order": 105,
+   "line_order": 3,
+   "order_in_line": 13
+  },
+  {
+   "text": "𠩤",
+   "box": [
+    5282.0,
+    1035.0,
+    5395.0,
+    1158.0
+   ],
+   "det_score": 0.2671,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    342
+   ],
+   "global_order": 106,
+   "line_order": 3,
+   "order_in_line": 14
+  },
+  {
+   "text": "来",
+   "box": [
+    5281.0,
+    1189.0,
+    5418.0,
+    1322.0
+   ],
+   "det_score": 0.2118,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    364
+   ],
+   "global_order": 107,
+   "line_order": 3,
+   "order_in_line": 15
+  },
+  {
+   "text": "看",
+   "box": [
+    5289.0,
+    878.0,
+    5387.0,
+    1008.0
+   ],
+   "det_score": 0.1802,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    381
+   ],
+   "global_order": 108,
+   "line_order": 3,
+   "order_in_line": 16
+  },
+  {
+   "text": "부",
+   "box": [
+    5109.0,
+    1773.0,
+    5237.0,
+    1914.0
+   ],
+   "det_score": 0.9976,
+   "branch": "old",
+   "src": [
+    "old",
+    235
+   ],
+   "global_order": 109,
+   "line_order": 3,
+   "order_in_line": 17
+  },
+  {
+   "text": "補",
+   "box": [
+    5276.0,
+    1779.0,
+    5408.0,
+    1912.0
+   ],
+   "det_score": 0.7411,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    181
+   ],
+   "global_order": 110,
+   "line_order": 3,
+   "order_in_line": 18
+  },
+  {
+   "text": "ᄎᆞ",
+   "box": [
+    5126.0,
+    2183.0,
+    5338.0,
+    2408.0
+   ],
+   "det_score": 0.9981,
+   "branch": "old",
+   "src": [
+    "old",
+    213
+   ],
+   "global_order": 111,
+   "line_order": 3,
+   "order_in_line": 19
+  },
+  {
+   "text": "ᄒᆞᆫ",
+   "box": [
+    5146.0,
+    2798.0,
+    5334.0,
+    3042.0
+   ],
+   "det_score": 0.9998,
+   "branch": "old",
+   "src": [
+    "old",
+    0
+   ],
+   "global_order": 112,
+   "line_order": 3,
+   "order_in_line": 20
+  },
+  {
+   "text": "업",
+   "box": [
+    5201.0,
+    4801.0,
+    5355.0,
+    5057.0
+   ],
+   "det_score": 0.9994,
+   "branch": "old",
+   "src": [
+    "old",
+    69
+   ],
+   "global_order": 113,
+   "line_order": 3,
+   "order_in_line": 21
+  },
+  {
+   "text": "하",
+   "box": [
+    5203.0,
+    5196.0,
+    5398.0,
+    5377.0
+   ],
+   "det_score": 0.9992,
+   "branch": "old",
+   "src": [
+    "old",
+    97
+   ],
+   "global_order": 114,
+   "line_order": 3,
+   "order_in_line": 22
+  },
+  {
+   "text": "ᄅᆡ",
+   "box": [
+    5195.0,
+    3866.0,
+    5347.0,
+    4086.0
+   ],
+   "det_score": 0.9991,
+   "branch": "old",
+   "src": [
+    "old",
+    116
+   ],
+   "global_order": 115,
+   "line_order": 3,
+   "order_in_line": 23
+  },
+  {
+   "text": "죄",
+   "box": [
+    5183.0,
+    4573.0,
+    5351.0,
+    4800.0
+   ],
+   "det_score": 0.9988,
+   "branch": "old",
+   "src": [
+    "old",
+    158
+   ],
+   "global_order": 116,
+   "line_order": 3,
+   "order_in_line": 24
+  },
+  {
+   "text": "번",
+   "box": [
+    5188.0,
+    3047.0,
+    5342.0,
+    3254.0
+   ],
+   "det_score": 0.9988,
+   "branch": "old",
+   "src": [
+    "old",
+    161
+   ],
+   "global_order": 117,
+   "line_order": 3,
+   "order_in_line": 25
+  },
+  {
+   "text": "원",
+   "box": [
+    5203.0,
+    3628.0,
+    5346.0,
+    3863.0
+   ],
+   "det_score": 0.9987,
+   "branch": "old",
+   "src": [
+    "old",
+    172
+   ],
+   "global_order": 118,
+   "line_order": 3,
+   "order_in_line": 26
+  },
+  {
+   "text": "ᄌᆡ",
+   "box": [
+    5180.0,
+    4399.0,
+    5350.0,
+    4579.0
+   ],
+   "det_score": 0.9985,
+   "branch": "old",
+   "src": [
+    "old",
+    189
+   ],
+   "global_order": 119,
+   "line_order": 3,
+   "order_in_line": 27
+  },
+  {
+   "text": "이",
+   "box": [
+    5205.0,
+    4087.0,
+    5341.0,
+    4246.0
+   ],
+   "det_score": 0.9981,
+   "branch": "old",
+   "src": [
+    "old",
+    215
+   ],
+   "global_order": 120,
+   "line_order": 3,
+   "order_in_line": 28
+  },
+  {
+   "text": "례",
+   "box": [
+    5175.0,
+    2398.0,
+    5345.0,
+    2594.0
+   ],
+   "det_score": 0.997,
+   "branch": "old",
+   "src": [
+    "old",
+    252
+   ],
+   "global_order": 121,
+   "line_order": 3,
+   "order_in_line": 29
+  },
+  {
+   "text": "니",
+   "box": [
+    5222.0,
+    3452.0,
+    5345.0,
+    3622.0
+   ],
+   "det_score": 0.9967,
+   "branch": "old",
+   "src": [
+    "old",
+    260
+   ],
+   "global_order": 122,
+   "line_order": 3,
+   "order_in_line": 30
+  },
+  {
+   "text": "로",
+   "box": [
+    5204.0,
+    2599.0,
+    5336.0,
+    2800.0
+   ],
+   "det_score": 0.9951,
+   "branch": "old",
+   "src": [
+    "old",
+    281
+   ],
+   "global_order": 123,
+   "line_order": 3,
+   "order_in_line": 31
+  },
+  {
+   "text": "ᄂᆞᆫ",
+   "box": [
+    5169.0,
+    4253.0,
+    5348.0,
+    4401.0
+   ],
+   "det_score": 0.9943,
+   "branch": "old",
+   "src": [
+    "old",
+    288
+   ],
+   "global_order": 124,
+   "line_order": 3,
+   "order_in_line": 32
+  },
+  {
+   "text": "셔",
+   "box": [
+    5200.0,
+    5053.0,
+    5354.0,
+    5210.0
+   ],
+   "det_score": 0.9919,
+   "branch": "old",
+   "src": [
+    "old",
+    304
+   ],
+   "global_order": 125,
+   "line_order": 3,
+   "order_in_line": 33
+  },
+  {
+   "text": "보",
+   "box": [
+    5213.0,
+    3261.0,
+    5352.0,
+    3457.0
+   ],
+   "det_score": 0.9892,
+   "branch": "old",
+   "src": [
+    "old",
+    309
+   ],
+   "global_order": 126,
+   "line_order": 3,
+   "order_in_line": 34
+  },
+  {
+   "text": "ᄉᆡᆼ",
+   "box": [
+    4779.0,
+    818.0,
+    4879.0,
+    956.0
+   ],
+   "det_score": 0.9997,
+   "branch": "old",
+   "src": [
+    "old",
+    13
+   ],
+   "global_order": 127,
+   "line_order": 4,
+   "order_in_line": 0
+  },
+  {
+   "text": "텬",
+   "box": [
+    4779.0,
+    446.0,
+    4901.0,
+    597.0
+   ],
+   "det_score": 0.9995,
+   "branch": "old",
+   "src": [
+    "old",
+    52
+   ],
+   "global_order": 128,
+   "line_order": 4,
+   "order_in_line": 1
+  },
+  {
+   "text": "시",
+   "box": [
+    4764.0,
+    1168.0,
+    4887.0,
+    1317.0
+   ],
+   "det_score": 0.9993,
+   "branch": "old",
+   "src": [
+    "old",
+    75
+   ],
+   "global_order": 129,
+   "line_order": 4,
+   "order_in_line": 2
+  },
+  {
+   "text": "ᄋᆔ",
+   "box": [
+    4773.0,
+    993.0,
+    4887.0,
+    1150.0
+   ],
+   "det_score": 0.9992,
+   "branch": "old",
+   "src": [
+    "old",
+    89
+   ],
+   "global_order": 130,
+   "line_order": 4,
+   "order_in_line": 3
+  },
+  {
+   "text": "환",
+   "box": [
+    4782.0,
+    635.0,
+    4914.0,
+    804.0
+   ],
+   "det_score": 0.7603,
+   "branch": "old",
+   "src": [
+    "old",
+    334
+   ],
+   "global_order": 131,
+   "line_order": 4,
+   "order_in_line": 4
+  },
+  {
+   "text": "간",
+   "box": [
+    4921.0,
+    1187.0,
+    5017.0,
+    1296.0
+   ],
+   "det_score": 0.4299,
+   "branch": "old",
+   "src": [
+    "old",
+    341
+   ],
+   "global_order": 132,
+   "line_order": 4,
+   "order_in_line": 5
+  },
+  {
+   "text": "天",
+   "box": [
+    4929.0,
+    469.0,
+    5055.0,
+    586.0
+   ],
+   "det_score": 0.8349,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    144
+   ],
+   "global_order": 133,
+   "line_order": 4,
+   "order_in_line": 6
+  },
+  {
+   "text": "人",
+   "box": [
+    4919.0,
+    1012.0,
+    5035.0,
+    1119.0
+   ],
+   "det_score": 0.5364,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    249
+   ],
+   "global_order": 134,
+   "line_order": 4,
+   "order_in_line": 7
+  },
+  {
+   "text": "幻",
+   "box": [
+    4926.0,
+    644.0,
+    5050.0,
+    763.0
+   ],
+   "det_score": 0.4102,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    297
+   ],
+   "global_order": 135,
+   "line_order": 4,
+   "order_in_line": 8
+  },
+  {
+   "text": "形",
+   "box": [
+    4921.0,
+    827.0,
+    5026.0,
+    961.0
+   ],
+   "det_score": 0.3842,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    302
+   ],
+   "global_order": 136,
+   "line_order": 4,
+   "order_in_line": 9
+  },
+  {
+   "text": "ᄂᆞᆯ",
+   "box": [
+    4790.0,
+    2188.0,
+    4975.0,
+    2385.0
+   ],
+   "det_score": 0.9923,
+   "branch": "old",
+   "src": [
+    "old",
+    300
+   ],
+   "global_order": 137,
+   "line_order": 4,
+   "order_in_line": 10
+  },
+  {
+   "text": "ᄒᆞ",
+   "box": [
+    4805.0,
+    4833.0,
+    4984.0,
+    5052.0
+   ],
+   "det_score": 0.9997,
+   "branch": "old",
+   "src": [
+    "old",
+    15
+   ],
+   "global_order": 138,
+   "line_order": 4,
+   "order_in_line": 11
+  },
+  {
+   "text": "환",
+   "box": [
+    4826.0,
+    4390.0,
+    5012.0,
+    4628.0
+   ],
+   "det_score": 0.9996,
+   "branch": "old",
+   "src": [
+    "old",
+    24
+   ],
+   "global_order": 139,
+   "line_order": 4,
+   "order_in_line": 12
+  },
+  {
+   "text": "을",
+   "box": [
+    4813.0,
+    4133.0,
+    4978.0,
+    4389.0
+   ],
+   "det_score": 0.9995,
+   "branch": "old",
+   "src": [
+    "old",
+    48
+   ],
+   "global_order": 140,
+   "line_order": 4,
+   "order_in_line": 13
+  },
+  {
+   "text": "형",
+   "box": [
+    4830.0,
+    3590.0,
+    4976.0,
+    3861.0
+   ],
+   "det_score": 0.999,
+   "branch": "old",
+   "src": [
+    "old",
+    136
+   ],
+   "global_order": 141,
+   "line_order": 4,
+   "order_in_line": 14
+  },
+  {
+   "text": "을",
+   "box": [
+    4823.0,
+    2383.0,
+    4980.0,
+    2616.0
+   ],
+   "det_score": 0.9989,
+   "branch": "old",
+   "src": [
+    "old",
+    151
+   ],
+   "global_order": 142,
+   "line_order": 4,
+   "order_in_line": 15
+  },
+  {
+   "text": "용",
+   "box": [
+    4840.0,
+    3864.0,
+    4971.0,
+    4124.0
+   ],
+   "det_score": 0.9987,
+   "branch": "old",
+   "src": [
+    "old",
+    175
+   ],
+   "global_order": 143,
+   "line_order": 4,
+   "order_in_line": 16
+  },
+  {
+   "text": "셰",
+   "box": [
+    4817.0,
+    5190.0,
+    4987.0,
+    5385.0
+   ],
+   "det_score": 0.9981,
+   "branch": "old",
+   "src": [
+    "old",
+    214
+   ],
+   "global_order": 144,
+   "line_order": 4,
+   "order_in_line": 17
+  },
+  {
+   "text": "못",
+   "box": [
+    4822.0,
+    3019.0,
+    4992.0,
+    3249.0
+   ],
+   "det_score": 0.9979,
+   "branch": "old",
+   "src": [
+    "old",
+    226
+   ],
+   "global_order": 145,
+   "line_order": 4,
+   "order_in_line": 18
+  },
+  {
+   "text": "깁",
+   "box": [
+    4836.0,
+    2619.0,
+    4978.0,
+    2853.0
+   ],
+   "det_score": 0.9972,
+   "branch": "old",
+   "src": [
+    "old",
+    244
+   ],
+   "global_order": 146,
+   "line_order": 4,
+   "order_in_line": 19
+  },
+  {
+   "text": "지",
+   "box": [
+    4819.0,
+    2856.0,
+    4980.0,
+    3019.0
+   ],
+   "det_score": 0.9966,
+   "branch": "old",
+   "src": [
+    "old",
+    262
+   ],
+   "global_order": 147,
+   "line_order": 4,
+   "order_in_line": 20
+  },
+  {
+   "text": "여",
+   "box": [
+    4821.0,
+    5052.0,
+    4983.0,
+    5200.0
+   ],
+   "det_score": 0.9949,
+   "branch": "old",
+   "src": [
+    "old",
+    282
+   ],
+   "global_order": 148,
+   "line_order": 4,
+   "order_in_line": 21
+  },
+  {
+   "text": "토",
+   "box": [
+    4851.0,
+    4629.0,
+    4986.0,
+    4833.0
+   ],
+   "det_score": 0.9922,
+   "branch": "old",
+   "src": [
+    "old",
+    301
+   ],
+   "global_order": 149,
+   "line_order": 4,
+   "order_in_line": 22
+  },
+  {
+   "text": "ᄒᆞ",
+   "box": [
+    4815.0,
+    3232.0,
+    4984.0,
+    3467.0
+   ],
+   "det_score": 0.9677,
+   "branch": "old",
+   "src": [
+    "old",
+    325
+   ],
+   "global_order": 150,
+   "line_order": 4,
+   "order_in_line": 23
+  },
+  {
+   "text": "고",
+   "box": [
+    4870.0,
+    3469.0,
+    4981.0,
+    3593.0
+   ],
+   "det_score": 0.6591,
+   "branch": "old",
+   "src": [
+    "old",
+    338
+   ],
+   "global_order": 151,
+   "line_order": 4,
+   "order_in_line": 24
+  },
+  {
+   "text": "나",
+   "box": [
+    4383.0,
+    599.0,
+    4530.0,
+    746.0
+   ],
+   "det_score": 0.9995,
+   "branch": "old",
+   "src": [
+    "old",
+    45
+   ],
+   "global_order": 152,
+   "line_order": 5,
+   "order_in_line": 0
+  },
+  {
+   "text": "왕",
+   "box": [
+    4397.0,
+    762.0,
+    4528.0,
+    915.0
+   ],
+   "det_score": 0.9994,
+   "branch": "old",
+   "src": [
+    "old",
+    71
+   ],
+   "global_order": 153,
+   "line_order": 5,
+   "order_in_line": 1
+  },
+  {
+   "text": "버",
+   "box": [
+    4374.0,
+    445.0,
+    4500.0,
+    583.0
+   ],
+   "det_score": 0.9992,
+   "branch": "old",
+   "src": [
+    "old",
+    99
+   ],
+   "global_order": 154,
+   "line_order": 5,
+   "order_in_line": 2
+  },
+  {
+   "text": "다",
+   "box": [
+    4396.0,
+    1108.0,
+    4538.0,
+    1257.0
+   ],
+   "det_score": 0.9991,
+   "branch": "old",
+   "src": [
+    "old",
+    109
+   ],
+   "global_order": 155,
+   "line_order": 5,
+   "order_in_line": 3
+  },
+  {
+   "text": "왕",
+   "box": [
+    4398.0,
+    939.0,
+    4534.0,
+    1089.0
+   ],
+   "det_score": 0.9991,
+   "branch": "old",
+   "src": [
+    "old",
+    115
+   ],
+   "global_order": 156,
+   "line_order": 5,
+   "order_in_line": 4
+  },
+  {
+   "text": "스",
+   "box": [
+    4411.0,
+    1264.0,
+    4531.0,
+    1393.0
+   ],
+   "det_score": 0.9902,
+   "branch": "old",
+   "src": [
+    "old",
+    308
+   ],
+   "global_order": 157,
+   "line_order": 5,
+   "order_in_line": 5
+  },
+  {
+   "text": "는",
+   "box": [
+    4592.0,
+    777.0,
+    4652.0,
+    904.0
+   ],
+   "det_score": 0.1266,
+   "branch": "old",
+   "src": [
+    "old",
+    347
+   ],
+   "global_order": 158,
+   "line_order": 5,
+   "order_in_line": 6
+  },
+  {
+   "text": "被",
+   "box": [
+    4537.0,
+    441.0,
+    4671.0,
+    583.0
+   ],
+   "det_score": 0.7684,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    170
+   ],
+   "global_order": 159,
+   "line_order": 5,
+   "order_in_line": 7
+  },
+  {
+   "text": "那",
+   "box": [
+    4543.0,
+    612.0,
+    4668.0,
+    743.0
+   ],
+   "det_score": 0.6686,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    197
+   ],
+   "global_order": 160,
+   "line_order": 5,
+   "order_in_line": 8
+  },
+  {
+   "text": "大",
+   "box": [
+    4558.0,
+    1115.0,
+    4684.0,
+    1234.0
+   ],
+   "det_score": 0.6089,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    218
+   ],
+   "global_order": 161,
+   "line_order": 5,
+   "order_in_line": 9
+  },
+  {
+   "text": "士",
+   "box": [
+    4568.0,
+    1264.0,
+    4663.0,
+    1364.0
+   ],
+   "det_score": 0.3508,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    315
+   ],
+   "global_order": 162,
+   "line_order": 5,
+   "order_in_line": 10
+  },
+  {
+   "text": "茫",
+   "box": [
+    4558.0,
+    944.0,
+    4668.0,
+    1081.0
+   ],
+   "det_score": 0.105,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    413
+   ],
+   "global_order": 163,
+   "line_order": 5,
+   "order_in_line": 11
+  },
+  {
+   "text": "샹",
+   "box": [
+    4458.0,
+    2185.0,
+    4655.0,
+    2411.0
+   ],
+   "det_score": 0.9997,
+   "branch": "old",
+   "src": [
+    "old",
+    7
+   ],
+   "global_order": 164,
+   "line_order": 5,
+   "order_in_line": 12
+  },
+  {
+   "text": "망",
+   "box": [
+    4465.0,
+    4414.0,
+    4646.0,
+    4609.0
+   ],
+   "det_score": 0.9997,
+   "branch": "old",
+   "src": [
+    "old",
+    10
+   ],
+   "global_order": 165,
+   "line_order": 5,
+   "order_in_line": 13
+  },
+  {
+   "text": "망",
+   "box": [
+    4468.0,
+    4609.0,
+    4656.0,
+    4821.0
+   ],
+   "det_score": 0.9996,
+   "branch": "old",
+   "src": [
+    "old",
+    33
+   ],
+   "global_order": 166,
+   "line_order": 5,
+   "order_in_line": 14
+  },
+  {
+   "text": "대",
+   "box": [
+    4433.0,
+    4823.0,
+    4629.0,
+    5020.0
+   ],
+   "det_score": 0.9992,
+   "branch": "old",
+   "src": [
+    "old",
+    101
+   ],
+   "global_order": 167,
+   "line_order": 5,
+   "order_in_line": 15
+  },
+  {
+   "text": "와",
+   "box": [
+    4485.0,
+    5156.0,
+    4686.0,
+    5384.0
+   ],
+   "det_score": 0.9989,
+   "branch": "old",
+   "src": [
+    "old",
+    155
+   ],
+   "global_order": 168,
+   "line_order": 5,
+   "order_in_line": 16
+  },
+  {
+   "text": "거",
+   "box": [
+    4453.0,
+    3827.0,
+    4611.0,
+    4020.0
+   ],
+   "det_score": 0.9988,
+   "branch": "old",
+   "src": [
+    "old",
+    168
+   ],
+   "global_order": 169,
+   "line_order": 5,
+   "order_in_line": 17
+  },
+  {
+   "text": "ᄒᆞ",
+   "box": [
+    4430.0,
+    3427.0,
+    4613.0,
+    3659.0
+   ],
+   "det_score": 0.9987,
+   "branch": "old",
+   "src": [
+    "old",
+    173
+   ],
+   "global_order": 170,
+   "line_order": 5,
+   "order_in_line": 18
+  },
+  {
+   "text": "져",
+   "box": [
+    4456.0,
+    2908.0,
+    4612.0,
+    3110.0
+   ],
+   "det_score": 0.9987,
+   "branch": "old",
+   "src": [
+    "old",
+    177
+   ],
+   "global_order": 171,
+   "line_order": 5,
+   "order_in_line": 19
+  },
+  {
+   "text": "시",
+   "box": [
+    4424.0,
+    4016.0,
+    4609.0,
+    4194.0
+   ],
+   "det_score": 0.9986,
+   "branch": "old",
+   "src": [
+    "old",
+    182
+   ],
+   "global_order": 172,
+   "line_order": 5,
+   "order_in_line": 20
+  },
+  {
+   "text": "가",
+   "box": [
+    4465.0,
+    3109.0,
+    4648.0,
+    3256.0
+   ],
+   "det_score": 0.9985,
+   "branch": "old",
+   "src": [
+    "old",
+    187
+   ],
+   "global_order": 173,
+   "line_order": 5,
+   "order_in_line": 21
+  },
+  {
+   "text": "라",
+   "box": [
+    4455.0,
+    4193.0,
+    4661.0,
+    4419.0
+   ],
+   "det_score": 0.9982,
+   "branch": "old",
+   "src": [
+    "old",
+    206
+   ],
+   "global_order": 174,
+   "line_order": 5,
+   "order_in_line": 22
+  },
+  {
+   "text": "게",
+   "box": [
+    4455.0,
+    3258.0,
+    4626.0,
+    3445.0
+   ],
+   "det_score": 0.998,
+   "branch": "old",
+   "src": [
+    "old",
+    219
+   ],
+   "global_order": 175,
+   "line_order": 5,
+   "order_in_line": 23
+  },
+  {
+   "text": "드",
+   "box": [
+    4466.0,
+    2745.0,
+    4611.0,
+    2906.0
+   ],
+   "det_score": 0.9966,
+   "branch": "old",
+   "src": [
+    "old",
+    261
+   ],
+   "global_order": 176,
+   "line_order": 5,
+   "order_in_line": 24
+  },
+  {
+   "text": "ᄉᆞ",
+   "box": [
+    4390.0,
+    5015.0,
+    4625.0,
+    5154.0
+   ],
+   "det_score": 0.9962,
+   "branch": "old",
+   "src": [
+    "old",
+    266
+   ],
+   "global_order": 177,
+   "line_order": 5,
+   "order_in_line": 25
+  },
+  {
+   "text": "ᄂᆞᆫ",
+   "box": [
+    4439.0,
+    3665.0,
+    4612.0,
+    3824.0
+   ],
+   "det_score": 0.9956,
+   "branch": "old",
+   "src": [
+    "old",
+    276
+   ],
+   "global_order": 178,
+   "line_order": 5,
+   "order_in_line": 26
+  },
+  {
+   "text": "로",
+   "box": [
+    4468.0,
+    2557.0,
+    4610.0,
+    2747.0
+   ],
+   "det_score": 0.9161,
+   "branch": "old",
+   "src": [
+    "old",
+    329
+   ],
+   "global_order": 179,
+   "line_order": 5,
+   "order_in_line": 27
+  },
+  {
+   "text": "으",
+   "box": [
+    4439.0,
+    2414.0,
+    4611.0,
+    2568.0
+   ],
+   "det_score": 0.7371,
+   "branch": "old",
+   "src": [
+    "old",
+    335
+   ],
+   "global_order": 180,
+   "line_order": 5,
+   "order_in_line": 28
+  },
+  {
+   "text": "塵",
+   "box": [
+    4193.0,
+    1536.0,
+    4338.0,
+    1682.0
+   ],
+   "det_score": 0.8799,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    116
+   ],
+   "global_order": 181,
+   "line_order": 6,
+   "order_in_line": 0
+  },
+  {
+   "text": "入",
+   "box": [
+    4181.0,
+    1234.0,
+    4306.0,
+    1345.0
+   ],
+   "det_score": 0.6969,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    191
+   ],
+   "global_order": 182,
+   "line_order": 6,
+   "order_in_line": 1
+  },
+  {
+   "text": "渺",
+   "box": [
+    4190.0,
+    639.0,
+    4304.0,
+    768.0
+   ],
+   "det_score": 0.645,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    208
+   ],
+   "global_order": 183,
+   "line_order": 6,
+   "order_in_line": 2
+  },
+  {
+   "text": "渺",
+   "box": [
+    4187.0,
+    466.0,
+    4302.0,
+    601.0
+   ],
+   "det_score": 0.5295,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    252
+   ],
+   "global_order": 184,
+   "line_order": 6,
+   "order_in_line": 3
+  },
+  {
+   "text": "紅",
+   "box": [
+    4183.0,
+    1377.0,
+    4307.0,
+    1505.0
+   ],
+   "det_score": 0.5165,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    256
+   ],
+   "global_order": 185,
+   "line_order": 6,
+   "order_in_line": 4
+  },
+  {
+   "text": "人",
+   "box": [
+    4186.0,
+    947.0,
+    4308.0,
+    1054.0
+   ],
+   "det_score": 0.5078,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    259
+   ],
+   "global_order": 186,
+   "line_order": 6,
+   "order_in_line": 5
+  },
+  {
+   "text": "携",
+   "box": [
+    4181.0,
+    1068.0,
+    4292.0,
+    1213.0
+   ],
+   "det_score": 0.3449,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    317
+   ],
+   "global_order": 187,
+   "line_order": 6,
+   "order_in_line": 6
+  },
+  {
+   "text": "真",
+   "box": [
+    4187.0,
+    792.0,
+    4304.0,
+    928.0
+   ],
+   "det_score": 0.3389,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    320
+   ],
+   "global_order": 188,
+   "line_order": 6,
+   "order_in_line": 7
+  },
+  {
+   "text": "묘",
+   "box": [
+    4111.0,
+    2201.0,
+    4259.0,
+    2411.0
+   ],
+   "det_score": 0.9974,
+   "branch": "old",
+   "src": [
+    "old",
+    240
+   ],
+   "global_order": 189,
+   "line_order": 6,
+   "order_in_line": 8
+  },
+  {
+   "text": "가",
+   "box": [
+    4124.0,
+    5151.0,
+    4336.0,
+    5362.0
+   ],
+   "det_score": 0.9998,
+   "branch": "old",
+   "src": [
+    "old",
+    1
+   ],
+   "global_order": 190,
+   "line_order": 6,
+   "order_in_line": 9
+  },
+  {
+   "text": "다",
+   "box": [
+    4111.0,
+    4982.0,
+    4317.0,
+    5145.0
+   ],
+   "det_score": 0.9997,
+   "branch": "old",
+   "src": [
+    "old",
+    11
+   ],
+   "global_order": 191,
+   "line_order": 6,
+   "order_in_line": 10
+  },
+  {
+   "text": "갓",
+   "box": [
+    4112.0,
+    4771.0,
+    4301.0,
+    4980.0
+   ],
+   "det_score": 0.9996,
+   "branch": "old",
+   "src": [
+    "old",
+    29
+   ],
+   "global_order": 192,
+   "line_order": 6,
+   "order_in_line": 11
+  },
+  {
+   "text": "인",
+   "box": [
+    4108.0,
+    2866.0,
+    4261.0,
+    3080.0
+   ],
+   "det_score": 0.9995,
+   "branch": "old",
+   "src": [
+    "old",
+    46
+   ],
+   "global_order": 193,
+   "line_order": 6,
+   "order_in_line": 12
+  },
+  {
+   "text": "진",
+   "box": [
+    4114.0,
+    2632.0,
+    4264.0,
+    2862.0
+   ],
+   "det_score": 0.9993,
+   "branch": "old",
+   "src": [
+    "old",
+    83
+   ],
+   "global_order": 194,
+   "line_order": 6,
+   "order_in_line": 13
+  },
+  {
+   "text": "이",
+   "box": [
+    4110.0,
+    3084.0,
+    4269.0,
+    3296.0
+   ],
+   "det_score": 0.999,
+   "branch": "old",
+   "src": [
+    "old",
+    133
+   ],
+   "global_order": 195,
+   "line_order": 6,
+   "order_in_line": 14
+  },
+  {
+   "text": "의",
+   "box": [
+    4114.0,
+    4247.0,
+    4272.0,
+    4443.0
+   ],
+   "det_score": 0.9989,
+   "branch": "old",
+   "src": [
+    "old",
+    148
+   ],
+   "global_order": 196,
+   "line_order": 6,
+   "order_in_line": 15
+  },
+  {
+   "text": "다",
+   "box": [
+    4112.0,
+    3291.0,
+    4302.0,
+    3446.0
+   ],
+   "det_score": 0.9987,
+   "branch": "old",
+   "src": [
+    "old",
+    174
+   ],
+   "global_order": 197,
+   "line_order": 6,
+   "order_in_line": 16
+  },
+  {
+   "text": "져",
+   "box": [
+    4108.0,
+    4586.0,
+    4276.0,
+    4780.0
+   ],
+   "det_score": 0.9986,
+   "branch": "old",
+   "src": [
+    "old",
+    184
+   ],
+   "global_order": 198,
+   "line_order": 6,
+   "order_in_line": 17
+  },
+  {
+   "text": "홍",
+   "box": [
+    4131.0,
+    3777.0,
+    4278.0,
+    4043.0
+   ],
+   "det_score": 0.9981,
+   "branch": "old",
+   "src": [
+    "old",
+    216
+   ],
+   "global_order": 199,
+   "line_order": 6,
+   "order_in_line": 18
+  },
+  {
+   "text": "묘",
+   "box": [
+    4126.0,
+    2416.0,
+    4267.0,
+    2629.0
+   ],
+   "det_score": 0.9975,
+   "branch": "old",
+   "src": [
+    "old",
+    239
+   ],
+   "global_order": 200,
+   "line_order": 6,
+   "order_in_line": 19
+  },
+  {
+   "text": "드",
+   "box": [
+    4115.0,
+    4441.0,
+    4272.0,
+    4589.0
+   ],
+   "det_score": 0.9958,
+   "branch": "old",
+   "src": [
+    "old",
+    270
+   ],
+   "global_order": 201,
+   "line_order": 6,
+   "order_in_line": 20
+  },
+  {
+   "text": "진",
+   "box": [
+    4126.0,
+    4041.0,
+    4267.0,
+    4242.0
+   ],
+   "det_score": 0.9958,
+   "branch": "old",
+   "src": [
+    "old",
+    271
+   ],
+   "global_order": 202,
+   "line_order": 6,
+   "order_in_line": 21
+  },
+  {
+   "text": "리",
+   "box": [
+    4118.0,
+    3445.0,
+    4277.0,
+    3662.0
+   ],
+   "det_score": 0.7055,
+   "branch": "old",
+   "src": [
+    "old",
+    336
+   ],
+   "global_order": 203,
+   "line_order": 6,
+   "order_in_line": 22
+  },
+  {
+   "text": "고",
+   "box": [
+    4152.0,
+    3636.0,
+    4278.0,
+    3776.0
+   ],
+   "det_score": 0.648,
+   "branch": "old",
+   "src": [
+    "old",
+    339
+   ],
+   "global_order": 204,
+   "line_order": 6,
+   "order_in_line": 23
+  },
+  {
+   "text": "인",
+   "box": [
+    4043.0,
+    926.0,
+    4147.0,
+    1039.0
+   ],
+   "det_score": 0.9996,
+   "branch": "old",
+   "src": [
+    "old",
+    20
+   ],
+   "global_order": 205,
+   "line_order": 7,
+   "order_in_line": 0
+  },
+  {
+   "text": "진",
+   "box": [
+    4029.0,
+    787.0,
+    4148.0,
+    918.0
+   ],
+   "det_score": 0.9995,
+   "branch": "old",
+   "src": [
+    "old",
+    41
+   ],
+   "global_order": 206,
+   "line_order": 7,
+   "order_in_line": 1
+  },
+  {
+   "text": "쉬",
+   "box": [
+    4036.0,
+    1053.0,
+    4149.0,
+    1190.0
+   ],
+   "det_score": 0.9992,
+   "branch": "old",
+   "src": [
+    "old",
+    93
+   ],
+   "global_order": 207,
+   "line_order": 7,
+   "order_in_line": 2
+  },
+  {
+   "text": "ᄆᅸ",
+   "box": [
+    4036.0,
+    630.0,
+    4169.0,
+    761.0
+   ],
+   "det_score": 0.9991,
+   "branch": "old",
+   "src": [
+    "old",
+    113
+   ],
+   "global_order": 208,
+   "line_order": 7,
+   "order_in_line": 3
+  },
+  {
+   "text": "훙",
+   "box": [
+    4044.0,
+    1357.0,
+    4155.0,
+    1541.0
+   ],
+   "det_score": 0.9982,
+   "branch": "old",
+   "src": [
+    "old",
+    209
+   ],
+   "global_order": 209,
+   "line_order": 7,
+   "order_in_line": 4
+  },
+  {
+   "text": "친",
+   "box": [
+    4049.0,
+    1554.0,
+    4160.0,
+    1697.0
+   ],
+   "det_score": 0.9946,
+   "branch": "old",
+   "src": [
+    "old",
+    287
+   ],
+   "global_order": 210,
+   "line_order": 7,
+   "order_in_line": 5
+  },
+  {
+   "text": "ᄋᆔ",
+   "box": [
+    4034.0,
+    1196.0,
+    4153.0,
+    1353.0
+   ],
+   "det_score": 0.9942,
+   "branch": "old",
+   "src": [
+    "old",
+    290
+   ],
+   "global_order": 211,
+   "line_order": 7,
+   "order_in_line": 6
+  },
+  {
+   "text": "만",
+   "box": [
+    4036.0,
+    462.0,
+    4182.0,
+    595.0
+   ],
+   "det_score": 0.9937,
+   "branch": "old",
+   "src": [
+    "old",
+    295
+   ],
+   "global_order": 212,
+   "line_order": 7,
+   "order_in_line": 7
+  },
+  {
+   "text": "인",
+   "box": [
+    3697.0,
+    458.0,
+    3801.0,
+    576.0
+   ],
+   "det_score": 0.9993,
+   "branch": "old",
+   "src": [
+    "old",
+    84
+   ],
+   "global_order": 213,
+   "line_order": 8,
+   "order_in_line": 0
+  },
+  {
+   "text": "등",
+   "box": [
+    3696.0,
+    586.0,
+    3798.0,
+    716.0
+   ],
+   "det_score": 0.9992,
+   "branch": "old",
+   "src": [
+    "old",
+    94
+   ],
+   "global_order": 214,
+   "line_order": 8,
+   "order_in_line": 1
+  },
+  {
+   "text": "디",
+   "box": [
+    3686.0,
+    963.0,
+    3791.0,
+    1091.0
+   ],
+   "det_score": 0.9991,
+   "branch": "old",
+   "src": [
+    "old",
+    112
+   ],
+   "global_order": 215,
+   "line_order": 8,
+   "order_in_line": 2
+  },
+  {
+   "text": "이",
+   "box": [
+    3691.0,
+    1086.0,
+    3798.0,
+    1208.0
+   ],
+   "det_score": 0.9989,
+   "branch": "old",
+   "src": [
+    "old",
+    156
+   ],
+   "global_order": 216,
+   "line_order": 8,
+   "order_in_line": 3
+  },
+  {
+   "text": "쾌",
+   "box": [
+    3674.0,
+    1214.0,
+    3796.0,
+    1358.0
+   ],
+   "det_score": 0.9986,
+   "branch": "old",
+   "src": [
+    "old",
+    179
+   ],
+   "global_order": 217,
+   "line_order": 8,
+   "order_in_line": 4
+  },
+  {
+   "text": "베",
+   "box": [
+    3678.0,
+    721.0,
+    3793.0,
+    837.0
+   ],
+   "det_score": 0.9978,
+   "branch": "old",
+   "src": [
+    "old",
+    228
+   ],
+   "global_order": 218,
+   "line_order": 8,
+   "order_in_line": 5
+  },
+  {
+   "text": "시",
+   "box": [
+    3644.0,
+    1525.0,
+    3804.0,
+    1676.0
+   ],
+   "det_score": 0.9953,
+   "branch": "old",
+   "src": [
+    "old",
+    279
+   ],
+   "global_order": 219,
+   "line_order": 8,
+   "order_in_line": 6
+  },
+  {
+   "text": "안",
+   "box": [
+    3689.0,
+    843.0,
+    3816.0,
+    956.0
+   ],
+   "det_score": 0.9948,
+   "branch": "old",
+   "src": [
+    "old",
+    284
+   ],
+   "global_order": 220,
+   "line_order": 8,
+   "order_in_line": 7
+  },
+  {
+   "text": "왼",
+   "box": [
+    3694.0,
+    1362.0,
+    3799.0,
+    1517.0
+   ],
+   "det_score": 0.9929,
+   "branch": "old",
+   "src": [
+    "old",
+    299
+   ],
+   "global_order": 221,
+   "line_order": 8,
+   "order_in_line": 8
+  },
+  {
+   "text": "도",
+   "box": [
+    3837.0,
+    1554.0,
+    3926.0,
+    1662.0
+   ],
+   "det_score": 0.1434,
+   "branch": "old",
+   "src": [
+    "old",
+    345
+   ],
+   "global_order": 222,
+   "line_order": 8,
+   "order_in_line": 9
+  },
+  {
+   "text": "引",
+   "box": [
+    3839.0,
+    464.0,
+    3932.0,
+    586.0
+   ],
+   "det_score": 0.9773,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    58
+   ],
+   "global_order": 223,
+   "line_order": 8,
+   "order_in_line": 10
+  },
+  {
+   "text": "頑",
+   "box": [
+    3811.0,
+    1378.0,
+    3944.0,
+    1521.0
+   ],
+   "det_score": 0.8642,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    125
+   ],
+   "global_order": 224,
+   "line_order": 8,
+   "order_in_line": 11
+  },
+  {
+   "text": "登",
+   "box": [
+    3830.0,
+    597.0,
+    3954.0,
+    717.0
+   ],
+   "det_score": 0.8223,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    149
+   ],
+   "global_order": 225,
+   "line_order": 8,
+   "order_in_line": 12
+  },
+  {
+   "text": "塊",
+   "box": [
+    3814.0,
+    1219.0,
+    3956.0,
+    1362.0
+   ],
+   "det_score": 0.8209,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    150
+   ],
+   "global_order": 226,
+   "line_order": 8,
+   "order_in_line": 13
+  },
+  {
+   "text": "彼",
+   "box": [
+    3826.0,
+    728.0,
+    3950.0,
+    853.0
+   ],
+   "det_score": 0.634,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    211
+   ],
+   "global_order": 227,
+   "line_order": 8,
+   "order_in_line": 14
+  },
+  {
+   "text": "的",
+   "box": [
+    3822.0,
+    1022.0,
+    3939.0,
+    1130.0
+   ],
+   "det_score": 0.5727,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    232
+   ],
+   "global_order": 228,
+   "line_order": 8,
+   "order_in_line": 15
+  },
+  {
+   "text": "一",
+   "box": [
+    3832.0,
+    1139.0,
+    3932.0,
+    1212.0
+   ],
+   "det_score": 0.3553,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    313
+   ],
+   "global_order": 229,
+   "line_order": 8,
+   "order_in_line": 16
+  },
+  {
+   "text": "岸",
+   "box": [
+    3834.0,
+    870.0,
+    3919.0,
+    1017.0
+   ],
+   "det_score": 0.3417,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    319
+   ],
+   "global_order": 230,
+   "line_order": 8,
+   "order_in_line": 17
+  },
+  {
+   "text": "필",
+   "box": [
+    3740.0,
+    2175.0,
+    3902.0,
+    2436.0
+   ],
+   "det_score": 0.9994,
+   "branch": "old",
+   "src": [
+    "old",
+    70
+   ],
+   "global_order": 231,
+   "line_order": 8,
+   "order_in_line": 18
+  },
+  {
+   "text": "ᄒᆞᆫ",
+   "box": [
+    3735.0,
+    3589.0,
+    3910.0,
+    3846.0
+   ],
+   "det_score": 0.9996,
+   "branch": "old",
+   "src": [
+    "old",
+    28
+   ],
+   "global_order": 232,
+   "line_order": 8,
+   "order_in_line": 19
+  },
+  {
+   "text": "경",
+   "box": [
+    3756.0,
+    2443.0,
+    3905.0,
+    2660.0
+   ],
+   "det_score": 0.9993,
+   "branch": "old",
+   "src": [
+    "old",
+    77
+   ],
+   "global_order": 233,
+   "line_order": 8,
+   "order_in_line": 20
+  },
+  {
+   "text": "완",
+   "box": [
+    3768.0,
+    4259.0,
+    3947.0,
+    4451.0
+   ],
+   "det_score": 0.999,
+   "branch": "old",
+   "src": [
+    "old",
+    123
+   ],
+   "global_order": 234,
+   "line_order": 8,
+   "order_in_line": 21
+  },
+  {
+   "text": "덩",
+   "box": [
+    3749.0,
+    3848.0,
+    3910.0,
+    4089.0
+   ],
+   "det_score": 0.9989,
+   "branch": "old",
+   "src": [
+    "old",
+    140
+   ],
+   "global_order": 235,
+   "line_order": 8,
+   "order_in_line": 22
+  },
+  {
+   "text": "ᄒᆞ",
+   "box": [
+    3736.0,
+    3227.0,
+    3906.0,
+    3435.0
+   ],
+   "det_score": 0.9989,
+   "branch": "old",
+   "src": [
+    "old",
+    150
+   ],
+   "global_order": 236,
+   "line_order": 8,
+   "order_in_line": 23
+  },
+  {
+   "text": "ᄭᆡ",
+   "box": [
+    3711.0,
+    2671.0,
+    3897.0,
+    2856.0
+   ],
+   "det_score": 0.9985,
+   "branch": "old",
+   "src": [
+    "old",
+    185
+   ],
+   "global_order": 237,
+   "line_order": 8,
+   "order_in_line": 24
+  },
+  {
+   "text": "ᄒᆞᆫ",
+   "box": [
+    3741.0,
+    4632.0,
+    3915.0,
+    4874.0
+   ],
+   "det_score": 0.9983,
+   "branch": "old",
+   "src": [
+    "old",
+    198
+   ],
+   "global_order": 238,
+   "line_order": 8,
+   "order_in_line": 25
+  },
+  {
+   "text": "만",
+   "box": [
+    3758.0,
+    4449.0,
+    3945.0,
+    4636.0
+   ],
+   "det_score": 0.9983,
+   "branch": "old",
+   "src": [
+    "old",
+    204
+   ],
+   "global_order": 239,
+   "line_order": 8,
+   "order_in_line": 26
+  },
+  {
+   "text": "ᄃᆞᆺ",
+   "box": [
+    3746.0,
+    2850.0,
+    3913.0,
+    3058.0
+   ],
+   "det_score": 0.9982,
+   "branch": "old",
+   "src": [
+    "old",
+    208
+   ],
+   "global_order": 240,
+   "line_order": 8,
+   "order_in_line": 27
+  },
+  {
+   "text": "라",
+   "box": [
+    3777.0,
+    5224.0,
+    3970.0,
+    5391.0
+   ],
+   "det_score": 0.9979,
+   "branch": "old",
+   "src": [
+    "old",
+    221
+   ],
+   "global_order": 241,
+   "line_order": 8,
+   "order_in_line": 28
+  },
+  {
+   "text": "이",
+   "box": [
+    3785.0,
+    5110.0,
+    3913.0,
+    5228.0
+   ],
+   "det_score": 0.9979,
+   "branch": "old",
+   "src": [
+    "old",
+    224
+   ],
+   "global_order": 242,
+   "line_order": 8,
+   "order_in_line": 29
+  },
+  {
+   "text": "돌",
+   "box": [
+    3772.0,
+    4878.0,
+    3926.0,
+    5113.0
+   ],
+   "det_score": 0.9979,
+   "branch": "old",
+   "src": [
+    "old",
+    225
+   ],
+   "global_order": 243,
+   "line_order": 8,
+   "order_in_line": 30
+  },
+  {
+   "text": "이",
+   "box": [
+    3770.0,
+    4088.0,
+    3912.0,
+    4258.0
+   ],
+   "det_score": 0.9971,
+   "branch": "old",
+   "src": [
+    "old",
+    246
+   ],
+   "global_order": 244,
+   "line_order": 8,
+   "order_in_line": 31
+  },
+  {
+   "text": "게",
+   "box": [
+    3756.0,
+    3052.0,
+    3910.0,
+    3241.0
+   ],
+   "det_score": 0.9967,
+   "branch": "old",
+   "src": [
+    "old",
+    258
+   ],
+   "global_order": 245,
+   "line_order": 8,
+   "order_in_line": 32
+  },
+  {
+   "text": "ᄂᆞᆫ",
+   "box": [
+    3731.0,
+    3442.0,
+    3910.0,
+    3586.0
+   ],
+   "det_score": 0.9942,
+   "branch": "old",
+   "src": [
+    "old",
+    291
+   ],
+   "global_order": 246,
+   "line_order": 8,
+   "order_in_line": 33
+  },
+  {
+   "text": "노",
+   "box": [
+    3174.0,
+    495.0,
+    3251.0,
+    591.0
+   ],
+   "det_score": 0.0796,
+   "branch": "old",
+   "src": [
+    "old",
+    349
+   ],
+   "global_order": 247,
+   "line_order": 9,
+   "order_in_line": 0
+  },
+  {
+   "text": "靣",
+   "box": [
+    3161.0,
+    640.0,
+    3269.0,
+    750.0
+   ],
+   "det_score": 0.7923,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    163
+   ],
+   "global_order": 248,
+   "line_order": 9,
+   "order_in_line": 1
+  },
+  {
+   "text": "鄕",
+   "box": [
+    3153.0,
+    1392.0,
+    3284.0,
+    1527.0
+   ],
+   "det_score": 0.7911,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    165
+   ],
+   "global_order": 249,
+   "line_order": 9,
+   "order_in_line": 2
+  },
+  {
+   "text": "昭",
+   "box": [
+    3165.0,
+    1682.0,
+    3282.0,
+    1798.0
+   ],
+   "det_score": 0.7798,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    167
+   ],
+   "global_order": 250,
+   "line_order": 9,
+   "order_in_line": 3
+  },
+  {
+   "text": "投",
+   "box": [
+    3154.0,
+    1533.0,
+    3291.0,
+    1661.0
+   ],
+   "det_score": 0.6306,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    213
+   ],
+   "global_order": 251,
+   "line_order": 9,
+   "order_in_line": 4
+  },
+  {
+   "text": "隨",
+   "box": [
+    3163.0,
+    1029.0,
+    3260.0,
+    1143.0
+   ],
+   "det_score": 0.4581,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    276
+   ],
+   "global_order": 252,
+   "line_order": 9,
+   "order_in_line": 5
+  },
+  {
+   "text": "之",
+   "box": [
+    3159.0,
+    1294.0,
+    3257.0,
+    1374.0
+   ],
+   "det_score": 0.3204,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    324
+   ],
+   "global_order": 253,
+   "line_order": 9,
+   "order_in_line": 6
+  },
+  {
+   "text": "敎",
+   "box": [
+    3159.0,
+    768.0,
+    3276.0,
+    883.0
+   ],
+   "det_score": 0.2136,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    362
+   ],
+   "global_order": 254,
+   "line_order": 9,
+   "order_in_line": 7
+  },
+  {
+   "text": "著",
+   "box": [
+    3163.0,
+    895.0,
+    3252.0,
+    1024.0
+   ],
+   "det_score": 0.186,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    379
+   ],
+   "global_order": 255,
+   "line_order": 9,
+   "order_in_line": 8
+  },
+  {
+   "text": "落",
+   "box": [
+    3160.0,
+    1159.0,
+    3271.0,
+    1278.0
+   ],
+   "det_score": 0.1606,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    390
+   ],
+   "global_order": 256,
+   "line_order": 9,
+   "order_in_line": 9
+  },
+  {
+   "text": "之",
+   "box": [
+    3162.0,
+    1813.0,
+    3273.0,
+    1905.0
+   ],
+   "det_score": 0.5949,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    225
+   ],
+   "global_order": 257,
+   "line_order": 9,
+   "order_in_line": 10
+  },
+  {
+   "text": "處",
+   "box": [
+    3151.0,
+    1918.0,
+    3285.0,
+    2055.0
+   ],
+   "det_score": 0.5799,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    229
+   ],
+   "global_order": 258,
+   "line_order": 9,
+   "order_in_line": 11
+  },
+  {
+   "text": "샹",
+   "box": [
+    3092.0,
+    2214.0,
+    3268.0,
+    2427.0
+   ],
+   "det_score": 0.9881,
+   "branch": "old",
+   "src": [
+    "old",
+    310
+   ],
+   "global_order": 259,
+   "line_order": 9,
+   "order_in_line": 12
+  },
+  {
+   "text": "방",
+   "box": [
+    3094.0,
+    3589.0,
+    3288.0,
+    3805.0
+   ],
+   "det_score": 0.9997,
+   "branch": "old",
+   "src": [
+    "old",
+    5
+   ],
+   "global_order": 260,
+   "line_order": 9,
+   "order_in_line": 13
+  },
+  {
+   "text": "과",
+   "box": [
+    3093.0,
+    4045.0,
+    3292.0,
+    4254.0
+   ],
+   "det_score": 0.9991,
+   "branch": "old",
+   "src": [
+    "old",
+    114
+   ],
+   "global_order": 261,
+   "line_order": 9,
+   "order_in_line": 14
+  },
+  {
+   "text": "면",
+   "box": [
+    3085.0,
+    2432.0,
+    3246.0,
+    2638.0
+   ],
+   "det_score": 0.999,
+   "branch": "old",
+   "src": [
+    "old",
+    130
+   ],
+   "global_order": 262,
+   "line_order": 9,
+   "order_in_line": 15
+  },
+  {
+   "text": "의",
+   "box": [
+    3105.0,
+    2641.0,
+    3257.0,
+    2826.0
+   ],
+   "det_score": 0.9989,
+   "branch": "old",
+   "src": [
+    "old",
+    145
+   ],
+   "global_order": 263,
+   "line_order": 9,
+   "order_in_line": 16
+  },
+  {
+   "text": "락",
+   "box": [
+    3097.0,
+    2989.0,
+    3285.0,
+    3231.0
+   ],
+   "det_score": 0.9976,
+   "branch": "old",
+   "src": [
+    "old",
+    233
+   ],
+   "global_order": 264,
+   "line_order": 9,
+   "order_in_line": 17
+  },
+  {
+   "text": "투",
+   "box": [
+    3067.0,
+    4250.0,
+    3253.0,
+    4464.0
+   ],
+   "det_score": 0.9965,
+   "branch": "old",
+   "src": [
+    "old",
+    264
+   ],
+   "global_order": 265,
+   "line_order": 9,
+   "order_in_line": 18
+  },
+  {
+   "text": "쳐",
+   "box": [
+    3107.0,
+    5021.0,
+    3269.0,
+    5270.0
+   ],
+   "det_score": 0.9961,
+   "branch": "old",
+   "src": [
+    "old",
+    267
+   ],
+   "global_order": 266,
+   "line_order": 9,
+   "order_in_line": 19
+  },
+  {
+   "text": "ᄂᆞᆫ",
+   "box": [
+    3074.0,
+    3423.0,
+    3246.0,
+    3585.0
+   ],
+   "det_score": 0.9956,
+   "branch": "old",
+   "src": [
+    "old",
+    277
+   ],
+   "global_order": 267,
+   "line_order": 9,
+   "order_in_line": 20
+  },
+  {
+   "text": "ᄂᆞᆫ",
+   "box": [
+    3081.0,
+    4859.0,
+    3264.0,
+    5022.0
+   ],
+   "det_score": 0.9952,
+   "branch": "old",
+   "src": [
+    "old",
+    280
+   ],
+   "global_order": 268,
+   "line_order": 9,
+   "order_in_line": 21
+  },
+  {
+   "text": "소",
+   "box": [
+    3108.0,
+    5258.0,
+    3268.0,
+    5412.0
+   ],
+   "det_score": 0.9943,
+   "branch": "old",
+   "src": [
+    "old",
+    289
+   ],
+   "global_order": 269,
+   "line_order": 9,
+   "order_in_line": 22
+  },
+  {
+   "text": "ᄒᆞ",
+   "box": [
+    3087.0,
+    4630.0,
+    3261.0,
+    4857.0
+   ],
+   "det_score": 0.9941,
+   "branch": "old",
+   "src": [
+    "old",
+    293
+   ],
+   "global_order": 270,
+   "line_order": 9,
+   "order_in_line": 23
+  },
+  {
+   "text": "향",
+   "box": [
+    3090.0,
+    3809.0,
+    3287.0,
+    4043.0
+   ],
+   "det_score": 0.9933,
+   "branch": "old",
+   "src": [
+    "old",
+    296
+   ],
+   "global_order": 271,
+   "line_order": 9,
+   "order_in_line": 24
+  },
+  {
+   "text": "ᄒᆞ",
+   "box": [
+    3082.0,
+    3220.0,
+    3248.0,
+    3424.0
+   ],
+   "det_score": 0.9917,
+   "branch": "old",
+   "src": [
+    "old",
+    305
+   ],
+   "global_order": 272,
+   "line_order": 9,
+   "order_in_line": 25
+  },
+  {
+   "text": "하",
+   "box": [
+    3093.0,
+    2812.0,
+    3287.0,
+    2986.0
+   ],
+   "det_score": 0.9859,
+   "branch": "old",
+   "src": [
+    "old",
+    312
+   ],
+   "global_order": 273,
+   "line_order": 9,
+   "order_in_line": 26
+  },
+  {
+   "text": "ᄐᆡ",
+   "box": [
+    3092.0,
+    4455.0,
+    3254.0,
+    4651.0
+   ],
+   "det_score": 0.9827,
+   "branch": "old",
+   "src": [
+    "old",
+    317
+   ],
+   "global_order": 274,
+   "line_order": 9,
+   "order_in_line": 27
+  },
+  {
+   "text": "다",
+   "box": [
+    3001.0,
+    1012.0,
+    3135.0,
+    1131.0
+   ],
+   "det_score": 0.9995,
+   "branch": "old",
+   "src": [
+    "old",
+    55
+   ],
+   "global_order": 275,
+   "line_order": 10,
+   "order_in_line": 0
+  },
+  {
+   "text": "면",
+   "box": [
+    2997.0,
+    639.0,
+    3118.0,
+    762.0
+   ],
+   "det_score": 0.9994,
+   "branch": "old",
+   "src": [
+    "old",
+    63
+   ],
+   "global_order": 276,
+   "line_order": 10,
+   "order_in_line": 1
+  },
+  {
+   "text": "ᄐᆕ",
+   "box": [
+    3012.0,
+    1524.0,
+    3125.0,
+    1674.0
+   ],
+   "det_score": 0.9993,
+   "branch": "old",
+   "src": [
+    "old",
+    79
+   ],
+   "global_order": 277,
+   "line_order": 10,
+   "order_in_line": 2
+  },
+  {
+   "text": "졔",
+   "box": [
+    2994.0,
+    880.0,
+    3112.0,
+    1010.0
+   ],
+   "det_score": 0.9991,
+   "branch": "old",
+   "src": [
+    "old",
+    104
+   ],
+   "global_order": 278,
+   "line_order": 10,
+   "order_in_line": 3
+  },
+  {
+   "text": "태",
+   "box": [
+    3013.0,
+    1684.0,
+    3129.0,
+    1815.0
+   ],
+   "det_score": 0.9985,
+   "branch": "old",
+   "src": [
+    "old",
+    191
+   ],
+   "global_order": 279,
+   "line_order": 10,
+   "order_in_line": 4
+  },
+  {
+   "text": "수",
+   "box": [
+    2994.0,
+    774.0,
+    3125.0,
+    875.0
+   ],
+   "det_score": 0.998,
+   "branch": "old",
+   "src": [
+    "old",
+    217
+   ],
+   "global_order": 280,
+   "line_order": 10,
+   "order_in_line": 5
+  },
+  {
+   "text": "ᄡᅣᆼ",
+   "box": [
+    2999.0,
+    1374.0,
+    3141.0,
+    1509.0
+   ],
+   "det_score": 0.997,
+   "branch": "old",
+   "src": [
+    "old",
+    255
+   ],
+   "global_order": 281,
+   "line_order": 10,
+   "order_in_line": 6
+  },
+  {
+   "text": "로",
+   "box": [
+    3021.0,
+    1137.0,
+    3124.0,
+    1255.0
+   ],
+   "det_score": 0.9937,
+   "branch": "old",
+   "src": [
+    "old",
+    294
+   ],
+   "global_order": 282,
+   "line_order": 10,
+   "order_in_line": 7
+  },
+  {
+   "text": "즈",
+   "box": [
+    3014.0,
+    1265.0,
+    3118.0,
+    1363.0
+   ],
+   "det_score": 0.9919,
+   "branch": "old",
+   "src": [
+    "old",
+    303
+   ],
+   "global_order": 283,
+   "line_order": 10,
+   "order_in_line": 8
+  },
+  {
+   "text": "ᄡᅣᆼ",
+   "box": [
+    2997.0,
+    477.0,
+    3132.0,
+    631.0
+   ],
+   "det_score": 0.9849,
+   "branch": "old",
+   "src": [
+    "old",
+    314
+   ],
+   "global_order": 284,
+   "line_order": 10,
+   "order_in_line": 9
+  },
+  {
+   "text": "즈",
+   "box": [
+    3019.0,
+    1815.0,
+    3130.0,
+    1905.0
+   ],
+   "det_score": 0.9837,
+   "branch": "old",
+   "src": [
+    "old",
+    315
+   ],
+   "global_order": 285,
+   "line_order": 10,
+   "order_in_line": 10
+  },
+  {
+   "text": "추",
+   "box": [
+    2987.0,
+    1906.0,
+    3130.0,
+    2047.0
+   ],
+   "det_score": 0.9785,
+   "branch": "old",
+   "src": [
+    "old",
+    320
+   ],
+   "global_order": 286,
+   "line_order": 10,
+   "order_in_line": 11
+  },
+  {
+   "text": "지",
+   "box": [
+    2658.0,
+    601.0,
+    2769.0,
+    717.0
+   ],
+   "det_score": 0.9997,
+   "branch": "old",
+   "src": [
+    "old",
+    8
+   ],
+   "global_order": 287,
+   "line_order": 11,
+   "order_in_line": 0
+  },
+  {
+   "text": "쟈",
+   "box": [
+    2669.0,
+    725.0,
+    2798.0,
+    857.0
+   ],
+   "det_score": 0.9997,
+   "branch": "old",
+   "src": [
+    "old",
+    14
+   ],
+   "global_order": 288,
+   "line_order": 11,
+   "order_in_line": 1
+  },
+  {
+   "text": "팅",
+   "box": [
+    2684.0,
+    863.0,
+    2775.0,
+    1007.0
+   ],
+   "det_score": 0.9995,
+   "branch": "old",
+   "src": [
+    "old",
+    40
+   ],
+   "global_order": 289,
+   "line_order": 11,
+   "order_in_line": 2
+  },
+  {
+   "text": "거",
+   "box": [
+    2669.0,
+    1395.0,
+    2779.0,
+    1531.0
+   ],
+   "det_score": 0.9993,
+   "branch": "old",
+   "src": [
+    "old",
+    82
+   ],
+   "global_order": 290,
+   "line_order": 11,
+   "order_in_line": 3
+  },
+  {
+   "text": "이",
+   "box": [
+    2678.0,
+    480.0,
+    2771.0,
+    594.0
+   ],
+   "det_score": 0.9992,
+   "branch": "old",
+   "src": [
+    "old",
+    98
+   ],
+   "global_order": 291,
+   "line_order": 11,
+   "order_in_line": 4
+  },
+  {
+   "text": "솨",
+   "box": [
+    2676.0,
+    1011.0,
+    2808.0,
+    1146.0
+   ],
+   "det_score": 0.9988,
+   "branch": "old",
+   "src": [
+    "old",
+    166
+   ],
+   "global_order": 292,
+   "line_order": 11,
+   "order_in_line": 5
+  },
+  {
+   "text": "션",
+   "box": [
+    2681.0,
+    1542.0,
+    2787.0,
+    1712.0
+   ],
+   "det_score": 0.9988,
+   "branch": "old",
+   "src": [
+    "old",
+    167
+   ],
+   "global_order": 293,
+   "line_order": 11,
+   "order_in_line": 6
+  },
+  {
+   "text": "귀",
+   "box": [
+    2668.0,
+    1256.0,
+    2782.0,
+    1392.0
+   ],
+   "det_score": 0.9978,
+   "branch": "old",
+   "src": [
+    "old",
+    227
+   ],
+   "global_order": 294,
+   "line_order": 11,
+   "order_in_line": 7
+  },
+  {
+   "text": "스",
+   "box": [
+    2681.0,
+    1144.0,
+    2789.0,
+    1244.0
+   ],
+   "det_score": 0.9971,
+   "branch": "old",
+   "src": [
+    "old",
+    250
+   ],
+   "global_order": 295,
+   "line_order": 11,
+   "order_in_line": 8
+  },
+  {
+   "text": "이",
+   "box": [
+    2785.0,
+    1316.0,
+    2840.0,
+    1415.0
+   ],
+   "det_score": 0.1893,
+   "branch": "old",
+   "src": [
+    "old",
+    344
+   ],
+   "global_order": 296,
+   "line_order": 11,
+   "order_in_line": 9
+  },
+  {
+   "text": "及",
+   "box": [
+    2819.0,
+    599.0,
+    2934.0,
+    704.0
+   ],
+   "det_score": 0.7594,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    175
+   ],
+   "global_order": 297,
+   "line_order": 11,
+   "order_in_line": 10
+  },
+  {
+   "text": "閒",
+   "box": [
+    2814.0,
+    1577.0,
+    2920.0,
+    1705.0
+   ],
+   "det_score": 0.7014,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    188
+   ],
+   "global_order": 298,
+   "line_order": 11,
+   "order_in_line": 11
+  },
+  {
+   "text": "家",
+   "box": [
+    2831.0,
+    721.0,
+    2951.0,
+    853.0
+   ],
+   "det_score": 0.5165,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    255
+   ],
+   "global_order": 299,
+   "line_order": 11,
+   "order_in_line": 12
+  },
+  {
+   "text": "𤨏",
+   "box": [
+    2820.0,
+    1026.0,
+    2924.0,
+    1144.0
+   ],
+   "det_score": 0.5138,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    258
+   ],
+   "global_order": 300,
+   "line_order": 11,
+   "order_in_line": 13
+  },
+  {
+   "text": "閣",
+   "box": [
+    2818.0,
+    1442.0,
+    2909.0,
+    1555.0
+   ],
+   "det_score": 0.5032,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    262
+   ],
+   "global_order": 301,
+   "line_order": 11,
+   "order_in_line": 14
+  },
+  {
+   "text": "以",
+   "box": [
+    2823.0,
+    483.0,
+    2942.0,
+    585.0
+   ],
+   "det_score": 0.2566,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    348
+   ],
+   "global_order": 302,
+   "line_order": 11,
+   "order_in_line": 15
+  },
+  {
+   "text": "庭",
+   "box": [
+    2814.0,
+    874.0,
+    2934.0,
+    996.0
+   ],
+   "det_score": 0.2551,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    349
+   ],
+   "global_order": 303,
+   "line_order": 11,
+   "order_in_line": 16
+  },
+  {
+   "text": "事",
+   "box": [
+    2830.0,
+    1167.0,
+    2931.0,
+    1287.0
+   ],
+   "det_score": 0.1985,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    373
+   ],
+   "global_order": 304,
+   "line_order": 11,
+   "order_in_line": 17
+  },
+  {
+   "text": "와",
+   "box": [
+    2753.0,
+    2221.0,
+    2944.0,
+    2448.0
+   ],
+   "det_score": 0.9974,
+   "branch": "old",
+   "src": [
+    "old",
+    242
+   ],
+   "global_order": 305,
+   "line_order": 11,
+   "order_in_line": 18
+  },
+  {
+   "text": "뎡",
+   "box": [
+    2726.0,
+    2622.0,
+    2901.0,
+    2862.0
+   ],
+   "det_score": 0.9997,
+   "branch": "old",
+   "src": [
+    "old",
+    9
+   ],
+   "global_order": 306,
+   "line_order": 11,
+   "order_in_line": 19
+  },
+  {
+   "text": "가",
+   "box": [
+    2747.0,
+    2439.0,
+    2950.0,
+    2626.0
+   ],
+   "det_score": 0.9996,
+   "branch": "old",
+   "src": [
+    "old",
+    25
+   ],
+   "global_order": 307,
+   "line_order": 11,
+   "order_in_line": 20
+  },
+  {
+   "text": "규",
+   "box": [
+    2703.0,
+    4322.0,
+    2887.0,
+    4550.0
+   ],
+   "det_score": 0.9996,
+   "branch": "old",
+   "src": [
+    "old",
+    26
+   ],
+   "global_order": 308,
+   "line_order": 11,
+   "order_in_line": 21
+  },
+  {
+   "text": "가",
+   "box": [
+    2722.0,
+    5241.0,
+    2932.0,
+    5432.0
+   ],
+   "det_score": 0.9996,
+   "branch": "old",
+   "src": [
+    "old",
+    37
+   ],
+   "global_order": 309,
+   "line_order": 11,
+   "order_in_line": 22
+  },
+  {
+   "text": "한",
+   "box": [
+    2701.0,
+    5010.0,
+    2916.0,
+    5237.0
+   ],
+   "det_score": 0.9992,
+   "branch": "old",
+   "src": [
+    "old",
+    88
+   ],
+   "global_order": 310,
+   "line_order": 11,
+   "order_in_line": 23
+  },
+  {
+   "text": "즁",
+   "box": [
+    2708.0,
+    4547.0,
+    2885.0,
+    4824.0
+   ],
+   "det_score": 0.999,
+   "branch": "old",
+   "src": [
+    "old",
+    124
+   ],
+   "global_order": 311,
+   "line_order": 11,
+   "order_in_line": 24
+  },
+  {
+   "text": "이",
+   "box": [
+    2742.0,
+    3944.0,
+    2896.0,
+    4119.0
+   ],
+   "det_score": 0.9988,
+   "branch": "old",
+   "src": [
+    "old",
+    163
+   ],
+   "global_order": 312,
+   "line_order": 11,
+   "order_in_line": 25
+  },
+  {
+   "text": "일",
+   "box": [
+    2745.0,
+    3691.0,
+    2893.0,
+    3944.0
+   ],
+   "det_score": 0.9988,
+   "branch": "old",
+   "src": [
+    "old",
+    164
+   ],
+   "global_order": 313,
+   "line_order": 11,
+   "order_in_line": 26
+  },
+  {
+   "text": "ᄒᆞᆫ",
+   "box": [
+    2727.0,
+    3439.0,
+    2893.0,
+    3685.0
+   ],
+   "det_score": 0.9987,
+   "branch": "old",
+   "src": [
+    "old",
+    171
+   ],
+   "global_order": 314,
+   "line_order": 11,
+   "order_in_line": 27
+  },
+  {
+   "text": "의",
+   "box": [
+    2731.0,
+    2872.0,
+    2887.0,
+    3065.0
+   ],
+   "det_score": 0.9984,
+   "branch": "old",
+   "src": [
+    "old",
+    195
+   ],
+   "global_order": 315,
+   "line_order": 11,
+   "order_in_line": 28
+  },
+  {
+   "text": "의",
+   "box": [
+    2721.0,
+    4824.0,
+    2875.0,
+    5031.0
+   ],
+   "det_score": 0.9975,
+   "branch": "old",
+   "src": [
+    "old",
+    238
+   ],
+   "global_order": 316,
+   "line_order": 11,
+   "order_in_line": 29
+  },
+  {
+   "text": "셰",
+   "box": [
+    2708.0,
+    3054.0,
+    2881.0,
+    3259.0
+   ],
+   "det_score": 0.9957,
+   "branch": "old",
+   "src": [
+    "old",
+    273
+   ],
+   "global_order": 317,
+   "line_order": 11,
+   "order_in_line": 30
+  },
+  {
+   "text": "며",
+   "box": [
+    2737.0,
+    4116.0,
+    2891.0,
+    4331.0
+   ],
+   "det_score": 0.9954,
+   "branch": "old",
+   "src": [
+    "old",
+    278
+   ],
+   "global_order": 318,
+   "line_order": 11,
+   "order_in_line": 31
+  },
+  {
+   "text": "좨",
+   "box": [
+    2720.0,
+    3247.0,
+    2891.0,
+    3450.0
+   ],
+   "det_score": 0.9057,
+   "branch": "old",
+   "src": [
+    "old",
+    330
+   ],
+   "global_order": 319,
+   "line_order": 11,
+   "order_in_line": 32
+  },
+  {
+   "text": "미",
+   "box": [
+    2322.0,
+    902.0,
+    2426.0,
+    1029.0
+   ],
+   "det_score": 0.9994,
+   "branch": "old",
+   "src": [
+    "old",
+    62
+   ],
+   "global_order": 320,
+   "line_order": 12,
+   "order_in_line": 0
+  },
+  {
+   "text": "칭",
+   "box": [
+    2317.0,
+    474.0,
+    2422.0,
+    630.0
+   ],
+   "det_score": 0.9992,
+   "branch": "old",
+   "src": [
+    "old",
+    87
+   ],
+   "global_order": 321,
+   "line_order": 12,
+   "order_in_line": 1
+  },
+  {
+   "text": "ᄋᆔ",
+   "box": [
+    2315.0,
+    1041.0,
+    2427.0,
+    1188.0
+   ],
+   "det_score": 0.9992,
+   "branch": "old",
+   "src": [
+    "old",
+    91
+   ],
+   "global_order": 322,
+   "line_order": 12,
+   "order_in_line": 2
+  },
+  {
+   "text": "ᄃᅶ",
+   "box": [
+    2311.0,
+    1196.0,
+    2441.0,
+    1321.0
+   ],
+   "det_score": 0.999,
+   "branch": "old",
+   "src": [
+    "old",
+    138
+   ],
+   "global_order": 323,
+   "line_order": 12,
+   "order_in_line": 3
+  },
+  {
+   "text": "비",
+   "box": [
+    2318.0,
+    1656.0,
+    2432.0,
+    1808.0
+   ],
+   "det_score": 0.9974,
+   "branch": "old",
+   "src": [
+    "old",
+    241
+   ],
+   "global_order": 324,
+   "line_order": 12,
+   "order_in_line": 4
+  },
+  {
+   "text": "환",
+   "box": [
+    2323.0,
+    1334.0,
+    2433.0,
+    1477.0
+   ],
+   "det_score": 0.9942,
+   "branch": "old",
+   "src": [
+    "old",
+    292
+   ],
+   "global_order": 325,
+   "line_order": 12,
+   "order_in_line": 5
+  },
+  {
+   "text": "스",
+   "box": [
+    2328.0,
+    649.0,
+    2424.0,
+    750.0
+   ],
+   "det_score": 0.988,
+   "branch": "old",
+   "src": [
+    "old",
+    311
+   ],
+   "global_order": 326,
+   "line_order": 12,
+   "order_in_line": 6
+  },
+  {
+   "text": "츠",
+   "box": [
+    2328.0,
+    756.0,
+    2429.0,
+    881.0
+   ],
+   "det_score": 0.985,
+   "branch": "old",
+   "src": [
+    "old",
+    313
+   ],
+   "global_order": 327,
+   "line_order": 12,
+   "order_in_line": 7
+  },
+  {
+   "text": "ᄎᆑᆫ",
+   "box": [
+    2321.0,
+    1486.0,
+    2434.0,
+    1638.0
+   ],
+   "det_score": 0.8245,
+   "branch": "old",
+   "src": [
+    "old",
+    332
+   ],
+   "global_order": 328,
+   "line_order": 12,
+   "order_in_line": 8
+  },
+  {
+   "text": "ᄒᆞᆫ",
+   "box": [
+    2481.0,
+    1202.0,
+    2538.0,
+    1311.0
+   ],
+   "det_score": 0.1074,
+   "branch": "old",
+   "src": [
+    "old",
+    348
+   ],
+   "global_order": 329,
+   "line_order": 12,
+   "order_in_line": 9
+  },
+  {
+   "text": "티",
+   "box": [
+    2501.0,
+    792.0,
+    2554.0,
+    897.0
+   ],
+   "det_score": 0.0723,
+   "branch": "old",
+   "src": [
+    "old",
+    350
+   ],
+   "global_order": 330,
+   "line_order": 12,
+   "order_in_line": 10
+  },
+  {
+   "text": "情",
+   "box": [
+    2453.0,
+    481.0,
+    2576.0,
+    614.0
+   ],
+   "det_score": 0.8306,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    145
+   ],
+   "global_order": 331,
+   "line_order": 12,
+   "order_in_line": 11
+  },
+  {
+   "text": "歷",
+   "box": [
+    2460.0,
+    911.0,
+    2583.0,
+    1032.0
+   ],
+   "det_score": 0.7476,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    179
+   ],
+   "global_order": 332,
+   "line_order": 12,
+   "order_in_line": 12
+  },
+  {
+   "text": "備",
+   "box": [
+    2455.0,
+    1645.0,
+    2566.0,
+    1763.0
+   ],
+   "det_score": 0.7133,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    185
+   ],
+   "global_order": 333,
+   "line_order": 12,
+   "order_in_line": 13
+  },
+  {
+   "text": "語",
+   "box": [
+    2460.0,
+    1049.0,
+    2569.0,
+    1172.0
+   ],
+   "det_score": 0.6908,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    193
+   ],
+   "global_order": 334,
+   "line_order": 12,
+   "order_in_line": 14
+  },
+  {
+   "text": "全",
+   "box": [
+    2450.0,
+    1477.0,
+    2588.0,
+    1605.0
+   ],
+   "det_score": 0.6594,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    201
+   ],
+   "global_order": 335,
+   "line_order": 12,
+   "order_in_line": 15
+  },
+  {
+   "text": "還",
+   "box": [
+    2455.0,
+    1331.0,
+    2573.0,
+    1456.0
+   ],
+   "det_score": 0.5511,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    241
+   ],
+   "global_order": 336,
+   "line_order": 12,
+   "order_in_line": 16
+  },
+  {
+   "text": "詩",
+   "box": [
+    2458.0,
+    633.0,
+    2569.0,
+    764.0
+   ],
+   "det_score": 0.4411,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    285
+   ],
+   "global_order": 337,
+   "line_order": 12,
+   "order_in_line": 17
+  },
+  {
+   "text": "ᄒᆞᆫ",
+   "box": [
+    2354.0,
+    2204.0,
+    2551.0,
+    2471.0
+   ],
+   "det_score": 0.9989,
+   "branch": "old",
+   "src": [
+    "old",
+    149
+   ],
+   "global_order": 338,
+   "line_order": 12,
+   "order_in_line": 18
+  },
+  {
+   "text": "말",
+   "box": [
+    2399.0,
+    4064.0,
+    2603.0,
+    4325.0
+   ],
+   "det_score": 0.9996,
+   "branch": "old",
+   "src": [
+    "old",
+    34
+   ],
+   "global_order": 339,
+   "line_order": 12,
+   "order_in_line": 19
+  },
+  {
+   "text": "과",
+   "box": [
+    2396.0,
+    2718.0,
+    2592.0,
+    2942.0
+   ],
+   "det_score": 0.9994,
+   "branch": "old",
+   "src": [
+    "old",
+    72
+   ],
+   "global_order": 340,
+   "line_order": 12,
+   "order_in_line": 20
+  },
+  {
+   "text": "은",
+   "box": [
+    2392.0,
+    4334.0,
+    2556.0,
+    4511.0
+   ],
+   "det_score": 0.9991,
+   "branch": "old",
+   "src": [
+    "old",
+    111
+   ],
+   "global_order": 341,
+   "line_order": 12,
+   "order_in_line": 21
+  },
+  {
+   "text": "졍",
+   "box": [
+    2407.0,
+    2475.0,
+    2551.0,
+    2717.0
+   ],
+   "det_score": 0.9988,
+   "branch": "old",
+   "src": [
+    "old",
+    162
+   ],
+   "global_order": 342,
+   "line_order": 12,
+   "order_in_line": 22
+  },
+  {
+   "text": "ᄒᆞᆫ",
+   "box": [
+    2373.0,
+    3807.0,
+    2564.0,
+    4058.0
+   ],
+   "det_score": 0.9988,
+   "branch": "old",
+   "src": [
+    "old",
+    165
+   ],
+   "global_order": 343,
+   "line_order": 12,
+   "order_in_line": 23
+  },
+  {
+   "text": "의",
+   "box": [
+    2410.0,
+    3275.0,
+    2561.0,
+    3474.0
+   ],
+   "det_score": 0.9987,
+   "branch": "old",
+   "src": [
+    "old",
+    169
+   ],
+   "global_order": 344,
+   "line_order": 12,
+   "order_in_line": 24
+  },
+  {
+   "text": "시",
+   "box": [
+    2367.0,
+    2941.0,
+    2551.0,
+    3122.0
+   ],
+   "det_score": 0.9984,
+   "branch": "old",
+   "src": [
+    "old",
+    197
+   ],
+   "global_order": 345,
+   "line_order": 12,
+   "order_in_line": 25
+  },
+  {
+   "text": "혀",
+   "box": [
+    2391.0,
+    4855.0,
+    2549.0,
+    5058.0
+   ],
+   "det_score": 0.9982,
+   "branch": "old",
+   "src": [
+    "old",
+    210
+   ],
+   "global_order": 346,
+   "line_order": 12,
+   "order_in_line": 26
+  },
+  {
+   "text": "비",
+   "box": [
+    2403.0,
+    5222.0,
+    2545.0,
+    5431.0
+   ],
+   "det_score": 0.9978,
+   "branch": "old",
+   "src": [
+    "old",
+    229
+   ],
+   "global_order": 347,
+   "line_order": 12,
+   "order_in_line": 27
+  },
+  {
+   "text": "ᄉᆞ",
+   "box": [
+    2345.0,
+    3117.0,
+    2546.0,
+    3267.0
+   ],
+   "det_score": 0.9975,
+   "branch": "old",
+   "src": [
+    "old",
+    237
+   ],
+   "global_order": 348,
+   "line_order": 12,
+   "order_in_line": 28
+  },
+  {
+   "text": "구",
+   "box": [
+    2360.0,
+    5056.0,
+    2542.0,
+    5222.0
+   ],
+   "det_score": 0.9971,
+   "branch": "old",
+   "src": [
+    "old",
+    248
+   ],
+   "global_order": 349,
+   "line_order": 12,
+   "order_in_line": 29
+  },
+  {
+   "text": "로",
+   "box": [
+    2424.0,
+    4667.0,
+    2549.0,
+    4858.0
+   ],
+   "det_score": 0.9932,
+   "branch": "old",
+   "src": [
+    "old",
+    297
+   ],
+   "global_order": 350,
+   "line_order": 12,
+   "order_in_line": 30
+  },
+  {
+   "text": "도",
+   "box": [
+    2429.0,
+    4529.0,
+    2551.0,
+    4666.0
+   ],
+   "det_score": 0.9913,
+   "branch": "old",
+   "src": [
+    "old",
+    306
+   ],
+   "global_order": 351,
+   "line_order": 12,
+   "order_in_line": 31
+  },
+  {
+   "text": "은",
+   "box": [
+    2373.0,
+    3485.0,
+    2556.0,
+    3667.0
+   ],
+   "det_score": 0.978,
+   "branch": "old",
+   "src": [
+    "old",
+    321
+   ],
+   "global_order": 352,
+   "line_order": 12,
+   "order_in_line": 32
+  },
+  {
+   "text": "미",
+   "box": [
+    2405.0,
+    3671.0,
+    2577.0,
+    3822.0
+   ],
+   "det_score": 0.9671,
+   "branch": "old",
+   "src": [
+    "old",
+    326
+   ],
+   "global_order": 353,
+   "line_order": 12,
+   "order_in_line": 33
+  },
+  {
+   "text": "년",
+   "box": [
+    1975.0,
+    1154.0,
+    2090.0,
+    1287.0
+   ],
+   "det_score": 0.9997,
+   "branch": "old",
+   "src": [
+    "old",
+    6
+   ],
+   "global_order": 354,
+   "line_order": 13,
+   "order_in_line": 0
+  },
+  {
+   "text": "대",
+   "box": [
+    1959.0,
+    1004.0,
+    2088.0,
+    1154.0
+   ],
+   "det_score": 0.9996,
+   "branch": "old",
+   "src": [
+    "old",
+    22
+   ],
+   "global_order": 355,
+   "line_order": 13,
+   "order_in_line": 1
+  },
+  {
+   "text": "찻",
+   "box": [
+    1985.0,
+    803.0,
+    2099.0,
+    949.0
+   ],
+   "det_score": 0.9995,
+   "branch": "old",
+   "src": [
+    "old",
+    53
+   ],
+   "global_order": 356,
+   "line_order": 13,
+   "order_in_line": 2
+  },
+  {
+   "text": "지",
+   "box": [
+    1973.0,
+    1298.0,
+    2090.0,
+    1434.0
+   ],
+   "det_score": 0.9994,
+   "branch": "old",
+   "src": [
+    "old",
+    58
+   ],
+   "global_order": 357,
+   "line_order": 13,
+   "order_in_line": 3
+  },
+  {
+   "text": "수",
+   "box": [
+    1979.0,
+    1440.0,
+    2086.0,
+    1582.0
+   ],
+   "det_score": 0.9993,
+   "branch": "old",
+   "src": [
+    "old",
+    80
+   ],
+   "global_order": 358,
+   "line_order": 13,
+   "order_in_line": 4
+  },
+  {
+   "text": "로",
+   "box": [
+    1989.0,
+    1594.0,
+    2088.0,
+    1723.0
+   ],
+   "det_score": 0.9958,
+   "branch": "old",
+   "src": [
+    "old",
+    272
+   ],
+   "global_order": 359,
+   "line_order": 13,
+   "order_in_line": 5
+  },
+  {
+   "text": "즈",
+   "box": [
+    1970.0,
+    480.0,
+    2087.0,
+    601.0
+   ],
+   "det_score": 0.9724,
+   "branch": "old",
+   "src": [
+    "old",
+    322
+   ],
+   "global_order": 360,
+   "line_order": 13,
+   "order_in_line": 6
+  },
+  {
+   "text": "스",
+   "box": [
+    1976.0,
+    640.0,
+    2094.0,
+    758.0
+   ],
+   "det_score": 0.7991,
+   "branch": "old",
+   "src": [
+    "old",
+    333
+   ],
+   "global_order": 361,
+   "line_order": 13,
+   "order_in_line": 7
+  },
+  {
+   "text": "쇽",
+   "box": [
+    2122.0,
+    1148.0,
+    2211.0,
+    1274.0
+   ],
+   "det_score": 0.516,
+   "branch": "old",
+   "src": [
+    "old",
+    340
+   ],
+   "global_order": 362,
+   "line_order": 13,
+   "order_in_line": 8
+  },
+  {
+   "text": "只",
+   "box": [
+    2114.0,
+    483.0,
+    2243.0,
+    593.0
+   ],
+   "det_score": 0.7004,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    189
+   ],
+   "global_order": 363,
+   "line_order": 13,
+   "order_in_line": 9
+  },
+  {
+   "text": "失",
+   "box": [
+    2117.0,
+    1463.0,
+    2236.0,
+    1585.0
+   ],
+   "det_score": 0.5354,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    250
+   ],
+   "global_order": 364,
+   "line_order": 13,
+   "order_in_line": 10
+  },
+  {
+   "text": "紀",
+   "box": [
+    2113.0,
+    1309.0,
+    2244.0,
+    1428.0
+   ],
+   "det_score": 0.5058,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    261
+   ],
+   "global_order": 365,
+   "line_order": 13,
+   "order_in_line": 11
+  },
+  {
+   "text": "落",
+   "box": [
+    2118.0,
+    1596.0,
+    2244.0,
+    1731.0
+   ],
+   "det_score": 0.4137,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    294
+   ],
+   "global_order": 366,
+   "line_order": 13,
+   "order_in_line": 12
+  },
+  {
+   "text": "是",
+   "box": [
+    2117.0,
+    630.0,
+    2247.0,
+    762.0
+   ],
+   "det_score": 0.3484,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    316
+   ],
+   "global_order": 367,
+   "line_order": 13,
+   "order_in_line": 13
+  },
+  {
+   "text": "朝",
+   "box": [
+    2128.0,
+    793.0,
+    2239.0,
+    923.0
+   ],
+   "det_score": 0.2576,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    347
+   ],
+   "global_order": 368,
+   "line_order": 13,
+   "order_in_line": 14
+  },
+  {
+   "text": "代",
+   "box": [
+    2119.0,
+    968.0,
+    2254.0,
+    1096.0
+   ],
+   "det_score": 0.1014,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    418
+   ],
+   "global_order": 369,
+   "line_order": 13,
+   "order_in_line": 15
+  },
+  {
+   "text": "ᄒᆞ",
+   "box": [
+    2024.0,
+    2222.0,
+    2198.0,
+    2454.0
+   ],
+   "det_score": 0.9996,
+   "branch": "old",
+   "src": [
+    "old",
+    31
+   ],
+   "global_order": 370,
+   "line_order": 13,
+   "order_in_line": 16
+  },
+  {
+   "text": "루",
+   "box": [
+    2015.0,
+    4607.0,
+    2207.0,
+    4827.0
+   ],
+   "det_score": 0.9995,
+   "branch": "old",
+   "src": [
+    "old",
+    39
+   ],
+   "global_order": 371,
+   "line_order": 13,
+   "order_in_line": 17
+  },
+  {
+   "text": "시",
+   "box": [
+    1972.0,
+    2667.0,
+    2177.0,
+    2839.0
+   ],
+   "det_score": 0.9992,
+   "branch": "old",
+   "src": [
+    "old",
+    90
+   ],
+   "global_order": 372,
+   "line_order": 13,
+   "order_in_line": 18
+  },
+  {
+   "text": "만",
+   "box": [
+    2032.0,
+    3216.0,
+    2232.0,
+    3404.0
+   ],
+   "det_score": 0.999,
+   "branch": "old",
+   "src": [
+    "old",
+    125
+   ],
+   "global_order": 373,
+   "line_order": 13,
+   "order_in_line": 19
+  },
+  {
+   "text": "죠",
+   "box": [
+    2029.0,
+    3650.0,
+    2200.0,
+    3836.0
+   ],
+   "det_score": 0.9989,
+   "branch": "old",
+   "src": [
+    "old",
+    147
+   ],
+   "global_order": 374,
+   "line_order": 13,
+   "order_in_line": 20
+  },
+  {
+   "text": "ᄒᆞ",
+   "box": [
+    2020.0,
+    5032.0,
+    2210.0,
+    5234.0
+   ],
+   "det_score": 0.9988,
+   "branch": "old",
+   "src": [
+    "old",
+    157
+   ],
+   "global_order": 375,
+   "line_order": 13,
+   "order_in_line": 21
+  },
+  {
+   "text": "ᄃᆡ",
+   "box": [
+    2041.0,
+    4250.0,
+    2204.0,
+    4457.0
+   ],
+   "det_score": 0.9986,
+   "branch": "old",
+   "src": [
+    "old",
+    183
+   ],
+   "global_order": 376,
+   "line_order": 13,
+   "order_in_line": 22
+  },
+  {
+   "text": "년",
+   "box": [
+    2048.0,
+    4037.0,
+    2203.0,
+    4248.0
+   ],
+   "det_score": 0.9984,
+   "branch": "old",
+   "src": [
+    "old",
+    192
+   ],
+   "global_order": 377,
+   "line_order": 13,
+   "order_in_line": 23
+  },
+  {
+   "text": "ᄃᆡ",
+   "box": [
+    2025.0,
+    2837.0,
+    2181.0,
+    3047.0
+   ],
+   "det_score": 0.9984,
+   "branch": "old",
+   "src": [
+    "old",
+    194
+   ],
+   "global_order": 378,
+   "line_order": 13,
+   "order_in_line": 24
+  },
+  {
+   "text": "여",
+   "box": [
+    2041.0,
+    2460.0,
+    2189.0,
+    2673.0
+   ],
+   "det_score": 0.9982,
+   "branch": "old",
+   "src": [
+    "old",
+    207
+   ],
+   "global_order": 379,
+   "line_order": 13,
+   "order_in_line": 25
+  },
+  {
+   "text": "여",
+   "box": [
+    2055.0,
+    5236.0,
+    2211.0,
+    5428.0
+   ],
+   "det_score": 0.998,
+   "branch": "old",
+   "src": [
+    "old",
+    218
+   ],
+   "global_order": 380,
+   "line_order": 13,
+   "order_in_line": 26
+  },
+  {
+   "text": "와",
+   "box": [
+    2054.0,
+    3838.0,
+    2245.0,
+    4047.0
+   ],
+   "det_score": 0.9977,
+   "branch": "old",
+   "src": [
+    "old",
+    231
+   ],
+   "global_order": 381,
+   "line_order": 13,
+   "order_in_line": 27
+  },
+  {
+   "text": "ᄂᆞᆫ",
+   "box": [
+    2035.0,
+    4455.0,
+    2206.0,
+    4608.0
+   ],
+   "det_score": 0.9966,
+   "branch": "old",
+   "src": [
+    "old",
+    263
+   ],
+   "global_order": 382,
+   "line_order": 13,
+   "order_in_line": 28
+  },
+  {
+   "text": "국",
+   "box": [
+    2010.0,
+    3408.0,
+    2195.0,
+    3651.0
+   ],
+   "det_score": 0.9961,
+   "branch": "old",
+   "src": [
+    "old",
+    268
+   ],
+   "global_order": 383,
+   "line_order": 13,
+   "order_in_line": 29
+  },
+  {
+   "text": "락",
+   "box": [
+    2054.0,
+    4828.0,
+    2241.0,
+    5048.0
+   ],
+   "det_score": 0.9957,
+   "branch": "old",
+   "src": [
+    "old",
+    274
+   ],
+   "global_order": 384,
+   "line_order": 13,
+   "order_in_line": 30
+  },
+  {
+   "text": "다",
+   "box": [
+    2021.0,
+    3039.0,
+    2248.0,
+    3211.0
+   ],
+   "det_score": 0.9946,
+   "branch": "old",
+   "src": [
+    "old",
+    286
+   ],
+   "global_order": 385,
+   "line_order": 13,
+   "order_in_line": 31
+  },
+  {
+   "text": "ᄋᆛ",
+   "box": [
+    1615.0,
+    1269.0,
+    1732.0,
+    1401.0
+   ],
+   "det_score": 0.9998,
+   "branch": "old",
+   "src": [
+    "old",
+    3
+   ],
+   "global_order": 386,
+   "line_order": 14,
+   "order_in_line": 0
+  },
+  {
+   "text": "ᄋᆛ",
+   "box": [
+    1626.0,
+    1117.0,
+    1732.0,
+    1249.0
+   ],
+   "det_score": 0.9996,
+   "branch": "old",
+   "src": [
+    "old",
+    21
+   ],
+   "global_order": 387,
+   "line_order": 14,
+   "order_in_line": 1
+  },
+  {
+   "text": "제",
+   "box": [
+    1589.0,
+    1567.0,
+    1715.0,
+    1729.0
+   ],
+   "det_score": 0.9996,
+   "branch": "old",
+   "src": [
+    "old",
+    27
+   ],
+   "global_order": 388,
+   "line_order": 14,
+   "order_in_line": 2
+  },
+  {
+   "text": "면",
+   "box": [
+    1624.0,
+    965.0,
+    1729.0,
+    1096.0
+   ],
+   "det_score": 0.9996,
+   "branch": "old",
+   "src": [
+    "old",
+    35
+   ],
+   "global_order": 389,
+   "line_order": 14,
+   "order_in_line": 3
+  },
+  {
+   "text": "후",
+   "box": [
+    1623.0,
+    795.0,
+    1723.0,
+    947.0
+   ],
+   "det_score": 0.9995,
+   "branch": "old",
+   "src": [
+    "old",
+    54
+   ],
+   "global_order": 390,
+   "line_order": 14,
+   "order_in_line": 4
+  },
+  {
+   "text": "우",
+   "box": [
+    1627.0,
+    477.0,
+    1731.0,
+    611.0
+   ],
+   "det_score": 0.9993,
+   "branch": "old",
+   "src": [
+    "old",
+    73
+   ],
+   "global_order": 391,
+   "line_order": 14,
+   "order_in_line": 5
+  },
+  {
+   "text": "이",
+   "box": [
+    1619.0,
+    1425.0,
+    1715.0,
+    1559.0
+   ],
+   "det_score": 0.9991,
+   "branch": "old",
+   "src": [
+    "old",
+    105
+   ],
+   "global_order": 392,
+   "line_order": 14,
+   "order_in_line": 6
+  },
+  {
+   "text": "ᄏᅶ",
+   "box": [
+    1633.0,
+    646.0,
+    1748.0,
+    759.0
+   ],
+   "det_score": 0.9989,
+   "branch": "old",
+   "src": [
+    "old",
+    154
+   ],
+   "global_order": 393,
+   "line_order": 14,
+   "order_in_line": 7
+  },
+  {
+   "text": "偶",
+   "box": [
+    1744.0,
+    1574.0,
+    1873.0,
+    1717.0
+   ],
+   "det_score": 0.8262,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    147
+   ],
+   "global_order": 394,
+   "line_order": 14,
+   "order_in_line": 8
+  },
+  {
+   "text": "又",
+   "box": [
+    1761.0,
+    1130.0,
+    1876.0,
+    1232.0
+   ],
+   "det_score": 0.604,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    219
+   ],
+   "global_order": 395,
+   "line_order": 14,
+   "order_in_line": 9
+  },
+  {
+   "text": "靣",
+   "box": [
+    1768.0,
+    967.0,
+    1877.0,
+    1080.0
+   ],
+   "det_score": 0.5986,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    223
+   ],
+   "global_order": 396,
+   "line_order": 14,
+   "order_in_line": 10
+  },
+  {
+   "text": "有",
+   "box": [
+    1758.0,
+    1260.0,
+    1868.0,
+    1393.0
+   ],
+   "det_score": 0.5705,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    233
+   ],
+   "global_order": 397,
+   "line_order": 14,
+   "order_in_line": 11
+  },
+  {
+   "text": "無",
+   "box": [
+    1763.0,
+    485.0,
+    1870.0,
+    600.0
+   ],
+   "det_score": 0.4862,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    267
+   ],
+   "global_order": 398,
+   "line_order": 14,
+   "order_in_line": 12
+  },
+  {
+   "text": "後",
+   "box": [
+    1754.0,
+    805.0,
+    1877.0,
+    931.0
+   ],
+   "det_score": 0.4836,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    269
+   ],
+   "global_order": 399,
+   "line_order": 14,
+   "order_in_line": 13
+  },
+  {
+   "text": "考",
+   "box": [
+    1762.0,
+    627.0,
+    1867.0,
+    767.0
+   ],
+   "det_score": 0.3795,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    305
+   ],
+   "global_order": 400,
+   "line_order": 14,
+   "order_in_line": 14
+  },
+  {
+   "text": "一",
+   "box": [
+    1756.0,
+    1442.0,
+    1868.0,
+    1526.0
+   ],
+   "det_score": 0.3265,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    323
+   ],
+   "global_order": 401,
+   "line_order": 14,
+   "order_in_line": 15
+  },
+  {
+   "text": "샹",
+   "box": [
+    1687.0,
+    2235.0,
+    1872.0,
+    2456.0
+   ],
+   "det_score": 0.9803,
+   "branch": "old",
+   "src": [
+    "old",
+    318
+   ],
+   "global_order": 402,
+   "line_order": 14,
+   "order_in_line": 16
+  },
+  {
+   "text": "언",
+   "box": [
+    1695.0,
+    4783.0,
+    1857.0,
+    4981.0
+   ],
+   "det_score": 0.9992,
+   "branch": "old",
+   "src": [
+    "old",
+    92
+   ],
+   "global_order": 403,
+   "line_order": 14,
+   "order_in_line": 17
+  },
+  {
+   "text": "진",
+   "box": [
+    1696.0,
+    4556.0,
+    1857.0,
+    4775.0
+   ],
+   "det_score": 0.9992,
+   "branch": "old",
+   "src": [
+    "old",
+    95
+   ],
+   "global_order": 404,
+   "line_order": 14,
+   "order_in_line": 18
+  },
+  {
+   "text": "업",
+   "box": [
+    1678.0,
+    3110.0,
+    1837.0,
+    3357.0
+   ],
+   "det_score": 0.9991,
+   "branch": "old",
+   "src": [
+    "old",
+    120
+   ],
+   "global_order": 405,
+   "line_order": 14,
+   "order_in_line": 19
+  },
+  {
+   "text": "면",
+   "box": [
+    1690.0,
+    3940.0,
+    1848.0,
+    4139.0
+   ],
+   "det_score": 0.9991,
+   "branch": "old",
+   "src": [
+    "old",
+    122
+   ],
+   "global_order": 406,
+   "line_order": 14,
+   "order_in_line": 20
+  },
+  {
+   "text": "ᄉᆞ",
+   "box": [
+    1617.0,
+    3354.0,
+    1839.0,
+    3508.0
+   ],
+   "det_score": 0.999,
+   "branch": "old",
+   "src": [
+    "old",
+    134
+   ],
+   "global_order": 407,
+   "line_order": 14,
+   "order_in_line": 21
+  },
+  {
+   "text": "이",
+   "box": [
+    1689.0,
+    5162.0,
+    1860.0,
+    5322.0
+   ],
+   "det_score": 0.999,
+   "branch": "old",
+   "src": [
+    "old",
+    139
+   ],
+   "global_order": 408,
+   "line_order": 14,
+   "order_in_line": 22
+  },
+  {
+   "text": "ᄒᆞᆯ",
+   "box": [
+    1639.0,
+    2606.0,
+    1837.0,
+    2905.0
+   ],
+   "det_score": 0.9989,
+   "branch": "old",
+   "src": [
+    "old",
+    142
+   ],
+   "global_order": 409,
+   "line_order": 14,
+   "order_in_line": 23
+  },
+  {
+   "text": "이",
+   "box": [
+    1710.0,
+    4988.0,
+    1857.0,
+    5164.0
+   ],
+   "det_score": 0.9989,
+   "branch": "old",
+   "src": [
+    "old",
+    143
+   ],
+   "global_order": 410,
+   "line_order": 14,
+   "order_in_line": 24
+  },
+  {
+   "text": "후",
+   "box": [
+    1665.0,
+    3710.0,
+    1845.0,
+    3941.0
+   ],
+   "det_score": 0.9988,
+   "branch": "old",
+   "src": [
+    "old",
+    159
+   ],
+   "global_order": 411,
+   "line_order": 14,
+   "order_in_line": 25
+  },
+  {
+   "text": "ᄃᆡ",
+   "box": [
+    1686.0,
+    2905.0,
+    1836.0,
+    3108.0
+   ],
+   "det_score": 0.9984,
+   "branch": "old",
+   "src": [
+    "old",
+    193
+   ],
+   "global_order": 412,
+   "line_order": 14,
+   "order_in_line": 26
+  },
+  {
+   "text": "며",
+   "box": [
+    1679.0,
+    3512.0,
+    1849.0,
+    3732.0
+   ],
+   "det_score": 0.9976,
+   "branch": "old",
+   "src": [
+    "old",
+    234
+   ],
+   "global_order": 413,
+   "line_order": 14,
+   "order_in_line": 27
+  },
+  {
+   "text": "시",
+   "box": [
+    1658.0,
+    5314.0,
+    1852.0,
+    5450.0
+   ],
+   "det_score": 0.997,
+   "branch": "old",
+   "src": [
+    "old",
+    256
+   ],
+   "global_order": 414,
+   "line_order": 14,
+   "order_in_line": 28
+  },
+  {
+   "text": "ᄒᆞᆫ",
+   "box": [
+    1661.0,
+    4300.0,
+    1848.0,
+    4552.0
+   ],
+   "det_score": 0.9964,
+   "branch": "old",
+   "src": [
+    "old",
+    265
+   ],
+   "global_order": 415,
+   "line_order": 14,
+   "order_in_line": 29
+  },
+  {
+   "text": "의",
+   "box": [
+    1695.0,
+    4140.0,
+    1859.0,
+    4328.0
+   ],
+   "det_score": 0.9949,
+   "branch": "old",
+   "src": [
+    "old",
+    283
+   ],
+   "global_order": 416,
+   "line_order": 14,
+   "order_in_line": 30
+  },
+  {
+   "text": "고",
+   "box": [
+    1711.0,
+    2470.0,
+    1832.0,
+    2607.0
+   ],
+   "det_score": 0.972,
+   "branch": "old",
+   "src": [
+    "old",
+    323
+   ],
+   "global_order": 417,
+   "line_order": 14,
+   "order_in_line": 31
+  },
+  {
+   "text": "云",
+   "box": [
+    1371.0,
+    509.0,
+    1475.0,
+    627.0
+   ],
+   "det_score": 0.5588,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    238
+   ],
+   "global_order": 418,
+   "line_order": 15,
+   "order_in_line": 0
+  },
+  {
+   "text": "니",
+   "box": [
+    1329.0,
+    2224.0,
+    1484.0,
+    2403.0
+   ],
+   "det_score": 0.9995,
+   "branch": "old",
+   "src": [
+    "old",
+    56
+   ],
+   "global_order": 419,
+   "line_order": 15,
+   "order_in_line": 1
+  },
+  {
+   "text": "닐",
+   "box": [
+    1329.0,
+    2398.0,
+    1484.0,
+    2660.0
+   ],
+   "det_score": 0.9995,
+   "branch": "old",
+   "src": [
+    "old",
+    47
+   ],
+   "global_order": 420,
+   "line_order": 15,
+   "order_in_line": 2
+  },
+  {
+   "text": "너",
+   "box": [
+    1320.0,
+    2664.0,
+    1480.0,
+    2863.0
+   ],
+   "det_score": 0.9994,
+   "branch": "old",
+   "src": [
+    "old",
+    64
+   ],
+   "global_order": 421,
+   "line_order": 15,
+   "order_in_line": 3
+  },
+  {
+   "text": "시",
+   "box": [
+    1294.0,
+    2860.0,
+    1476.0,
+    3043.0
+   ],
+   "det_score": 0.999,
+   "branch": "old",
+   "src": [
+    "old",
+    131
+   ],
+   "global_order": 422,
+   "line_order": 15,
+   "order_in_line": 4
+  },
+  {
+   "text": "ᄃᆡ",
+   "box": [
+    1308.0,
+    3045.0,
+    1482.0,
+    3277.0
+   ],
+   "det_score": 0.9987,
+   "branch": "old",
+   "src": [
+    "old",
+    178
+   ],
+   "global_order": 423,
+   "line_order": 15,
+   "order_in_line": 5
+  },
+  {
+   "text": "윤",
+   "box": [
+    1226.0,
+    501.0,
+    1333.0,
+    674.0
+   ],
+   "det_score": 0.9994,
+   "branch": "old",
+   "src": [
+    "old",
+    68
+   ],
+   "global_order": 424,
+   "line_order": 16,
+   "order_in_line": 0
+  },
+  {
+   "text": "材",
+   "box": [
+    1047.0,
+    643.0,
+    1154.0,
+    793.0
+   ],
+   "det_score": 0.4499,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    281
+   ],
+   "global_order": 425,
+   "line_order": 17,
+   "order_in_line": 0
+  },
+  {
+   "text": "天",
+   "box": [
+    1030.0,
+    1649.0,
+    1162.0,
+    1792.0
+   ],
+   "det_score": 0.3128,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    327
+   ],
+   "global_order": 426,
+   "line_order": 17,
+   "order_in_line": 1
+  },
+  {
+   "text": "僃",
+   "box": [
+    1008.0,
+    1225.0,
+    1147.0,
+    1373.0
+   ],
+   "det_score": 0.2602,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    345
+   ],
+   "global_order": 427,
+   "line_order": 17,
+   "order_in_line": 2
+  },
+  {
+   "text": "去",
+   "box": [
+    1034.0,
+    1037.0,
+    1132.0,
+    1171.0
+   ],
+   "det_score": 0.153,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    391
+   ],
+   "global_order": 428,
+   "line_order": 17,
+   "order_in_line": 3
+  },
+  {
+   "text": "無",
+   "box": [
+    1056.0,
+    462.0,
+    1166.0,
+    596.0
+   ],
+   "det_score": 0.1002,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    420
+   ],
+   "global_order": 429,
+   "line_order": 17,
+   "order_in_line": 4
+  },
+  {
+   "text": "可",
+   "box": [
+    1056.0,
+    850.0,
+    1138.0,
+    972.0
+   ],
+   "det_score": 0.0525,
+   "branch": "kuk",
+   "src": [
+    "kuk_orig",
+    441
+   ],
+   "global_order": 430,
+   "line_order": 17,
+   "order_in_line": 5
+  },
+  {
+   "text": "을",
+   "box": [
+    1005.0,
+    4529.0,
+    1157.0,
+    4753.0
+   ],
+   "det_score": 0.9998,
+   "branch": "old",
+   "src": [
+    "old",
+    2
+   ],
+   "global_order": 431,
+   "line_order": 17,
+   "order_in_line": 6
+  },
+  {
+   "text": "텬",
+   "box": [
+    1011.0,
+    4312.0,
+    1163.0,
+    4523.0
+   ],
+   "det_score": 0.9997,
+   "branch": "old",
+   "src": [
+    "old",
+    17
+   ],
+   "global_order": 432,
+   "line_order": 17,
+   "order_in_line": 7
+  },
+  {
+   "text": "ᄌᆡ",
+   "box": [
+    963.0,
+    2790.0,
+    1155.0,
+    2996.0
+   ],
+   "det_score": 0.9996,
+   "branch": "old",
+   "src": [
+    "old",
+    36
+   ],
+   "global_order": 433,
+   "line_order": 17,
+   "order_in_line": 8
+  },
+  {
+   "text": "목",
+   "box": [
+    963.0,
+    3000.0,
+    1153.0,
+    3228.0
+   ],
+   "det_score": 0.9995,
+   "branch": "old",
+   "src": [
+    "old",
+    50
+   ],
+   "global_order": 434,
+   "line_order": 17,
+   "order_in_line": 9
+  },
+  {
+   "text": "이",
+   "box": [
+    998.0,
+    3222.0,
+    1157.0,
+    3400.0
+   ],
+   "det_score": 0.9992,
+   "branch": "old",
+   "src": [
+    "old",
+    100
+   ],
+   "global_order": 435,
+   "line_order": 17,
+   "order_in_line": 10
+  },
+  {
+   "text": "가",
+   "box": [
+    1009.0,
+    3745.0,
+    1195.0,
+    3905.0
+   ],
+   "det_score": 0.9992,
+   "branch": "old",
+   "src": [
+    "old",
+    103
+   ],
+   "global_order": 436,
+   "line_order": 17,
+   "order_in_line": 11
+  },
+  {
+   "text": "지",
+   "box": [
+    994.0,
+    4999.0,
+    1149.0,
+    5185.0
+   ],
+   "det_score": 0.9986,
+   "branch": "old",
+   "src": [
+    "old",
+    181
+   ],
+   "global_order": 437,
+   "line_order": 17,
+   "order_in_line": 12
+  },
+  {
+   "text": "가",
+   "box": [
+    998.0,
+    3389.0,
+    1186.0,
+    3547.0
+   ],
+   "det_score": 0.9983,
+   "branch": "old",
+   "src": [
+    "old",
+    199
+   ],
+   "global_order": 438,
+   "line_order": 17,
+   "order_in_line": 13
+  },
+  {
+   "text": "깁",
+   "box": [
+    1018.0,
+    4759.0,
+    1155.0,
+    4989.0
+   ],
+   "det_score": 0.9976,
+   "branch": "old",
+   "src": [
+    "old",
+    236
+   ],
+   "global_order": 439,
+   "line_order": 17,
+   "order_in_line": 14
+  },
+  {
+   "text": "셔",
+   "box": [
+    1015.0,
+    3900.0,
+    1158.0,
+    4075.0
+   ],
+   "det_score": 0.9971,
+   "branch": "old",
+   "src": [
+    "old",
+    249
+   ],
+   "global_order": 440,
+   "line_order": 17,
+   "order_in_line": 15
+  },
+  {
+   "text": "히",
+   "box": [
+    1003.0,
+    3538.0,
+    1160.0,
+    3747.0
+   ],
+   "det_score": 0.9967,
+   "branch": "old",
+   "src": [
+    "old",
+    259
+   ],
+   "global_order": 441,
+   "line_order": 17,
+   "order_in_line": 16
+  },
+  {
+   "text": "못",
+   "box": [
+    997.0,
+    5176.0,
+    1159.0,
+    5397.0
+   ],
+   "det_score": 0.9947,
+   "branch": "old",
+   "src": [
+    "old",
+    285
+   ],
+   "global_order": 442,
+   "line_order": 17,
+   "order_in_line": 17
+  },
+  {
+   "text": "창",
+   "box": [
+    1016.0,
+    4065.0,
+    1174.0,
+    4305.0
+   ],
+   "det_score": 0.9796,
+   "branch": "old",
+   "src": [
+    "old",
+    319
+   ],
+   "global_order": 443,
+   "line_order": 17,
+   "order_in_line": 18
+  },
+  {
+   "text": "커",
+   "box": [
+    924.0,
+    858.0,
+    1030.0,
+    1003.0
+   ],
+   "det_score": 0.9998,
+   "branch": "old",
+   "src": [
+    "old",
+    4
+   ],
+   "global_order": 444,
+   "line_order": 18,
+   "order_in_line": 0
+  },
+  {
+   "text": "우",
+   "box": [
+    923.0,
+    456.0,
+    1029.0,
+    613.0
+   ],
+   "det_score": 0.9993,
+   "branch": "old",
+   "src": [
+    "old",
+    74
+   ],
+   "global_order": 445,
+   "line_order": 18,
+   "order_in_line": 1
+  },
+  {
+   "text": "ᄎᆡ",
+   "box": [
+    916.0,
+    660.0,
+    1033.0,
+    834.0
+   ],
+   "det_score": 0.9992,
+   "branch": "old",
+   "src": [
+    "old",
+    96
+   ],
+   "global_order": 446,
+   "line_order": 18,
+   "order_in_line": 2
+  },
+  {
+   "text": "부",
+   "box": [
+    919.0,
+    1242.0,
+    1020.0,
+    1392.0
+   ],
+   "det_score": 0.9991,
+   "branch": "old",
+   "src": [
+    "old",
+    107
+   ],
+   "global_order": 447,
+   "line_order": 18,
+   "order_in_line": 3
+  },
+  {
+   "text": "텬",
+   "box": [
+    919.0,
+    1662.0,
+    1029.0,
+    1819.0
+   ],
+   "det_score": 0.9983,
+   "branch": "old",
+   "src": [
+    "old",
+    205
+   ],
+   "global_order": 448,
+   "line_order": 18,
+   "order_in_line": 4
+  },
+  {
+   "text": "창",
+   "box": [
+    920.0,
+    1441.0,
+    1035.0,
+    1602.0
+   ],
+   "det_score": 0.9982,
+   "branch": "old",
+   "src": [
+    "old",
+    211
+   ],
+   "global_order": 449,
+   "line_order": 18,
+   "order_in_line": 5
+  },
+  {
+   "text": "취",
+   "box": [
+    918.0,
+    1042.0,
+    1024.0,
+    1208.0
+   ],
+   "det_score": 0.983,
+   "branch": "old",
+   "src": [
+    "old",
+    316
+   ],
+   "global_order": 450,
+   "line_order": 18,
+   "order_in_line": 6
+  },
+  {
+   "text": "ᄒᆞ",
+   "box": [
+    612.0,
+    2793.0,
+    782.0,
+    3032.0
+   ],
+   "det_score": 0.9991,
+   "branch": "old",
+   "src": [
+    "old",
+    118
+   ],
+   "global_order": 451,
+   "line_order": 19,
+   "order_in_line": 0
+  },
+  {
+   "text": "니",
+   "box": [
+    654.0,
+    3037.0,
+    786.0,
+    3249.0
+   ],
+   "det_score": 0.9971,
+   "branch": "old",
+   "src": [
+    "old",
+    247
+   ],
+   "global_order": 452,
+   "line_order": 19,
+   "order_in_line": 1
+  }
+ ],
+ "candidates": {
+  "old": [
+   [
+    5146.4,
+    2798.43,
+    5334.41,
+    3042.69,
+    0.9998
+   ],
+   [
+    4124.79,
+    5151.41,
+    4336.35,
+    5362.45,
+    0.9998
+   ],
+   [
+    1005.42,
+    4529.45,
+    1157.14,
+    4753.88,
+    0.9998
+   ],
+   [
+    1615.28,
+    1269.66,
+    1732.0,
+    1401.79,
+    0.9998
+   ],
+   [
+    924.59,
+    858.25,
+    1030.26,
+    1003.52,
+    0.9998
+   ],
+   [
+    3094.35,
+    3589.08,
+    3288.95,
+    3805.66,
+    0.9997
+   ],
+   [
+    1975.21,
+    1154.87,
+    2090.85,
+    1287.23,
+    0.9997
+   ],
+   [
+    4458.16,
+    2185.18,
+    4655.95,
+    2411.32,
+    0.9997
+   ],
+   [
+    2658.52,
+    601.3,
+    2769.75,
+    717.56,
+    0.9997
+   ],
+   [
+    2726.65,
+    2622.14,
+    2901.61,
+    2862.92,
+    0.9997
+   ],
+   [
+    4465.7,
+    4414.58,
+    4646.14,
+    4609.99,
+    0.9997
+   ],
+   [
+    4111.44,
+    4982.76,
+    4317.1,
+    5145.62,
+    0.9997
+   ],
+   [
+    5860.18,
+    2579.92,
+    6076.97,
+    2792.17,
+    0.9997
+   ],
+   [
+    4779.36,
+    818.72,
+    4879.49,
+    956.08,
+    0.9997
+   ],
+   [
+    2669.24,
+    725.99,
+    2798.97,
+    857.13,
+    0.9997
+   ],
+   [
+    4805.08,
+    4833.21,
+    4984.11,
+    5052.46,
+    0.9997
+   ],
+   [
+    5871.9,
+    2996.65,
+    6046.67,
+    3226.97,
+    0.9997
+   ],
+   [
+    1011.05,
+    4312.24,
+    1163.0,
+    4523.23,
+    0.9997
+   ],
+   [
+    5842.24,
+    3656.8,
+    6047.74,
+    3904.04,
+    0.9997
+   ],
+   [
+    5114.08,
+    1185.11,
+    5231.23,
+    1345.28,
+    0.9997
+   ],
+   [
+    4043.66,
+    926.63,
+    4147.22,
+    1039.8,
+    0.9996
+   ],
+   [
+    1626.05,
+    1117.12,
+    1732.05,
+    1249.74,
+    0.9996
+   ],
+   [
+    1959.22,
+    1004.25,
+    2088.42,
+    1154.41,
+    0.9996
+   ],
+   [
+    5821.45,
+    1110.79,
+    5931.84,
+    1247.45,
+    0.9996
+   ],
+   [
+    4826.5,
+    4390.21,
+    5012.61,
+    4628.03,
+    0.9996
+   ],
+   [
+    2747.82,
+    2439.86,
+    2950.52,
+    2626.68,
+    0.9996
+   ],
+   [
+    2703.2,
+    4322.87,
+    2887.6,
+    4550.66,
+    0.9996
+   ],
+   [
+    1589.7,
+    1567.98,
+    1715.83,
+    1729.05,
+    0.9996
+   ],
+   [
+    3735.37,
+    3589.2,
+    3910.05,
+    3846.46,
+    0.9996
+   ],
+   [
+    4112.98,
+    4771.3,
+    4301.58,
+    4980.31,
+    0.9996
+   ],
+   [
+    5818.9,
+    581.26,
+    5942.34,
+    741.22,
+    0.9996
+   ],
+   [
+    2024.57,
+    2222.8,
+    2198.71,
+    2454.29,
+    0.9996
+   ],
+   [
+    6164.92,
+    873.05,
+    6304.95,
+    1007.04,
+    0.9996
+   ],
+   [
+    4468.81,
+    4609.41,
+    4656.5,
+    4821.92,
+    0.9996
+   ],
+   [
+    2399.39,
+    4064.29,
+    2603.88,
+    4325.99,
+    0.9996
+   ],
+   [
+    1624.02,
+    965.31,
+    1729.65,
+    1096.5,
+    0.9996
+   ],
+   [
+    963.73,
+    2790.02,
+    1155.77,
+    2996.65,
+    0.9996
+   ],
+   [
+    2722.33,
+    5241.99,
+    2932.99,
+    5432.48,
+    0.9996
+   ],
+   [
+    5122.28,
+    1021.29,
+    5233.01,
+    1170.71,
+    0.9995
+   ],
+   [
+    2015.75,
+    4607.72,
+    2207.68,
+    4827.14,
+    0.9995
+   ],
+   [
+    2684.31,
+    863.16,
+    2775.44,
+    1007.55,
+    0.9995
+   ],
+   [
+    4029.17,
+    787.81,
+    4148.92,
+    918.1,
+    0.9995
+   ],
+   [
+    5830.29,
+    956.74,
+    5932.19,
+    1094.93,
+    0.9995
+   ],
+   [
+    5891.09,
+    2787.72,
+    6048.77,
+    2994.83,
+    0.9995
+   ],
+   [
+    5499.29,
+    642.39,
+    5599.73,
+    783.0,
+    0.9995
+   ],
+   [
+    4383.39,
+    599.55,
+    4530.19,
+    746.07,
+    0.9995
+   ],
+   [
+    4108.3,
+    2866.68,
+    4261.99,
+    3080.04,
+    0.9995
+   ],
+   [
+    1329.74,
+    2398.58,
+    1484.21,
+    2660.9,
+    0.9995
+   ],
+   [
+    4813.87,
+    4133.74,
+    4978.22,
+    4389.18,
+    0.9995
+   ],
+   [
+    5525.08,
+    3338.97,
+    5711.19,
+    3579.86,
+    0.9995
+   ],
+   [
+    963.16,
+    3000.76,
+    1153.73,
+    3228.3,
+    0.9995
+   ],
+   [
+    6196.54,
+    3212.03,
+    6389.76,
+    3458.16,
+    0.9995
+   ],
+   [
+    4779.23,
+    446.37,
+    4901.71,
+    597.84,
+    0.9995
+   ],
+   [
+    1985.5,
+    803.04,
+    2099.73,
+    949.94,
+    0.9995
+   ],
+   [
+    1623.21,
+    795.71,
+    1723.41,
+    947.55,
+    0.9995
+   ],
+   [
+    3001.83,
+    1012.32,
+    3135.13,
+    1131.82,
+    0.9995
+   ],
+   [
+    1329.76,
+    2224.93,
+    1484.28,
+    2403.8,
+    0.9995
+   ],
+   [
+    5565.0,
+    3990.64,
+    5714.61,
+    4210.02,
+    0.9995
+   ],
+   [
+    1973.27,
+    1298.89,
+    2090.95,
+    1434.41,
+    0.9994
+   ],
+   [
+    6165.66,
+    578.51,
+    6275.87,
+    707.9,
+    0.9994
+   ],
+   [
+    5484.4,
+    829.12,
+    5595.02,
+    973.49,
+    0.9994
+   ],
+   [
+    5479.04,
+    1012.03,
+    5585.35,
+    1175.87,
+    0.9994
+   ],
+   [
+    2322.83,
+    902.02,
+    2426.33,
+    1029.16,
+    0.9994
+   ],
+   [
+    2997.79,
+    639.27,
+    3118.94,
+    762.43,
+    0.9994
+   ],
+   [
+    1320.09,
+    2664.53,
+    1480.84,
+    2863.03,
+    0.9994
+   ],
+   [
+    5555.22,
+    4611.51,
+    5721.75,
+    4810.75,
+    0.9994
+   ],
+   [
+    5120.42,
+    625.06,
+    5234.52,
+    768.69,
+    0.9994
+   ],
+   [
+    5562.62,
+    4210.14,
+    5721.76,
+    4424.84,
+    0.9994
+   ],
+   [
+    1226.04,
+    501.78,
+    1333.28,
+    674.43,
+    0.9994
+   ],
+   [
+    5201.08,
+    4801.74,
+    5355.55,
+    5057.9,
+    0.9994
+   ],
+   [
+    3740.51,
+    2175.01,
+    3902.79,
+    2436.67,
+    0.9994
+   ],
+   [
+    4397.16,
+    762.06,
+    4528.4,
+    915.96,
+    0.9994
+   ],
+   [
+    2396.07,
+    2718.21,
+    2592.51,
+    2942.37,
+    0.9994
+   ],
+   [
+    1627.23,
+    477.55,
+    1731.26,
+    611.18,
+    0.9993
+   ],
+   [
+    923.48,
+    456.53,
+    1029.23,
+    613.67,
+    0.9993
+   ],
+   [
+    4764.42,
+    1168.3,
+    4887.47,
+    1317.92,
+    0.9993
+   ],
+   [
+    5829.13,
+    758.78,
+    5938.74,
+    941.39,
+    0.9993
+   ],
+   [
+    3756.29,
+    2443.04,
+    3905.48,
+    2660.2,
+    0.9993
+   ],
+   [
+    5568.46,
+    5181.6,
+    5717.94,
+    5402.64,
+    0.9993
+   ],
+   [
+    3012.04,
+    1524.6,
+    3125.49,
+    1674.11,
+    0.9993
+   ],
+   [
+    1979.86,
+    1440.55,
+    2086.79,
+    1582.98,
+    0.9993
+   ],
+   [
+    5563.54,
+    4816.41,
+    5716.67,
+    4997.23,
+    0.9993
+   ],
+   [
+    2669.62,
+    1395.67,
+    2779.95,
+    1531.82,
+    0.9993
+   ],
+   [
+    4114.7,
+    2632.65,
+    4264.13,
+    2862.2,
+    0.9993
+   ],
+   [
+    3697.59,
+    458.84,
+    3801.68,
+    576.69,
+    0.9993
+   ],
+   [
+    5132.74,
+    784.77,
+    5230.48,
+    888.54,
+    0.9993
+   ],
+   [
+    6232.88,
+    2635.09,
+    6386.87,
+    2853.12,
+    0.9993
+   ],
+   [
+    2317.79,
+    474.25,
+    2422.87,
+    630.25,
+    0.9992
+   ],
+   [
+    2701.4,
+    5010.4,
+    2916.64,
+    5237.39,
+    0.9992
+   ],
+   [
+    4773.9,
+    993.14,
+    4887.83,
+    1150.92,
+    0.9992
+   ],
+   [
+    1972.82,
+    2667.25,
+    2177.41,
+    2839.83,
+    0.9992
+   ],
+   [
+    2315.51,
+    1041.46,
+    2427.1,
+    1188.64,
+    0.9992
+   ],
+   [
+    1695.52,
+    4783.38,
+    1857.35,
+    4981.44,
+    0.9992
+   ],
+   [
+    4036.12,
+    1053.01,
+    4149.65,
+    1190.01,
+    0.9992
+   ],
+   [
+    3696.06,
+    586.2,
+    3798.41,
+    716.0,
+    0.9992
+   ],
+   [
+    1696.42,
+    4556.28,
+    1857.97,
+    4775.35,
+    0.9992
+   ],
+   [
+    916.28,
+    660.67,
+    1033.82,
+    834.97,
+    0.9992
+   ],
+   [
+    5203.45,
+    5196.13,
+    5398.43,
+    5377.43,
+    0.9992
+   ],
+   [
+    2678.78,
+    480.42,
+    2771.51,
+    594.64,
+    0.9992
+   ],
+   [
+    4374.73,
+    445.71,
+    4500.83,
+    583.46,
+    0.9992
+   ],
+   [
+    998.34,
+    3222.16,
+    1157.69,
+    3400.71,
+    0.9992
+   ],
+   [
+    4433.98,
+    4823.98,
+    4629.44,
+    5020.49,
+    0.9992
+   ],
+   [
+    5884.95,
+    2184.79,
+    6043.56,
+    2428.71,
+    0.9992
+   ],
+   [
+    1009.76,
+    3745.04,
+    1195.12,
+    3905.39,
+    0.9992
+   ],
+   [
+    2994.59,
+    880.48,
+    3112.99,
+    1010.46,
+    0.9991
+   ],
+   [
+    1619.97,
+    1425.06,
+    1715.82,
+    1559.36,
+    0.9991
+   ],
+   [
+    5820.52,
+    1256.89,
+    5930.99,
+    1415.82,
+    0.9991
+   ],
+   [
+    919.4,
+    1242.51,
+    1020.47,
+    1392.93,
+    0.9991
+   ],
+   [
+    5563.0,
+    4996.88,
+    5714.14,
+    5181.51,
+    0.9991
+   ],
+   [
+    4396.68,
+    1108.32,
+    4538.89,
+    1257.99,
+    0.9991
+   ],
+   [
+    6178.18,
+    1016.12,
+    6286.78,
+    1141.17,
+    0.9991
+   ],
+   [
+    2392.92,
+    4334.35,
+    2556.13,
+    4511.94,
+    0.9991
+   ],
+   [
+    3686.34,
+    963.98,
+    3791.51,
+    1091.34,
+    0.9991
+   ],
+   [
+    4036.79,
+    630.82,
+    4169.2,
+    761.77,
+    0.9991
+   ],
+   [
+    3093.48,
+    4045.47,
+    3292.83,
+    4254.57,
+    0.9991
+   ],
+   [
+    4398.31,
+    939.51,
+    4534.08,
+    1089.01,
+    0.9991
+   ],
+   [
+    5195.87,
+    3866.26,
+    5347.85,
+    4086.07,
+    0.9991
+   ],
+   [
+    6168.51,
+    1142.25,
+    6284.02,
+    1280.84,
+    0.9991
+   ],
+   [
+    612.92,
+    2793.07,
+    782.39,
+    3032.76,
+    0.9991
+   ],
+   [
+    5488.4,
+    457.05,
+    5598.52,
+    605.55,
+    0.9991
+   ],
+   [
+    1678.2,
+    3110.63,
+    1837.41,
+    3357.07,
+    0.9991
+   ],
+   [
+    5871.74,
+    4953.24,
+    6045.89,
+    5200.24,
+    0.9991
+   ],
+   [
+    1690.53,
+    3940.99,
+    1848.89,
+    4139.09,
+    0.9991
+   ],
+   [
+    3768.94,
+    4259.89,
+    3947.53,
+    4451.05,
+    0.999
+   ],
+   [
+    2708.05,
+    4547.26,
+    2885.08,
+    4824.25,
+    0.999
+   ],
+   [
+    2032.87,
+    3216.1,
+    2232.9,
+    3404.6,
+    0.999
+   ],
+   [
+    5481.93,
+    1549.35,
+    5621.09,
+    1696.47,
+    0.999
+   ],
+   [
+    5522.79,
+    2420.01,
+    5706.44,
+    2640.12,
+    0.999
+   ],
+   [
+    6236.51,
+    4322.11,
+    6388.56,
+    4504.89,
+    0.999
+   ],
+   [
+    6169.36,
+    1276.31,
+    6304.17,
+    1398.08,
+    0.999
+   ],
+   [
+    3085.03,
+    2432.28,
+    3246.05,
+    2638.59,
+    0.999
+   ],
+   [
+    1294.29,
+    2860.34,
+    1476.08,
+    3043.34,
+    0.999
+   ],
+   [
+    5540.6,
+    3074.33,
+    5717.09,
+    3334.88,
+    0.999
+   ],
+   [
+    4110.13,
+    3084.73,
+    4269.02,
+    3296.28,
+    0.999
+   ],
+   [
+    1617.29,
+    3354.99,
+    1839.73,
+    3508.83,
+    0.999
+   ],
+   [
+    6171.24,
+    1649.88,
+    6293.22,
+    1804.36,
+    0.999
+   ],
+   [
+    4830.46,
+    3590.68,
+    4976.26,
+    3861.26,
+    0.999
+   ],
+   [
+    6157.97,
+    1394.97,
+    6281.92,
+    1509.62,
+    0.999
+   ],
+   [
+    2311.03,
+    1196.78,
+    2441.34,
+    1321.31,
+    0.999
+   ],
+   [
+    1689.64,
+    5162.9,
+    1860.83,
+    5322.45,
+    0.999
+   ],
+   [
+    3749.73,
+    3848.85,
+    3910.45,
+    4089.69,
+    0.9989
+   ],
+   [
+    6169.62,
+    442.42,
+    6275.33,
+    572.91,
+    0.9989
+   ],
+   [
+    1639.17,
+    2606.24,
+    1837.14,
+    2905.99,
+    0.9989
+   ],
+   [
+    1710.72,
+    4988.19,
+    1857.83,
+    5164.92,
+    0.9989
+   ],
+   [
+    6164.6,
+    708.05,
+    6275.44,
+    860.37,
+    0.9989
+   ],
+   [
+    3105.28,
+    2641.27,
+    3257.81,
+    2826.18,
+    0.9989
+   ],
+   [
+    5551.15,
+    2831.44,
+    5719.11,
+    3075.88,
+    0.9989
+   ],
+   [
+    2029.34,
+    3650.74,
+    2200.58,
+    3836.29,
+    0.9989
+   ],
+   [
+    4114.91,
+    4247.32,
+    4272.63,
+    4443.98,
+    0.9989
+   ],
+   [
+    2354.32,
+    2204.89,
+    2551.68,
+    2471.2,
+    0.9989
+   ],
+   [
+    3736.32,
+    3227.16,
+    3906.11,
+    3435.01,
+    0.9989
+   ],
+   [
+    4823.55,
+    2383.73,
+    4980.25,
+    2616.41,
+    0.9989
+   ],
+   [
+    5893.1,
+    5199.83,
+    6046.51,
+    5377.23,
+    0.9989
+   ],
+   [
+    5894.39,
+    3231.52,
+    6049.06,
+    3473.23,
+    0.9989
+   ],
+   [
+    1633.53,
+    646.49,
+    1748.35,
+    759.8,
+    0.9989
+   ],
+   [
+    4485.38,
+    5156.14,
+    4686.14,
+    5384.13,
+    0.9989
+   ],
+   [
+    3691.87,
+    1086.41,
+    3798.7,
+    1208.45,
+    0.9989
+   ],
+   [
+    2020.61,
+    5032.68,
+    2210.82,
+    5234.45,
+    0.9988
+   ],
+   [
+    5183.34,
+    4573.2,
+    5351.14,
+    4800.49,
+    0.9988
+   ],
+   [
+    1665.59,
+    3710.3,
+    1845.86,
+    3941.71,
+    0.9988
+   ],
+   [
+    5889.07,
+    3473.84,
+    6049.78,
+    3661.4,
+    0.9988
+   ],
+   [
+    5188.7,
+    3047.69,
+    5342.85,
+    3254.24,
+    0.9988
+   ],
+   [
+    2407.4,
+    2475.92,
+    2551.86,
+    2717.65,
+    0.9988
+   ],
+   [
+    2742.98,
+    3944.88,
+    2896.83,
+    4119.2,
+    0.9988
+   ],
+   [
+    2745.85,
+    3691.49,
+    2893.15,
+    3944.25,
+    0.9988
+   ],
+   [
+    2373.91,
+    3807.09,
+    2564.01,
+    4058.41,
+    0.9988
+   ],
+   [
+    2676.11,
+    1011.46,
+    2808.35,
+    1146.58,
+    0.9988
+   ],
+   [
+    2681.71,
+    1542.69,
+    2787.31,
+    1712.08,
+    0.9988
+   ],
+   [
+    4453.01,
+    3827.81,
+    4611.76,
+    4020.76,
+    0.9988
+   ],
+   [
+    2410.48,
+    3275.13,
+    2561.66,
+    3474.98,
+    0.9987
+   ],
+   [
+    5474.75,
+    1222.22,
+    5614.45,
+    1354.63,
+    0.9987
+   ],
+   [
+    2727.6,
+    3439.66,
+    2893.65,
+    3685.49,
+    0.9987
+   ],
+   [
+    5203.74,
+    3628.23,
+    5346.92,
+    3863.06,
+    0.9987
+   ],
+   [
+    4430.06,
+    3427.3,
+    4613.89,
+    3659.29,
+    0.9987
+   ],
+   [
+    4112.46,
+    3291.11,
+    4302.64,
+    3446.98,
+    0.9987
+   ],
+   [
+    4840.34,
+    3864.33,
+    4972.0,
+    4124.05,
+    0.9987
+   ],
+   [
+    5534.62,
+    2183.64,
+    5705.38,
+    2434.38,
+    0.9987
+   ],
+   [
+    4456.05,
+    2908.28,
+    4612.48,
+    3110.18,
+    0.9987
+   ],
+   [
+    1308.9,
+    3045.31,
+    1482.51,
+    3277.75,
+    0.9987
+   ],
+   [
+    3674.97,
+    1214.95,
+    3796.55,
+    1358.85,
+    0.9986
+   ],
+   [
+    6234.81,
+    3466.59,
+    6386.53,
+    3707.59,
+    0.9986
+   ],
+   [
+    994.66,
+    4999.63,
+    1149.83,
+    5185.61,
+    0.9986
+   ],
+   [
+    4424.78,
+    4016.06,
+    4609.37,
+    4194.51,
+    0.9986
+   ],
+   [
+    2041.67,
+    4250.99,
+    2204.19,
+    4457.94,
+    0.9986
+   ],
+   [
+    4108.1,
+    4586.29,
+    4276.83,
+    4780.14,
+    0.9986
+   ],
+   [
+    3711.24,
+    2671.47,
+    3897.59,
+    2856.92,
+    0.9985
+   ],
+   [
+    5844.61,
+    2433.99,
+    6044.17,
+    2589.5,
+    0.9985
+   ],
+   [
+    4465.16,
+    3109.42,
+    4648.75,
+    3256.31,
+    0.9985
+   ],
+   [
+    6222.4,
+    3891.22,
+    6396.3,
+    4069.51,
+    0.9985
+   ],
+   [
+    5180.57,
+    4399.79,
+    5350.63,
+    4579.38,
+    0.9985
+   ],
+   [
+    6246.91,
+    3709.63,
+    6388.14,
+    3891.12,
+    0.9985
+   ],
+   [
+    3013.34,
+    1684.68,
+    3129.39,
+    1815.19,
+    0.9985
+   ],
+   [
+    2048.85,
+    4037.3,
+    2203.36,
+    4248.52,
+    0.9984
+   ],
+   [
+    1686.49,
+    2905.99,
+    1836.56,
+    3108.43,
+    0.9984
+   ],
+   [
+    2025.07,
+    2837.9,
+    2181.81,
+    3047.69,
+    0.9984
+   ],
+   [
+    2731.57,
+    2872.51,
+    2887.13,
+    3065.69,
+    0.9984
+   ],
+   [
+    5548.11,
+    3771.21,
+    5713.53,
+    3984.56,
+    0.9984
+   ],
+   [
+    2367.69,
+    2941.72,
+    2551.25,
+    3122.91,
+    0.9984
+   ],
+   [
+    3741.72,
+    4632.25,
+    3915.66,
+    4874.74,
+    0.9983
+   ],
+   [
+    998.1,
+    3389.58,
+    1186.05,
+    3547.83,
+    0.9983
+   ],
+   [
+    5496.12,
+    1407.35,
+    5597.72,
+    1528.14,
+    0.9983
+   ],
+   [
+    6245.83,
+    4075.37,
+    6398.07,
+    4318.24,
+    0.9983
+   ],
+   [
+    6234.35,
+    2170.58,
+    6427.21,
+    2346.11,
+    0.9983
+   ],
+   [
+    5895.88,
+    4500.73,
+    6047.65,
+    4699.29,
+    0.9983
+   ],
+   [
+    3758.31,
+    4449.7,
+    3945.75,
+    4636.02,
+    0.9983
+   ],
+   [
+    919.31,
+    1662.12,
+    1029.95,
+    1819.45,
+    0.9983
+   ],
+   [
+    4455.3,
+    4193.28,
+    4661.44,
+    4419.82,
+    0.9982
+   ],
+   [
+    2041.8,
+    2460.66,
+    2189.06,
+    2673.9,
+    0.9982
+   ],
+   [
+    3746.59,
+    2850.98,
+    3913.76,
+    3058.42,
+    0.9982
+   ],
+   [
+    4044.09,
+    1357.07,
+    4155.6,
+    1541.79,
+    0.9982
+   ],
+   [
+    2391.5,
+    4855.01,
+    2549.89,
+    5058.89,
+    0.9982
+   ],
+   [
+    920.44,
+    1441.32,
+    1035.94,
+    1602.16,
+    0.9982
+   ],
+   [
+    6201.46,
+    4671.41,
+    6383.02,
+    4842.63,
+    0.9981
+   ],
+   [
+    5126.18,
+    2183.35,
+    5338.25,
+    2408.89,
+    0.9981
+   ],
+   [
+    4817.29,
+    5190.09,
+    4987.47,
+    5385.83,
+    0.9981
+   ],
+   [
+    5205.43,
+    4087.02,
+    5341.76,
+    4246.7,
+    0.9981
+   ],
+   [
+    4131.58,
+    3777.31,
+    4278.94,
+    4043.1,
+    0.9981
+   ],
+   [
+    2994.75,
+    774.59,
+    3126.0,
+    875.6,
+    0.998
+   ],
+   [
+    2055.52,
+    5236.09,
+    2211.51,
+    5428.13,
+    0.998
+   ],
+   [
+    4455.28,
+    3258.91,
+    4626.44,
+    3445.51,
+    0.998
+   ],
+   [
+    6221.76,
+    4840.72,
+    6381.52,
+    5026.88,
+    0.998
+   ],
+   [
+    3777.84,
+    5224.43,
+    3970.58,
+    5391.48,
+    0.9979
+   ],
+   [
+    6231.54,
+    2329.92,
+    6389.65,
+    2634.85,
+    0.9979
+   ],
+   [
+    5107.88,
+    443.39,
+    5234.1,
+    620.82,
+    0.9979
+   ],
+   [
+    3785.34,
+    5110.08,
+    3913.64,
+    5228.52,
+    0.9979
+   ],
+   [
+    3772.02,
+    4878.57,
+    3926.12,
+    5113.01,
+    0.9979
+   ],
+   [
+    4822.96,
+    3019.2,
+    4992.96,
+    3249.32,
+    0.9979
+   ],
+   [
+    2668.11,
+    1256.07,
+    2782.44,
+    1392.88,
+    0.9978
+   ],
+   [
+    3678.49,
+    721.76,
+    3793.58,
+    837.91,
+    0.9978
+   ],
+   [
+    2403.12,
+    5222.77,
+    2545.55,
+    5431.77,
+    0.9978
+   ],
+   [
+    5584.22,
+    4432.54,
+    5713.04,
+    4602.22,
+    0.9978
+   ],
+   [
+    2054.55,
+    3838.59,
+    2245.92,
+    4047.12,
+    0.9977
+   ],
+   [
+    5554.84,
+    2642.78,
+    5707.48,
+    2831.44,
+    0.9976
+   ],
+   [
+    3097.47,
+    2989.29,
+    3285.09,
+    3231.01,
+    0.9976
+   ],
+   [
+    1679.39,
+    3512.4,
+    1849.86,
+    3732.05,
+    0.9976
+   ],
+   [
+    5109.68,
+    1773.21,
+    5237.72,
+    1914.1,
+    0.9976
+   ],
+   [
+    1018.81,
+    4759.27,
+    1155.89,
+    4989.98,
+    0.9976
+   ],
+   [
+    2345.2,
+    3117.04,
+    2546.43,
+    3267.34,
+    0.9975
+   ],
+   [
+    2721.18,
+    4824.11,
+    2875.49,
+    5031.5,
+    0.9975
+   ],
+   [
+    4126.64,
+    2416.98,
+    4267.27,
+    2629.96,
+    0.9975
+   ],
+   [
+    4111.86,
+    2201.53,
+    4259.65,
+    2411.3,
+    0.9974
+   ],
+   [
+    2318.69,
+    1656.06,
+    2432.96,
+    1808.25,
+    0.9974
+   ],
+   [
+    2753.18,
+    2221.59,
+    2944.87,
+    2448.88,
+    0.9974
+   ],
+   [
+    5902.86,
+    3907.95,
+    6044.59,
+    4159.04,
+    0.9973
+   ],
+   [
+    4836.09,
+    2619.27,
+    4978.29,
+    2853.65,
+    0.9972
+   ],
+   [
+    6250.78,
+    4503.38,
+    6390.7,
+    4678.76,
+    0.9972
+   ],
+   [
+    3770.3,
+    4088.29,
+    3912.3,
+    4258.97,
+    0.9971
+   ],
+   [
+    654.7,
+    3037.35,
+    786.63,
+    3249.91,
+    0.9971
+   ],
+   [
+    2360.99,
+    5056.76,
+    2542.75,
+    5222.99,
+    0.9971
+   ],
+   [
+    1015.91,
+    3900.02,
+    1158.27,
+    4075.62,
+    0.9971
+   ],
+   [
+    2681.74,
+    1144.99,
+    2789.34,
+    1244.5,
+    0.9971
+   ],
+   [
+    5116.04,
+    897.25,
+    5251.53,
+    1011.82,
+    0.9971
+   ],
+   [
+    5175.18,
+    2398.25,
+    5345.24,
+    2594.72,
+    0.997
+   ],
+   [
+    5560.05,
+    3582.84,
+    5708.97,
+    3770.28,
+    0.997
+   ],
+   [
+    5123.02,
+    1601.83,
+    5242.28,
+    1761.6,
+    0.997
+   ],
+   [
+    2999.34,
+    1374.35,
+    3141.03,
+    1509.08,
+    0.997
+   ],
+   [
+    1658.61,
+    5314.21,
+    1852.33,
+    5450.89,
+    0.997
+   ],
+   [
+    5118.53,
+    1462.6,
+    5237.32,
+    1596.07,
+    0.9969
+   ],
+   [
+    3756.46,
+    3052.7,
+    3910.45,
+    3241.34,
+    0.9967
+   ],
+   [
+    1003.69,
+    3538.68,
+    1160.25,
+    3747.49,
+    0.9967
+   ],
+   [
+    5222.67,
+    3452.38,
+    5345.04,
+    3622.16,
+    0.9967
+   ],
+   [
+    4466.34,
+    2745.41,
+    4611.75,
+    2906.66,
+    0.9966
+   ],
+   [
+    4819.8,
+    2856.34,
+    4980.71,
+    3019.61,
+    0.9966
+   ],
+   [
+    2035.06,
+    4455.81,
+    2206.44,
+    4608.53,
+    0.9966
+   ],
+   [
+    3067.59,
+    4250.09,
+    3253.86,
+    4464.94,
+    0.9965
+   ],
+   [
+    1661.77,
+    4300.37,
+    1848.44,
+    4552.47,
+    0.9964
+   ],
+   [
+    4390.58,
+    5015.33,
+    4625.01,
+    5154.29,
+    0.9962
+   ],
+   [
+    3107.8,
+    5021.69,
+    3269.26,
+    5270.19,
+    0.9961
+   ],
+   [
+    2010.76,
+    3408.24,
+    2195.21,
+    3651.58,
+    0.9961
+   ],
+   [
+    5895.76,
+    4693.33,
+    6048.43,
+    4954.47,
+    0.9959
+   ],
+   [
+    4115.68,
+    4441.2,
+    4272.74,
+    4589.64,
+    0.9958
+   ],
+   [
+    4126.54,
+    4041.25,
+    4267.15,
+    4242.58,
+    0.9958
+   ],
+   [
+    1989.13,
+    1594.36,
+    2088.57,
+    1723.33,
+    0.9958
+   ],
+   [
+    2708.69,
+    3054.45,
+    2881.51,
+    3259.29,
+    0.9957
+   ],
+   [
+    2054.32,
+    4828.76,
+    2241.58,
+    5048.1,
+    0.9957
+   ],
+   [
+    5837.39,
+    450.84,
+    5951.46,
+    552.44,
+    0.9956
+   ],
+   [
+    4439.76,
+    3665.63,
+    4612.32,
+    3824.48,
+    0.9956
+   ],
+   [
+    3074.91,
+    3423.4,
+    3246.2,
+    3585.52,
+    0.9956
+   ],
+   [
+    2737.85,
+    4116.87,
+    2891.49,
+    4331.26,
+    0.9954
+   ],
+   [
+    3644.94,
+    1525.04,
+    3804.34,
+    1676.46,
+    0.9953
+   ],
+   [
+    3081.19,
+    4859.46,
+    3264.88,
+    5022.33,
+    0.9952
+   ],
+   [
+    5204.19,
+    2599.75,
+    5336.99,
+    2800.91,
+    0.9951
+   ],
+   [
+    4821.51,
+    5052.34,
+    4983.11,
+    5200.75,
+    0.9949
+   ],
+   [
+    1695.59,
+    4140.86,
+    1859.15,
+    4328.78,
+    0.9949
+   ],
+   [
+    3689.05,
+    844.0,
+    3816.7,
+    956.85,
+    0.9948
+   ],
+   [
+    997.28,
+    5176.72,
+    1159.17,
+    5397.15,
+    0.9947
+   ],
+   [
+    2021.79,
+    3039.99,
+    2248.78,
+    3211.9,
+    0.9946
+   ],
+   [
+    4049.47,
+    1554.72,
+    4160.79,
+    1697.15,
+    0.9946
+   ],
+   [
+    5169.92,
+    4253.95,
+    5348.6,
+    4401.88,
+    0.9943
+   ],
+   [
+    3108.87,
+    5258.68,
+    3268.74,
+    5412.19,
+    0.9943
+   ],
+   [
+    4034.85,
+    1196.84,
+    4153.8,
+    1353.65,
+    0.9942
+   ],
+   [
+    3731.71,
+    3442.28,
+    3910.07,
+    3586.17,
+    0.9942
+   ],
+   [
+    2323.34,
+    1334.27,
+    2433.17,
+    1477.26,
+    0.9942
+   ],
+   [
+    3087.43,
+    4630.58,
+    3261.48,
+    4857.28,
+    0.9941
+   ],
+   [
+    3021.2,
+    1137.85,
+    3124.7,
+    1255.25,
+    0.9937
+   ],
+   [
+    4036.2,
+    462.26,
+    4182.16,
+    595.24,
+    0.9937
+   ],
+   [
+    3090.33,
+    3809.3,
+    3287.83,
+    4043.06,
+    0.9933
+   ],
+   [
+    2424.71,
+    4667.17,
+    2549.34,
+    4858.62,
+    0.9932
+   ],
+   [
+    6252.77,
+    2861.79,
+    6386.63,
+    3063.75,
+    0.993
+   ],
+   [
+    3694.99,
+    1362.52,
+    3799.58,
+    1517.42,
+    0.9929
+   ],
+   [
+    4790.19,
+    2188.59,
+    4975.49,
+    2385.19,
+    0.9923
+   ],
+   [
+    4851.43,
+    4629.86,
+    4986.24,
+    4833.64,
+    0.9922
+   ],
+   [
+    6265.46,
+    3065.02,
+    6381.86,
+    3211.49,
+    0.992
+   ],
+   [
+    3014.43,
+    1265.89,
+    3118.25,
+    1363.36,
+    0.9919
+   ],
+   [
+    5200.81,
+    5053.15,
+    5354.88,
+    5210.5,
+    0.9919
+   ],
+   [
+    3082.43,
+    3220.58,
+    3248.28,
+    3424.26,
+    0.9917
+   ],
+   [
+    2429.54,
+    4529.04,
+    2551.3,
+    4666.43,
+    0.9913
+   ],
+   [
+    6194.81,
+    5022.49,
+    6375.73,
+    5182.75,
+    0.991
+   ],
+   [
+    4411.5,
+    1264.45,
+    4531.23,
+    1393.97,
+    0.9902
+   ],
+   [
+    5213.07,
+    3261.19,
+    5352.23,
+    3457.13,
+    0.9892
+   ],
+   [
+    3092.18,
+    2214.72,
+    3268.27,
+    2428.0,
+    0.9881
+   ],
+   [
+    2328.85,
+    649.4,
+    2424.29,
+    750.54,
+    0.988
+   ],
+   [
+    3093.79,
+    2812.59,
+    3287.84,
+    2986.63,
+    0.9859
+   ],
+   [
+    2328.61,
+    756.29,
+    2429.3,
+    881.55,
+    0.985
+   ],
+   [
+    2997.74,
+    477.67,
+    3132.4,
+    631.14,
+    0.9849
+   ],
+   [
+    3019.51,
+    1815.48,
+    3130.23,
+    1905.66,
+    0.9837
+   ],
+   [
+    918.4,
+    1042.46,
+    1024.28,
+    1208.77,
+    0.983
+   ],
+   [
+    3092.97,
+    4455.51,
+    3254.29,
+    4651.83,
+    0.9827
+   ],
+   [
+    1687.51,
+    2235.2,
+    1872.2,
+    2456.27,
+    0.9803
+   ],
+   [
+    1016.92,
+    4065.99,
+    1174.77,
+    4305.61,
+    0.9796
+   ],
+   [
+    2987.8,
+    1906.15,
+    3130.96,
+    2047.01,
+    0.9785
+   ],
+   [
+    2373.57,
+    3485.4,
+    2556.89,
+    3667.85,
+    0.978
+   ],
+   [
+    1970.42,
+    480.97,
+    2087.26,
+    601.76,
+    0.9724
+   ],
+   [
+    1711.99,
+    2470.22,
+    1832.85,
+    2607.85,
+    0.972
+   ],
+   [
+    6202.69,
+    5165.09,
+    6384.57,
+    5363.83,
+    0.9699
+   ],
+   [
+    4815.26,
+    3232.52,
+    4984.0,
+    3467.7,
+    0.9677
+   ],
+   [
+    2405.85,
+    3671.84,
+    2577.14,
+    3822.93,
+    0.9671
+   ],
+   [
+    5129.54,
+    1346.82,
+    5239.04,
+    1456.12,
+    0.9592
+   ],
+   [
+    6170.63,
+    1515.76,
+    6316.64,
+    1637.08,
+    0.922
+   ],
+   [
+    4468.83,
+    2557.97,
+    4610.78,
+    2747.08,
+    0.9161
+   ],
+   [
+    2720.1,
+    3247.53,
+    2891.57,
+    3450.16,
+    0.9057
+   ],
+   [
+    5864.63,
+    4160.16,
+    6051.31,
+    4405.66,
+    0.8604
+   ],
+   [
+    2321.38,
+    1486.69,
+    2434.63,
+    1638.88,
+    0.8245
+   ],
+   [
+    1976.69,
+    640.4,
+    2094.25,
+    758.92,
+    0.7991
+   ],
+   [
+    4782.98,
+    635.83,
+    4914.25,
+    804.55,
+    0.7603
+   ],
+   [
+    4439.03,
+    2414.89,
+    4611.97,
+    2568.8,
+    0.7371
+   ],
+   [
+    4118.0,
+    3445.51,
+    4277.73,
+    3662.43,
+    0.7055
+   ],
+   [
+    5937.87,
+    4372.3,
+    6043.58,
+    4504.82,
+    0.6871
+   ],
+   [
+    4870.18,
+    3469.42,
+    4981.55,
+    3593.95,
+    0.6591
+   ],
+   [
+    4152.23,
+    3636.94,
+    4278.58,
+    3776.95,
+    0.648
+   ],
+   [
+    2122.73,
+    1148.02,
+    2211.38,
+    1274.67,
+    0.516
+   ],
+   [
+    4921.06,
+    1187.62,
+    5017.42,
+    1296.57,
+    0.4299
+   ],
+   [
+    5337.85,
+    624.64,
+    5404.53,
+    732.39,
+    0.2089
+   ],
+   [
+    5646.27,
+    984.95,
+    5735.0,
+    1106.89,
+    0.2046
+   ],
+   [
+    2785.46,
+    1316.53,
+    2840.27,
+    1415.56,
+    0.1893
+   ],
+   [
+    3837.07,
+    1554.88,
+    3926.48,
+    1662.19,
+    0.1434
+   ],
+   [
+    5906.98,
+    4283.54,
+    6047.38,
+    4496.3,
+    0.137
+   ],
+   [
+    4592.99,
+    777.69,
+    4652.66,
+    904.07,
+    0.1266
+   ],
+   [
+    2481.58,
+    1202.7,
+    2538.93,
+    1311.75,
+    0.1074
+   ],
+   [
+    3174.1,
+    495.36,
+    3251.36,
+    591.02,
+    0.0796
+   ],
+   [
+    2501.38,
+    792.14,
+    2554.94,
+    897.97,
+    0.0723
+   ]
+  ],
+  "kuk_orig": [
+   [
+    3087.58,
+    2204.56,
+    3285.37,
+    2425.18,
+    0.9999
+   ],
+   [
+    2754.88,
+    2218.3,
+    2910.58,
+    2404.2,
+    0.9999
+   ],
+   [
+    2738.31,
+    2878.32,
+    2878.72,
+    3061.21,
+    0.9998
+   ],
+   [
+    2389.14,
+    4845.3,
+    2559.45,
+    5046.94,
+    0.9998
+   ],
+   [
+    3747.07,
+    2431.71,
+    3921.94,
+    2664.84,
+    0.9997
+   ],
+   [
+    2035.75,
+    4241.58,
+    2217.84,
+    4447.78,
+    0.9996
+   ],
+   [
+    1699.01,
+    4140.37,
+    1859.84,
+    4350.08,
+    0.9995
+   ],
+   [
+    3092.88,
+    4038.84,
+    3267.94,
+    4238.35,
+    0.9995
+   ],
+   [
+    3075.85,
+    2422.7,
+    3269.2,
+    2637.56,
+    0.9992
+   ],
+   [
+    5112.68,
+    1178.25,
+    5241.11,
+    1327.08,
+    0.9987
+   ],
+   [
+    1618.27,
+    1262.5,
+    1733.33,
+    1395.39,
+    0.9986
+   ],
+   [
+    6165.66,
+    1140.24,
+    6292.04,
+    1272.84,
+    0.9984
+   ],
+   [
+    2704.21,
+    3062.65,
+    2866.45,
+    3248.81,
+    0.9982
+   ],
+   [
+    1626.51,
+    958.84,
+    1738.54,
+    1089.32,
+    0.998
+   ],
+   [
+    6163.06,
+    575.04,
+    6281.39,
+    700.45,
+    0.998
+   ],
+   [
+    4833.62,
+    2621.24,
+    4985.07,
+    2847.87,
+    0.998
+   ],
+   [
+    4397.27,
+    925.13,
+    4534.23,
+    1083.97,
+    0.998
+   ],
+   [
+    1326.18,
+    2220.59,
+    1498.6,
+    2409.68,
+    0.9975
+   ],
+   [
+    5124.32,
+    1601.86,
+    5247.56,
+    1750.44,
+    0.9974
+   ],
+   [
+    2992.84,
+    467.48,
+    3140.81,
+    629.19,
+    0.9974
+   ],
+   [
+    1691.37,
+    4557.04,
+    1866.93,
+    4769.05,
+    0.997
+   ],
+   [
+    4031.26,
+    775.06,
+    4157.85,
+    915.39,
+    0.997
+   ],
+   [
+    5499.87,
+    638.06,
+    5604.9,
+    775.28,
+    0.9967
+   ],
+   [
+    1975.67,
+    792.69,
+    2106.1,
+    946.78,
+    0.9964
+   ],
+   [
+    3671.61,
+    1209.21,
+    3809.05,
+    1352.26,
+    0.9963
+   ],
+   [
+    967.56,
+    2783.45,
+    1170.97,
+    3000.06,
+    0.9962
+   ],
+   [
+    1001.6,
+    3230.66,
+    1136.33,
+    3398.57,
+    0.9961
+   ],
+   [
+    2998.88,
+    632.2,
+    3130.22,
+    758.9,
+    0.996
+   ],
+   [
+    3084.23,
+    3798.85,
+    3288.74,
+    4034.69,
+    0.9959
+   ],
+   [
+    2685.16,
+    858.42,
+    2784.58,
+    1001.48,
+    0.9959
+   ],
+   [
+    2994.18,
+    877.71,
+    3121.26,
+    1003.61,
+    0.9954
+   ],
+   [
+    5122.77,
+    1015.71,
+    5240.73,
+    1157.22,
+    0.9953
+   ],
+   [
+    2676.07,
+    1008.58,
+    2804.34,
+    1137.35,
+    0.9951
+   ],
+   [
+    3012.96,
+    1682.0,
+    3134.98,
+    1811.47,
+    0.9949
+   ],
+   [
+    4489.72,
+    5160.72,
+    4634.94,
+    5342.25,
+    0.9947
+   ],
+   [
+    2738.5,
+    2439.53,
+    2937.53,
+    2621.58,
+    0.9939
+   ],
+   [
+    4031.91,
+    617.7,
+    4178.49,
+    763.52,
+    0.9938
+   ],
+   [
+    2308.35,
+    1034.69,
+    2437.08,
+    1176.93,
+    0.9936
+   ],
+   [
+    6170.35,
+    1644.01,
+    6297.7,
+    1795.45,
+    0.9931
+   ],
+   [
+    2404.45,
+    2474.9,
+    2561.17,
+    2711.67,
+    0.9931
+   ],
+   [
+    2027.21,
+    2846.68,
+    2172.59,
+    3035.96,
+    0.9907
+   ],
+   [
+    4396.05,
+    755.7,
+    4522.69,
+    908.65,
+    0.9907
+   ],
+   [
+    1628.11,
+    1111.23,
+    1736.52,
+    1237.81,
+    0.9907
+   ],
+   [
+    5489.44,
+    455.49,
+    5605.32,
+    597.5,
+    0.9906
+   ],
+   [
+    5830.68,
+    945.88,
+    5944.18,
+    1088.59,
+    0.99
+   ],
+   [
+    2384.8,
+    2715.46,
+    2587.05,
+    2936.18,
+    0.9883
+   ],
+   [
+    3089.46,
+    3574.3,
+    3284.85,
+    3799.44,
+    0.9875
+   ],
+   [
+    2316.5,
+    1478.92,
+    2444.53,
+    1626.43,
+    0.9873
+   ],
+   [
+    4771.92,
+    989.07,
+    4900.9,
+    1138.98,
+    0.9873
+   ],
+   [
+    5890.62,
+    2797.61,
+    6056.04,
+    2990.84,
+    0.9864
+   ],
+   [
+    4031.15,
+    1192.75,
+    4162.2,
+    1339.12,
+    0.9854
+   ],
+   [
+    4779.88,
+    631.62,
+    4908.06,
+    771.2,
+    0.9834
+   ],
+   [
+    4052.78,
+    922.04,
+    4156.97,
+    1038.96,
+    0.9817
+   ],
+   [
+    5576.32,
+    5195.75,
+    5715.73,
+    5392.64,
+    0.9813
+   ],
+   [
+    3692.03,
+    1361.37,
+    3801.26,
+    1497.38,
+    0.98
+   ],
+   [
+    4772.55,
+    443.9,
+    4910.35,
+    590.43,
+    0.9796
+   ],
+   [
+    2999.24,
+    1364.96,
+    3148.3,
+    1509.58,
+    0.9774
+   ],
+   [
+    6165.61,
+    434.49,
+    6286.77,
+    571.33,
+    0.9773
+   ],
+   [
+    3839.4,
+    464.6,
+    3932.26,
+    586.86,
+    0.9773
+   ],
+   [
+    5501.24,
+    1409.63,
+    5600.11,
+    1517.42,
+    0.977
+   ],
+   [
+    3678.23,
+    718.75,
+    3801.64,
+    839.37,
+    0.9768
+   ],
+   [
+    998.96,
+    3396.71,
+    1180.03,
+    3551.88,
+    0.9742
+   ],
+   [
+    2318.49,
+    895.81,
+    2435.39,
+    1022.3,
+    0.974
+   ],
+   [
+    4828.36,
+    4392.36,
+    4990.67,
+    4578.08,
+    0.9718
+   ],
+   [
+    2414.13,
+    3278.07,
+    2560.62,
+    3469.18,
+    0.9718
+   ],
+   [
+    4463.0,
+    4417.67,
+    4650.7,
+    4605.88,
+    0.9717
+   ],
+   [
+    5826.18,
+    1251.72,
+    5934.89,
+    1399.18,
+    0.9715
+   ],
+   [
+    1592.02,
+    1566.33,
+    1725.65,
+    1719.62,
+    0.9709
+   ],
+   [
+    1681.13,
+    3931.56,
+    1865.69,
+    4135.1,
+    0.969
+   ],
+   [
+    3110.97,
+    2653.28,
+    3228.81,
+    2812.86,
+    0.9684
+   ],
+   [
+    3001.71,
+    1012.76,
+    3139.28,
+    1133.9,
+    0.9682
+   ],
+   [
+    4036.51,
+    1045.06,
+    4157.56,
+    1182.61,
+    0.9677
+   ],
+   [
+    4372.51,
+    440.11,
+    4510.4,
+    581.62,
+    0.9653
+   ],
+   [
+    2312.65,
+    471.31,
+    2434.32,
+    630.22,
+    0.9595
+   ],
+   [
+    4438.79,
+    4819.39,
+    4640.43,
+    5021.66,
+    0.9578
+   ],
+   [
+    1997.62,
+    1586.91,
+    2088.11,
+    1717.1,
+    0.9561
+   ],
+   [
+    4462.3,
+    4610.33,
+    4655.44,
+    4816.38,
+    0.9559
+   ],
+   [
+    3001.72,
+    763.29,
+    3131.28,
+    875.12,
+    0.9557
+   ],
+   [
+    2660.48,
+    603.36,
+    2781.53,
+    713.36,
+    0.9539
+   ],
+   [
+    5183.23,
+    3043.33,
+    5354.5,
+    3247.03,
+    0.9535
+   ],
+   [
+    2669.38,
+    1251.15,
+    2782.93,
+    1384.46,
+    0.9532
+   ],
+   [
+    1971.59,
+    1295.72,
+    2096.42,
+    1424.63,
+    0.951
+   ],
+   [
+    6166.32,
+    868.14,
+    6309.75,
+    1000.96,
+    0.9502
+   ],
+   [
+    5226.07,
+    3261.65,
+    5341.57,
+    3392.22,
+    0.9498
+   ],
+   [
+    2678.42,
+    1541.48,
+    2794.28,
+    1694.76,
+    0.9486
+   ],
+   [
+    4448.3,
+    3263.0,
+    4619.52,
+    3477.22,
+    0.9445
+   ],
+   [
+    2054.93,
+    3840.08,
+    2219.98,
+    4027.91,
+    0.9438
+   ],
+   [
+    4827.33,
+    3591.29,
+    4987.97,
+    3793.27,
+    0.9423
+   ],
+   [
+    5819.43,
+    1104.46,
+    5944.62,
+    1238.42,
+    0.9406
+   ],
+   [
+    2726.62,
+    4831.58,
+    2867.89,
+    5006.53,
+    0.939
+   ],
+   [
+    2686.17,
+    1147.0,
+    2788.33,
+    1247.52,
+    0.9377
+   ],
+   [
+    1686.84,
+    2905.6,
+    1845.07,
+    3094.69,
+    0.9336
+   ],
+   [
+    5207.1,
+    3634.63,
+    5349.59,
+    3823.5,
+    0.9323
+   ],
+   [
+    4782.82,
+    814.56,
+    4896.59,
+    957.31,
+    0.9323
+   ],
+   [
+    1619.92,
+    1423.16,
+    1720.83,
+    1546.23,
+    0.9303
+   ],
+   [
+    1001.04,
+    3749.07,
+    1188.0,
+    3907.44,
+    0.9282
+   ],
+   [
+    3023.31,
+    1260.17,
+    3119.92,
+    1357.73,
+    0.9279
+   ],
+   [
+    4127.1,
+    5160.88,
+    4327.36,
+    5346.64,
+    0.9231
+   ],
+   [
+    2719.0,
+    2625.66,
+    2911.9,
+    2869.86,
+    0.9221
+   ],
+   [
+    1695.48,
+    4774.09,
+    1868.27,
+    4974.28,
+    0.9201
+   ],
+   [
+    6175.8,
+    1010.2,
+    6293.55,
+    1134.92,
+    0.9184
+   ],
+   [
+    2338.29,
+    750.59,
+    2426.5,
+    875.58,
+    0.9184
+   ],
+   [
+    6165.88,
+    1278.21,
+    6301.65,
+    1390.96,
+    0.9146
+   ],
+   [
+    1228.05,
+    497.25,
+    1343.6,
+    657.55,
+    0.9144
+   ],
+   [
+    3106.51,
+    5022.92,
+    3269.8,
+    5254.9,
+    0.9137
+   ],
+   [
+    5223.8,
+    3433.16,
+    5345.85,
+    3626.99,
+    0.9091
+   ],
+   [
+    4381.43,
+    595.65,
+    4529.69,
+    744.22,
+    0.9091
+   ],
+   [
+    6225.65,
+    2160.9,
+    6425.87,
+    2376.29,
+    0.9088
+   ],
+   [
+    3692.2,
+    580.38,
+    3804.3,
+    718.71,
+    0.9081
+   ],
+   [
+    2719.04,
+    3254.97,
+    2877.87,
+    3452.9,
+    0.9072
+   ],
+   [
+    6169.3,
+    1510.53,
+    6316.87,
+    1637.77,
+    0.9027
+   ],
+   [
+    1305.75,
+    3052.82,
+    1487.8,
+    3265.9,
+    0.901
+   ],
+   [
+    2682.52,
+    476.3,
+    2777.77,
+    591.3,
+    0.899
+   ],
+   [
+    2663.2,
+    721.08,
+    2805.99,
+    853.65,
+    0.8927
+   ],
+   [
+    1969.03,
+    482.3,
+    2095.8,
+    609.84,
+    0.8844
+   ],
+   [
+    1976.22,
+    636.86,
+    2098.74,
+    769.44,
+    0.8804
+   ],
+   [
+    4193.71,
+    1536.87,
+    4338.71,
+    1682.55,
+    0.8799
+   ],
+   [
+    3691.85,
+    451.7,
+    3805.57,
+    572.79,
+    0.8797
+   ],
+   [
+    4047.0,
+    1549.75,
+    4167.64,
+    1686.17,
+    0.8794
+   ],
+   [
+    4109.71,
+    2869.76,
+    4274.11,
+    3076.41,
+    0.8777
+   ],
+   [
+    4115.06,
+    2632.74,
+    4273.93,
+    2835.55,
+    0.8755
+   ],
+   [
+    3026.87,
+    1140.76,
+    3121.38,
+    1249.9,
+    0.8732
+   ],
+   [
+    4026.34,
+    460.95,
+    4177.5,
+    598.77,
+    0.869
+   ],
+   [
+    2399.2,
+    3679.98,
+    2581.36,
+    3873.6,
+    0.8673
+   ],
+   [
+    5135.68,
+    785.6,
+    5232.96,
+    882.25,
+    0.8652
+   ],
+   [
+    3811.19,
+    1378.85,
+    3944.79,
+    1521.36,
+    0.8642
+   ],
+   [
+    6164.02,
+    1400.65,
+    6289.01,
+    1506.0,
+    0.8605
+   ],
+   [
+    2012.14,
+    3218.46,
+    2218.34,
+    3398.97,
+    0.8581
+   ],
+   [
+    2665.92,
+    1395.01,
+    2783.91,
+    1524.85,
+    0.8557
+   ],
+   [
+    5112.72,
+    1766.25,
+    5247.1,
+    1908.36,
+    0.8557
+   ],
+   [
+    2326.51,
+    1328.25,
+    2435.09,
+    1458.5,
+    0.8551
+   ],
+   [
+    2046.77,
+    4044.93,
+    2210.69,
+    4240.66,
+    0.853
+   ],
+   [
+    5644.33,
+    464.51,
+    5761.73,
+    592.93,
+    0.8503
+   ],
+   [
+    5196.15,
+    3866.86,
+    5346.54,
+    4077.52,
+    0.849
+   ],
+   [
+    5178.64,
+    4397.43,
+    5361.16,
+    4590.61,
+    0.8488
+   ],
+   [
+    2718.34,
+    5223.38,
+    2918.44,
+    5409.77,
+    0.8465
+   ],
+   [
+    3716.34,
+    2670.92,
+    3913.52,
+    2849.28,
+    0.8449
+   ],
+   [
+    5838.48,
+    450.31,
+    5951.53,
+    559.23,
+    0.8437
+   ],
+   [
+    5979.07,
+    592.87,
+    6093.58,
+    714.51,
+    0.8405
+   ],
+   [
+    5895.96,
+    4500.29,
+    6050.78,
+    4688.98,
+    0.8401
+   ],
+   [
+    1685.04,
+    2227.67,
+    1879.6,
+    2425.32,
+    0.8395
+   ],
+   [
+    4452.92,
+    2908.24,
+    4615.17,
+    3112.35,
+    0.8392
+   ],
+   [
+    3028.15,
+    1820.33,
+    3126.95,
+    1899.74,
+    0.8389
+   ],
+   [
+    1669.33,
+    4362.44,
+    1866.64,
+    4558.8,
+    0.836
+   ],
+   [
+    4929.47,
+    469.56,
+    5055.52,
+    586.76,
+    0.8349
+   ],
+   [
+    2453.04,
+    481.11,
+    2576.63,
+    614.39,
+    0.8306
+   ],
+   [
+    1630.34,
+    472.64,
+    1740.49,
+    605.95,
+    0.8274
+   ],
+   [
+    1744.04,
+    1574.58,
+    1873.76,
+    1717.55,
+    0.8262
+   ],
+   [
+    1961.05,
+    999.65,
+    2097.57,
+    1138.92,
+    0.8245
+   ],
+   [
+    3830.02,
+    597.93,
+    3954.82,
+    717.71,
+    0.8223
+   ],
+   [
+    3814.32,
+    1219.42,
+    3956.29,
+    1362.28,
+    0.8209
+   ],
+   [
+    4814.28,
+    5182.65,
+    4975.48,
+    5376.25,
+    0.8209
+   ],
+   [
+    4451.12,
+    4202.11,
+    4653.34,
+    4411.26,
+    0.8199
+   ],
+   [
+    4463.47,
+    2192.35,
+    4658.61,
+    2418.52,
+    0.8186
+   ],
+   [
+    5116.38,
+    892.34,
+    5259.79,
+    1009.71,
+    0.818
+   ],
+   [
+    5884.18,
+    3228.57,
+    6060.73,
+    3459.93,
+    0.818
+   ],
+   [
+    5839.11,
+    759.62,
+    5946.41,
+    915.94,
+    0.813
+   ],
+   [
+    3829.53,
+    1549.68,
+    3929.09,
+    1657.1,
+    0.8072
+   ],
+   [
+    5884.45,
+    2197.45,
+    6047.77,
+    2423.01,
+    0.804
+   ],
+   [
+    1007.06,
+    3550.31,
+    1133.84,
+    3730.51,
+    0.8014
+   ],
+   [
+    2732.25,
+    4123.6,
+    2891.29,
+    4321.95,
+    0.7996
+   ],
+   [
+    2325.15,
+    642.16,
+    2427.88,
+    743.79,
+    0.793
+   ],
+   [
+    4396.1,
+    1104.78,
+    4535.8,
+    1249.72,
+    0.7924
+   ],
+   [
+    3161.92,
+    640.4,
+    3269.09,
+    750.69,
+    0.7923
+   ],
+   [
+    5131.48,
+    625.68,
+    5238.81,
+    770.92,
+    0.7911
+   ],
+   [
+    3153.9,
+    1392.02,
+    3284.97,
+    1527.12,
+    0.7911
+   ],
+   [
+    2314.6,
+    1647.2,
+    2440.99,
+    1790.02,
+    0.7858
+   ],
+   [
+    3165.74,
+    1682.95,
+    3282.76,
+    1798.26,
+    0.7798
+   ],
+   [
+    2393.39,
+    4083.43,
+    2592.19,
+    4322.96,
+    0.7757
+   ],
+   [
+    4119.2,
+    4243.47,
+    4267.66,
+    4444.19,
+    0.7749
+   ],
+   [
+    4537.1,
+    441.66,
+    4671.69,
+    583.19,
+    0.7684
+   ],
+   [
+    3109.69,
+    5268.79,
+    3266.12,
+    5407.36,
+    0.7684
+   ],
+   [
+    2407.12,
+    5233.95,
+    2537.34,
+    5426.48,
+    0.7677
+   ],
+   [
+    4111.14,
+    3093.12,
+    4263.76,
+    3292.99,
+    0.7626
+   ],
+   [
+    5182.84,
+    4589.11,
+    5334.43,
+    4779.11,
+    0.7601
+   ],
+   [
+    2819.63,
+    599.44,
+    2934.5,
+    704.61,
+    0.7594
+   ],
+   [
+    5131.74,
+    1343.05,
+    5236.5,
+    1449.71,
+    0.7551
+   ],
+   [
+    5125.35,
+    1460.64,
+    5241.11,
+    1595.26,
+    0.755
+   ],
+   [
+    2050.14,
+    2462.26,
+    2177.2,
+    2639.29,
+    0.752
+   ],
+   [
+    2460.92,
+    911.97,
+    2583.15,
+    1032.2,
+    0.7476
+   ],
+   [
+    5528.93,
+    3078.22,
+    5731.43,
+    3324.44,
+    0.7472
+   ],
+   [
+    5276.66,
+    1779.76,
+    5408.98,
+    1912.47,
+    0.7411
+   ],
+   [
+    3688.94,
+    1091.43,
+    3792.97,
+    1199.94,
+    0.7347
+   ],
+   [
+    2310.53,
+    1189.01,
+    2442.16,
+    1317.47,
+    0.7235
+   ],
+   [
+    5569.59,
+    3988.19,
+    5724.42,
+    4204.56,
+    0.7135
+   ],
+   [
+    2455.89,
+    1645.01,
+    2566.09,
+    1763.98,
+    0.7133
+   ],
+   [
+    5200.02,
+    5198.64,
+    5377.46,
+    5361.05,
+    0.7066
+   ],
+   [
+    1006.22,
+    4307.69,
+    1175.23,
+    4509.77,
+    0.7031
+   ],
+   [
+    2814.82,
+    1577.06,
+    2920.06,
+    1705.23,
+    0.7014
+   ],
+   [
+    2114.24,
+    483.94,
+    2243.79,
+    593.72,
+    0.7004
+   ],
+   [
+    3013.75,
+    1515.82,
+    3135.44,
+    1672.17,
+    0.6974
+   ],
+   [
+    4181.11,
+    1234.15,
+    4306.82,
+    1345.27,
+    0.6969
+   ],
+   [
+    2362.93,
+    2944.77,
+    2554.95,
+    3138.12,
+    0.6915
+   ],
+   [
+    2460.65,
+    1049.15,
+    2569.83,
+    1172.27,
+    0.6908
+   ],
+   [
+    1985.18,
+    1446.25,
+    2090.01,
+    1574.38,
+    0.687
+   ],
+   [
+    1317.52,
+    2408.67,
+    1497.42,
+    2655.03,
+    0.6845
+   ],
+   [
+    2028.35,
+    3648.56,
+    2209.35,
+    3839.31,
+    0.6811
+   ],
+   [
+    4543.29,
+    612.06,
+    4668.26,
+    743.41,
+    0.6686
+   ],
+   [
+    1627.57,
+    638.75,
+    1752.79,
+    765.93,
+    0.6657
+   ],
+   [
+    5918.96,
+    2992.98,
+    6040.59,
+    3140.37,
+    0.6652
+   ],
+   [
+    1629.18,
+    3357.24,
+    1861.72,
+    3523.45,
+    0.6601
+   ],
+   [
+    2450.33,
+    1477.62,
+    2588.4,
+    1605.94,
+    0.6594
+   ],
+   [
+    5641.19,
+    634.85,
+    5757.38,
+    758.25,
+    0.659
+   ],
+   [
+    1012.45,
+    3910.2,
+    1151.55,
+    4068.35,
+    0.6573
+   ],
+   [
+    4458.81,
+    3116.88,
+    4631.87,
+    3255.37,
+    0.6505
+   ],
+   [
+    2013.73,
+    3408.44,
+    2205.67,
+    3644.3,
+    0.6498
+   ],
+   [
+    5289.56,
+    613.47,
+    5402.33,
+    725.46,
+    0.6476
+   ],
+   [
+    4916.84,
+    1188.07,
+    5019.2,
+    1291.77,
+    0.6463
+   ],
+   [
+    4190.22,
+    639.79,
+    4304.26,
+    768.54,
+    0.645
+   ],
+   [
+    917.41,
+    653.01,
+    1060.5,
+    831.41,
+    0.6437
+   ],
+   [
+    4761.23,
+    1171.35,
+    4895.84,
+    1313.16,
+    0.6377
+   ],
+   [
+    3826.01,
+    728.16,
+    3950.35,
+    853.47,
+    0.634
+   ],
+   [
+    6238.16,
+    3706.64,
+    6399.2,
+    3888.69,
+    0.6315
+   ],
+   [
+    3154.29,
+    1533.64,
+    3291.86,
+    1661.7,
+    0.6306
+   ],
+   [
+    5977.58,
+    941.13,
+    6088.55,
+    1059.94,
+    0.6269
+   ],
+   [
+    5987.5,
+    446.65,
+    6087.28,
+    573.43,
+    0.6188
+   ],
+   [
+    5816.84,
+    587.92,
+    5953.71,
+    734.02,
+    0.6166
+   ],
+   [
+    1629.63,
+    795.87,
+    1730.5,
+    942.11,
+    0.6099
+   ],
+   [
+    4558.6,
+    1115.73,
+    4684.2,
+    1234.93,
+    0.6089
+   ],
+   [
+    1761.48,
+    1130.16,
+    1876.23,
+    1232.07,
+    0.604
+   ],
+   [
+    4126.17,
+    4042.33,
+    4274.07,
+    4228.59,
+    0.6022
+   ],
+   [
+    4439.37,
+    3833.06,
+    4617.91,
+    4022.31,
+    0.6004
+   ],
+   [
+    922.69,
+    1436.2,
+    1039.02,
+    1597.66,
+    0.6
+   ],
+   [
+    1768.24,
+    967.27,
+    1877.64,
+    1080.78,
+    0.5986
+   ],
+   [
+    923.61,
+    1238.48,
+    1033.19,
+    1389.51,
+    0.596
+   ],
+   [
+    3162.32,
+    1813.99,
+    3273.75,
+    1905.31,
+    0.5949
+   ],
+   [
+    2453.33,
+    1195.33,
+    2557.63,
+    1310.19,
+    0.5907
+   ],
+   [
+    2373.69,
+    3880.6,
+    2587.84,
+    4074.28,
+    0.5866
+   ],
+   [
+    3089.81,
+    2814.53,
+    3240.36,
+    2977.29,
+    0.5801
+   ],
+   [
+    3151.99,
+    1918.62,
+    3285.44,
+    2055.33,
+    0.5799
+   ],
+   [
+    5286.05,
+    1623.17,
+    5386.72,
+    1750.28,
+    0.5778
+   ],
+   [
+    5490.93,
+    824.39,
+    5602.89,
+    963.14,
+    0.5767
+   ],
+   [
+    3822.81,
+    1022.64,
+    3939.31,
+    1130.56,
+    0.5727
+   ],
+   [
+    1758.57,
+    1260.6,
+    1868.18,
+    1393.71,
+    0.5705
+   ],
+   [
+    920.81,
+    1660.82,
+    1036.49,
+    1808.01,
+    0.5684
+   ],
+   [
+    2699.69,
+    5016.79,
+    2894.07,
+    5188.91,
+    0.5645
+   ],
+   [
+    2014.75,
+    3044.5,
+    2191.49,
+    3197.71,
+    0.5613
+   ],
+   [
+    5538.33,
+    2845.17,
+    5729.47,
+    3069.63,
+    0.559
+   ],
+   [
+    1371.43,
+    509.51,
+    1475.94,
+    627.65,
+    0.5588
+   ],
+   [
+    1670.81,
+    3527.55,
+    1848.55,
+    3752.89,
+    0.5539
+   ],
+   [
+    5899.88,
+    3907.72,
+    6059.55,
+    4147.13,
+    0.553
+   ],
+   [
+    2455.23,
+    1331.58,
+    2573.51,
+    1456.43,
+    0.5511
+   ],
+   [
+    5651.32,
+    1550.24,
+    5750.17,
+    1670.73,
+    0.5505
+   ],
+   [
+    955.48,
+    3009.35,
+    1164.2,
+    3224.58,
+    0.547
+   ],
+   [
+    5288.02,
+    476.74,
+    5405.98,
+    598.66,
+    0.5461
+   ],
+   [
+    5152.15,
+    555.25,
+    5223.68,
+    615.17,
+    0.5421
+   ],
+   [
+    3686.67,
+    957.38,
+    3793.33,
+    1086.14,
+    0.5401
+   ],
+   [
+    2397.1,
+    4327.65,
+    2559.1,
+    4524.09,
+    0.5395
+   ],
+   [
+    5482.55,
+    1545.27,
+    5628.44,
+    1687.16,
+    0.5377
+   ],
+   [
+    4919.91,
+    1012.47,
+    5035.13,
+    1119.26,
+    0.5364
+   ],
+   [
+    2117.83,
+    1463.1,
+    2236.74,
+    1585.32,
+    0.5354
+   ],
+   [
+    4827.96,
+    2463.91,
+    4989.65,
+    2622.81,
+    0.5316
+   ],
+   [
+    4187.41,
+    466.21,
+    4302.87,
+    601.54,
+    0.5295
+   ],
+   [
+    3078.99,
+    3402.66,
+    3255.03,
+    3578.22,
+    0.5178
+   ],
+   [
+    4821.22,
+    4209.18,
+    4986.67,
+    4387.31,
+    0.5172
+   ],
+   [
+    2831.78,
+    721.46,
+    2951.88,
+    853.15,
+    0.5165
+   ],
+   [
+    4183.86,
+    1377.95,
+    4307.38,
+    1505.85,
+    0.5165
+   ],
+   [
+    1717.06,
+    4981.76,
+    1845.99,
+    5163.08,
+    0.5144
+   ],
+   [
+    2820.47,
+    1026.85,
+    2924.37,
+    1144.75,
+    0.5138
+   ],
+   [
+    4186.98,
+    947.71,
+    4308.67,
+    1054.84,
+    0.5078
+   ],
+   [
+    1721.14,
+    2458.68,
+    1827.54,
+    2602.2,
+    0.5077
+   ],
+   [
+    2113.67,
+    1309.63,
+    2244.04,
+    1428.8,
+    0.5058
+   ],
+   [
+    2818.59,
+    1442.5,
+    2909.73,
+    1555.84,
+    0.5032
+   ],
+   [
+    5968.27,
+    1283.04,
+    6103.54,
+    1396.56,
+    0.4988
+   ],
+   [
+    3092.17,
+    4459.86,
+    3246.09,
+    4695.12,
+    0.4985
+   ],
+   [
+    912.15,
+    1041.04,
+    1077.6,
+    1209.63,
+    0.4934
+   ],
+   [
+    5965.61,
+    1125.97,
+    6103.26,
+    1244.46,
+    0.4896
+   ],
+   [
+    1763.69,
+    485.19,
+    1870.82,
+    600.83,
+    0.4862
+   ],
+   [
+    5479.96,
+    1226.58,
+    5617.37,
+    1355.99,
+    0.4846
+   ],
+   [
+    1754.45,
+    805.64,
+    1877.13,
+    931.5,
+    0.4836
+   ],
+   [
+    4414.04,
+    1267.91,
+    4528.56,
+    1394.57,
+    0.4802
+   ],
+   [
+    5566.49,
+    4206.14,
+    5728.64,
+    4423.04,
+    0.4757
+   ],
+   [
+    991.74,
+    1424.59,
+    1157.89,
+    1590.95,
+    0.4754
+   ],
+   [
+    3752.51,
+    3062.12,
+    3911.25,
+    3242.17,
+    0.4729
+   ],
+   [
+    3654.5,
+    1529.5,
+    3815.16,
+    1669.75,
+    0.4706
+   ],
+   [
+    2028.51,
+    4457.15,
+    2215.44,
+    4606.12,
+    0.4694
+   ],
+   [
+    3163.81,
+    1029.38,
+    3260.16,
+    1143.1,
+    0.4581
+   ],
+   [
+    2810.35,
+    1299.72,
+    2922.66,
+    1422.21,
+    0.4575
+   ],
+   [
+    6340.69,
+    1665.67,
+    6446.77,
+    1767.87,
+    0.4536
+   ],
+   [
+    5484.4,
+    1014.12,
+    5594.34,
+    1170.1,
+    0.4526
+   ],
+   [
+    5545.74,
+    3778.73,
+    5719.42,
+    3984.74,
+    0.4501
+   ],
+   [
+    1047.45,
+    644.0,
+    1154.71,
+    793.05,
+    0.4499
+   ],
+   [
+    6188.52,
+    714.24,
+    6275.82,
+    817.04,
+    0.4469
+   ],
+   [
+    1983.44,
+    2645.64,
+    2195.11,
+    2839.89,
+    0.4463
+   ],
+   [
+    3738.9,
+    2173.64,
+    3915.33,
+    2433.11,
+    0.4412
+   ],
+   [
+    2458.23,
+    633.27,
+    2569.75,
+    764.49,
+    0.4411
+   ],
+   [
+    5638.61,
+    1375.54,
+    5769.53,
+    1485.23,
+    0.4396
+   ],
+   [
+    3766.66,
+    4091.12,
+    3915.74,
+    4251.77,
+    0.4395
+   ],
+   [
+    926.53,
+    453.27,
+    1041.33,
+    614.5,
+    0.4319
+   ],
+   [
+    6317.01,
+    572.93,
+    6424.74,
+    688.12,
+    0.4289
+   ],
+   [
+    3677.91,
+    843.68,
+    3817.93,
+    949.19,
+    0.4253
+   ],
+   [
+    3003.78,
+    1911.63,
+    3134.75,
+    2042.55,
+    0.4253
+   ],
+   [
+    4844.83,
+    3950.21,
+    4982.98,
+    4127.83,
+    0.4238
+   ],
+   [
+    1017.37,
+    4760.11,
+    1160.61,
+    4978.11,
+    0.4148
+   ],
+   [
+    2118.16,
+    1596.93,
+    2244.55,
+    1731.36,
+    0.4137
+   ],
+   [
+    2714.98,
+    4566.59,
+    2888.89,
+    4826.23,
+    0.4123
+   ],
+   [
+    5163.34,
+    4254.44,
+    5363.89,
+    4392.82,
+    0.411
+   ],
+   [
+    4926.05,
+    644.68,
+    5051.0,
+    763.5,
+    0.4102
+   ],
+   [
+    2357.92,
+    2206.79,
+    2575.9,
+    2466.25,
+    0.4016
+   ],
+   [
+    1973.68,
+    1157.31,
+    2097.02,
+    1279.09,
+    0.3995
+   ],
+   [
+    6223.14,
+    3471.17,
+    6401.61,
+    3702.25,
+    0.3969
+   ],
+   [
+    4110.63,
+    3452.09,
+    4288.12,
+    3642.6,
+    0.3847
+   ],
+   [
+    4921.3,
+    827.47,
+    5026.93,
+    961.35,
+    0.3842
+   ],
+   [
+    3079.84,
+    4831.65,
+    3270.64,
+    5018.07,
+    0.3826
+   ],
+   [
+    6337.97,
+    1404.46,
+    6421.08,
+    1492.57,
+    0.3798
+   ],
+   [
+    1762.61,
+    627.03,
+    1867.43,
+    767.94,
+    0.3795
+   ],
+   [
+    4104.04,
+    3297.98,
+    4292.74,
+    3449.65,
+    0.3768
+   ],
+   [
+    5561.09,
+    4992.27,
+    5707.1,
+    5164.9,
+    0.3725
+   ],
+   [
+    2700.89,
+    4360.54,
+    2884.11,
+    4556.2,
+    0.3677
+   ],
+   [
+    5284.93,
+    1486.64,
+    5402.14,
+    1606.1,
+    0.361
+   ],
+   [
+    5277.49,
+    1351.18,
+    5414.1,
+    1472.63,
+    0.359
+   ],
+   [
+    1728.43,
+    3239.92,
+    1830.57,
+    3352.36,
+    0.3579
+   ],
+   [
+    5532.02,
+    3342.69,
+    5718.31,
+    3568.87,
+    0.3555
+   ],
+   [
+    3832.55,
+    1139.89,
+    3932.89,
+    1212.84,
+    0.3553
+   ],
+   [
+    5202.57,
+    5057.91,
+    5354.85,
+    5206.79,
+    0.3552
+   ],
+   [
+    4568.17,
+    1264.62,
+    4663.65,
+    1364.86,
+    0.3508
+   ],
+   [
+    2117.81,
+    630.11,
+    2247.97,
+    762.9,
+    0.3484
+   ],
+   [
+    4181.12,
+    1068.61,
+    4292.1,
+    1213.98,
+    0.3449
+   ],
+   [
+    5557.23,
+    3586.56,
+    5703.95,
+    3753.76,
+    0.3427
+   ],
+   [
+    3834.7,
+    870.54,
+    3919.62,
+    1017.76,
+    0.3417
+   ],
+   [
+    4187.01,
+    792.94,
+    4304.34,
+    928.66,
+    0.3389
+   ],
+   [
+    1012.28,
+    4597.35,
+    1165.35,
+    4754.23,
+    0.3386
+   ],
+   [
+    4876.2,
+    3781.88,
+    4965.22,
+    3865.46,
+    0.3315
+   ],
+   [
+    1756.65,
+    1442.26,
+    1868.82,
+    1526.17,
+    0.3265
+   ],
+   [
+    3159.61,
+    1294.57,
+    3257.92,
+    1374.83,
+    0.3204
+   ],
+   [
+    5551.53,
+    4619.47,
+    5728.99,
+    4792.75,
+    0.3172
+   ],
+   [
+    3769.78,
+    5222.37,
+    3962.34,
+    5380.04,
+    0.3163
+   ],
+   [
+    1030.45,
+    1649.99,
+    1162.28,
+    1792.73,
+    0.3128
+   ],
+   [
+    6328.55,
+    1275.81,
+    6450.1,
+    1386.92,
+    0.3098
+   ],
+   [
+    4432.77,
+    4025.06,
+    4612.11,
+    4202.82,
+    0.3081
+   ],
+   [
+    2121.21,
+    1147.83,
+    2221.7,
+    1274.18,
+    0.3011
+   ],
+   [
+    1687.09,
+    3105.88,
+    1840.39,
+    3361.46,
+    0.2993
+   ],
+   [
+    4877.83,
+    3442.24,
+    4981.12,
+    3589.97,
+    0.2941
+   ],
+   [
+    4049.96,
+    1361.8,
+    4158.58,
+    1538.23,
+    0.2937
+   ],
+   [
+    5119.09,
+    438.74,
+    5242.44,
+    621.89,
+    0.2885
+   ],
+   [
+    5980.64,
+    779.31,
+    6095.35,
+    895.52,
+    0.2769
+   ],
+   [
+    3090.58,
+    2976.76,
+    3270.44,
+    3215.29,
+    0.2763
+   ],
+   [
+    5867.41,
+    3136.13,
+    6056.69,
+    3229.91,
+    0.2752
+   ],
+   [
+    5892.14,
+    4698.67,
+    6039.25,
+    4870.79,
+    0.2736
+   ],
+   [
+    2032.22,
+    2228.46,
+    2203.68,
+    2447.9,
+    0.2729
+   ],
+   [
+    6224.7,
+    4844.08,
+    6386.52,
+    5087.67,
+    0.2723
+   ],
+   [
+    4102.85,
+    2216.93,
+    4267.15,
+    2407.44,
+    0.2692
+   ],
+   [
+    5282.72,
+    1035.84,
+    5395.85,
+    1158.08,
+    0.2671
+   ],
+   [
+    4436.02,
+    3637.27,
+    4619.43,
+    3821.9,
+    0.2657
+   ],
+   [
+    5863.06,
+    3671.89,
+    6055.32,
+    3876.54,
+    0.2616
+   ],
+   [
+    1008.72,
+    1225.31,
+    1147.29,
+    1373.66,
+    0.2602
+   ],
+   [
+    4819.69,
+    3070.47,
+    4992.28,
+    3296.77,
+    0.2593
+   ],
+   [
+    2128.66,
+    793.26,
+    2239.97,
+    923.18,
+    0.2576
+   ],
+   [
+    2823.67,
+    483.26,
+    2942.38,
+    585.86,
+    0.2566
+   ],
+   [
+    2814.46,
+    874.18,
+    2934.99,
+    996.77,
+    0.2551
+   ],
+   [
+    4447.12,
+    2506.73,
+    4625.89,
+    2736.16,
+    0.2548
+   ],
+   [
+    5548.96,
+    2654.39,
+    5707.97,
+    2836.73,
+    0.2503
+   ],
+   [
+    6303.87,
+    439.45,
+    6410.21,
+    559.74,
+    0.2463
+   ],
+   [
+    5571.86,
+    4425.98,
+    5723.13,
+    4616.36,
+    0.2441
+   ],
+   [
+    4806.38,
+    4872.59,
+    4994.56,
+    5036.13,
+    0.2427
+   ],
+   [
+    2742.05,
+    3688.91,
+    2890.76,
+    3856.05,
+    0.2421
+   ],
+   [
+    5632.83,
+    1188.69,
+    5768.02,
+    1327.09,
+    0.2308
+   ],
+   [
+    3072.75,
+    3273.75,
+    3249.81,
+    3408.13,
+    0.2235
+   ],
+   [
+    5885.66,
+    5193.6,
+    6040.46,
+    5362.46,
+    0.22
+   ],
+   [
+    5166.38,
+    2413.14,
+    5345.11,
+    2590.71,
+    0.2167
+   ],
+   [
+    6345.8,
+    1522.02,
+    6434.44,
+    1623.87,
+    0.2162
+   ],
+   [
+    4420.99,
+    3490.81,
+    4618.53,
+    3628.77,
+    0.2162
+   ],
+   [
+    3159.29,
+    768.24,
+    3276.1,
+    883.96,
+    0.2136
+   ],
+   [
+    5884.68,
+    3453.4,
+    6046.0,
+    3659.79,
+    0.2123
+   ],
+   [
+    5281.73,
+    1189.1,
+    5418.81,
+    1322.83,
+    0.2118
+   ],
+   [
+    3744.97,
+    3851.61,
+    3926.36,
+    4086.73,
+    0.21
+   ],
+   [
+    2051.36,
+    4612.61,
+    2208.14,
+    4760.05,
+    0.2092
+   ],
+   [
+    4469.12,
+    2740.53,
+    4611.29,
+    2859.0,
+    0.2062
+   ],
+   [
+    1074.25,
+    4227.47,
+    1146.63,
+    4302.52,
+    0.2051
+   ],
+   [
+    4869.42,
+    3869.9,
+    4959.67,
+    3955.22,
+    0.205
+   ],
+   [
+    2727.15,
+    3455.58,
+    2892.26,
+    3669.1,
+    0.2022
+   ],
+   [
+    4853.16,
+    4133.93,
+    4962.84,
+    4225.85,
+    0.2017
+   ],
+   [
+    4108.86,
+    4593.01,
+    4265.73,
+    4772.4,
+    0.1997
+   ],
+   [
+    2830.99,
+    1167.11,
+    2931.96,
+    1287.07,
+    0.1985
+   ],
+   [
+    5850.91,
+    2437.01,
+    6072.91,
+    2706.38,
+    0.197
+   ],
+   [
+    6239.06,
+    4341.21,
+    6376.2,
+    4504.85,
+    0.1956
+   ],
+   [
+    1008.62,
+    4074.99,
+    1178.37,
+    4222.17,
+    0.1922
+   ],
+   [
+    5197.12,
+    4092.96,
+    5332.45,
+    4240.28,
+    0.1882
+   ],
+   [
+    2467.43,
+    783.15,
+    2562.02,
+    893.42,
+    0.1864
+   ],
+   [
+    3163.16,
+    895.19,
+    3252.4,
+    1024.89,
+    0.186
+   ],
+   [
+    2742.16,
+    3936.86,
+    2883.5,
+    4113.59,
+    0.1857
+   ],
+   [
+    5289.76,
+    878.87,
+    5387.54,
+    1008.92,
+    0.1802
+   ],
+   [
+    5648.35,
+    802.1,
+    5745.33,
+    910.81,
+    0.1773
+   ],
+   [
+    4495.49,
+    2418.73,
+    4602.81,
+    2504.07,
+    0.1769
+   ],
+   [
+    4111.55,
+    4454.05,
+    4267.48,
+    4605.48,
+    0.1755
+   ],
+   [
+    6267.84,
+    3059.48,
+    6376.65,
+    3246.26,
+    0.1734
+   ],
+   [
+    4805.03,
+    2187.89,
+    4990.96,
+    2464.78,
+    0.1711
+   ],
+   [
+    2408.12,
+    4522.05,
+    2562.32,
+    4673.21,
+    0.1655
+   ],
+   [
+    610.78,
+    2790.21,
+    794.07,
+    3007.47,
+    0.1644
+   ],
+   [
+    911.21,
+    854.46,
+    1083.53,
+    1008.08,
+    0.1636
+   ],
+   [
+    3160.26,
+    1159.24,
+    3271.23,
+    1278.46,
+    0.1606
+   ],
+   [
+    1034.98,
+    1037.81,
+    1132.91,
+    1171.67,
+    0.153
+   ],
+   [
+    1647.67,
+    2635.85,
+    1859.09,
+    2906.02,
+    0.1522
+   ],
+   [
+    3168.96,
+    492.62,
+    3261.9,
+    603.31,
+    0.1489
+   ],
+   [
+    3074.38,
+    4687.49,
+    3255.28,
+    4827.93,
+    0.1464
+   ],
+   [
+    2363.31,
+    5064.71,
+    2543.61,
+    5237.61,
+    0.1445
+   ],
+   [
+    5248.71,
+    4944.21,
+    5342.57,
+    5052.92,
+    0.1412
+   ],
+   [
+    5159.8,
+    2803.77,
+    5354.7,
+    3042.58,
+    0.1356
+   ],
+   [
+    4856.75,
+    3325.96,
+    4987.36,
+    3595.37,
+    0.1315
+   ],
+   [
+    4119.28,
+    2409.58,
+    4276.44,
+    2632.86,
+    0.1289
+   ],
+   [
+    5180.49,
+    2605.66,
+    5350.14,
+    2801.7,
+    0.1279
+   ],
+   [
+    5143.44,
+    2204.11,
+    5364.74,
+    2407.89,
+    0.1259
+   ],
+   [
+    2044.15,
+    5216.21,
+    2203.44,
+    5398.75,
+    0.1245
+   ],
+   [
+    4118.98,
+    4446.74,
+    4265.31,
+    4534.91,
+    0.1235
+   ],
+   [
+    3763.6,
+    4261.93,
+    3930.38,
+    4416.7,
+    0.1213
+   ],
+   [
+    2039.09,
+    4836.72,
+    2231.12,
+    5028.04,
+    0.1212
+   ],
+   [
+    4851.43,
+    4624.29,
+    4990.03,
+    4861.12,
+    0.1208
+   ],
+   [
+    5565.36,
+    4821.14,
+    5689.5,
+    4965.7,
+    0.1193
+   ],
+   [
+    6324.64,
+    871.92,
+    6456.61,
+    1001.64,
+    0.1167
+   ],
+   [
+    1291.39,
+    2847.71,
+    1485.17,
+    3050.57,
+    0.1141
+   ],
+   [
+    4151.2,
+    3630.29,
+    4277.86,
+    3775.53,
+    0.1082
+   ],
+   [
+    2021.92,
+    4650.19,
+    2210.64,
+    4834.63,
+    0.1078
+   ],
+   [
+    4814.36,
+    2859.22,
+    4989.55,
+    3023.46,
+    0.1065
+   ],
+   [
+    4558.81,
+    944.63,
+    4668.85,
+    1081.41,
+    0.105
+   ],
+   [
+    1048.33,
+    4527.16,
+    1143.69,
+    4602.83,
+    0.1022
+   ],
+   [
+    4818.97,
+    3298.24,
+    4993.99,
+    3439.1,
+    0.1021
+   ],
+   [
+    1669.69,
+    3762.19,
+    1847.22,
+    3944.77,
+    0.1021
+   ],
+   [
+    6262.22,
+    2863.75,
+    6384.62,
+    3009.05,
+    0.1015
+   ],
+   [
+    2119.08,
+    968.94,
+    2254.61,
+    1096.43,
+    0.1014
+   ],
+   [
+    3064.97,
+    4274.59,
+    3255.17,
+    4448.85,
+    0.1008
+   ],
+   [
+    1056.92,
+    462.76,
+    1166.15,
+    596.99,
+    0.1002
+   ],
+   [
+    4104.82,
+    4987.41,
+    4314.03,
+    5146.51,
+    0.0991
+   ],
+   [
+    5204.93,
+    4793.22,
+    5357.34,
+    5062.63,
+    0.0951
+   ],
+   [
+    5940.28,
+    4285.53,
+    6046.57,
+    4502.58,
+    0.0936
+   ],
+   [
+    6251.82,
+    4518.97,
+    6368.76,
+    4655.56,
+    0.0924
+   ],
+   [
+    6199.09,
+    4663.04,
+    6383.63,
+    4846.46,
+    0.0921
+   ],
+   [
+    667.1,
+    3027.04,
+    776.4,
+    3234.69,
+    0.0884
+   ],
+   [
+    6324.42,
+    1133.46,
+    6456.22,
+    1259.35,
+    0.0879
+   ],
+   [
+    4106.61,
+    4785.74,
+    4293.07,
+    5026.33,
+    0.0802
+   ],
+   [
+    4138.48,
+    3775.96,
+    4281.06,
+    3936.0,
+    0.0776
+   ],
+   [
+    5869.83,
+    4195.41,
+    6063.81,
+    4362.24,
+    0.0737
+   ],
+   [
+    3735.56,
+    3597.9,
+    3924.8,
+    3844.48,
+    0.0721
+   ],
+   [
+    2021.42,
+    5076.79,
+    2221.96,
+    5212.04,
+    0.0671
+   ],
+   [
+    2423.16,
+    4653.54,
+    2549.92,
+    4849.28,
+    0.0642
+   ],
+   [
+    2348.55,
+    3122.49,
+    2562.17,
+    3273.24,
+    0.0632
+   ],
+   [
+    4131.87,
+    3914.61,
+    4277.55,
+    4043.95,
+    0.0627
+   ],
+   [
+    5873.98,
+    5039.96,
+    6056.29,
+    5196.02,
+    0.0585
+   ],
+   [
+    5944.66,
+    4956.78,
+    6033.72,
+    5033.73,
+    0.0578
+   ],
+   [
+    2372.48,
+    3464.27,
+    2560.35,
+    3648.16,
+    0.0565
+   ],
+   [
+    1686.03,
+    3118.48,
+    1779.28,
+    3224.4,
+    0.0563
+   ],
+   [
+    4842.1,
+    3024.05,
+    4969.41,
+    3129.71,
+    0.055
+   ],
+   [
+    1056.88,
+    850.17,
+    1138.7,
+    972.84,
+    0.0525
+   ]
+  ],
+  "kuk_bin": [
+   [
+    2752.8,
+    2215.74,
+    2919.36,
+    2411.12,
+    0.8677
+   ],
+   [
+    4398.26,
+    927.29,
+    4537.28,
+    1091.32,
+    0.8538
+   ],
+   [
+    2992.79,
+    467.38,
+    3144.13,
+    631.43,
+    0.7172
+   ],
+   [
+    5831.81,
+    948.22,
+    5947.17,
+    1093.57,
+    0.6636
+   ],
+   [
+    3015.2,
+    1683.16,
+    3134.51,
+    1808.06,
+    0.655
+   ],
+   [
+    2314.05,
+    1482.08,
+    2446.3,
+    1635.52,
+    0.6241
+   ],
+   [
+    4396.21,
+    756.96,
+    4522.13,
+    915.65,
+    0.6239
+   ],
+   [
+    1995.89,
+    1583.28,
+    2092.04,
+    1719.85,
+    0.5969
+   ],
+   [
+    3837.89,
+    463.75,
+    3935.71,
+    589.78,
+    0.5915
+   ],
+   [
+    3015.28,
+    1262.44,
+    3124.72,
+    1361.49,
+    0.5847
+   ],
+   [
+    4031.24,
+    779.19,
+    4161.13,
+    916.54,
+    0.5629
+   ],
+   [
+    3674.78,
+    1212.74,
+    3811.51,
+    1351.94,
+    0.5615
+   ],
+   [
+    3020.73,
+    1132.68,
+    3128.87,
+    1253.73,
+    0.5513
+   ],
+   [
+    4028.46,
+    621.87,
+    4167.27,
+    770.23,
+    0.5427
+   ],
+   [
+    4029.59,
+    1193.81,
+    4163.22,
+    1340.44,
+    0.5405
+   ],
+   [
+    2665.83,
+    720.73,
+    2804.05,
+    852.62,
+    0.5325
+   ],
+   [
+    1616.18,
+    1263.13,
+    1735.67,
+    1400.82,
+    0.5323
+   ],
+   [
+    5632.67,
+    459.24,
+    5772.16,
+    603.45,
+    0.5144
+   ],
+   [
+    5476.8,
+    458.84,
+    5621.39,
+    605.64,
+    0.4748
+   ],
+   [
+    3018.14,
+    1814.98,
+    3137.69,
+    1905.6,
+    0.4691
+   ],
+   [
+    2666.1,
+    1254.66,
+    2787.09,
+    1383.07,
+    0.4646
+   ],
+   [
+    5830.1,
+    443.42,
+    5956.85,
+    565.99,
+    0.4558
+   ],
+   [
+    5474.58,
+    1542.14,
+    5629.69,
+    1692.73,
+    0.4477
+   ],
+   [
+    2995.79,
+    1367.32,
+    3149.74,
+    1512.61,
+    0.4443
+   ],
+   [
+    1627.74,
+    959.52,
+    1738.72,
+    1092.71,
+    0.4428
+   ],
+   [
+    1969.4,
+    797.82,
+    2114.03,
+    958.42,
+    0.4359
+   ],
+   [
+    2670.53,
+    1014.05,
+    2806.27,
+    1142.56,
+    0.4333
+   ],
+   [
+    5494.72,
+    1404.83,
+    5605.21,
+    1521.67,
+    0.4306
+   ],
+   [
+    6163.69,
+    435.34,
+    6286.24,
+    568.96,
+    0.4298
+   ],
+   [
+    3833.86,
+    1546.19,
+    3927.34,
+    1660.38,
+    0.4263
+   ],
+   [
+    2318.12,
+    893.83,
+    2437.19,
+    1022.51,
+    0.4252
+   ],
+   [
+    3688.17,
+    1361.0,
+    3806.4,
+    1497.68,
+    0.4136
+   ],
+   [
+    2309.12,
+    1040.03,
+    2440.85,
+    1178.52,
+    0.4131
+   ],
+   [
+    5118.88,
+    1602.82,
+    5255.16,
+    1755.04,
+    0.4042
+   ],
+   [
+    2675.23,
+    1149.59,
+    2802.19,
+    1248.87,
+    0.3896
+   ],
+   [
+    4768.78,
+    988.6,
+    4907.23,
+    1150.09,
+    0.3812
+   ],
+   [
+    1611.71,
+    1415.79,
+    1735.67,
+    1554.51,
+    0.372
+   ],
+   [
+    2663.25,
+    1394.67,
+    2792.0,
+    1526.24,
+    0.3662
+   ],
+   [
+    4378.89,
+    599.04,
+    4534.01,
+    743.9,
+    0.3614
+   ],
+   [
+    6164.07,
+    1510.35,
+    6316.47,
+    1639.97,
+    0.3609
+   ],
+   [
+    2994.93,
+    636.64,
+    3134.33,
+    758.96,
+    0.3585
+   ],
+   [
+    2675.93,
+    1542.01,
+    2799.79,
+    1705.46,
+    0.3572
+   ],
+   [
+    5283.37,
+    607.92,
+    5410.49,
+    739.64,
+    0.3554
+   ],
+   [
+    6161.57,
+    1140.37,
+    6292.79,
+    1270.38,
+    0.348
+   ],
+   [
+    3810.71,
+    1380.32,
+    3945.44,
+    1519.91,
+    0.3455
+   ],
+   [
+    2654.45,
+    598.95,
+    2794.88,
+    714.91,
+    0.3419
+   ],
+   [
+    5126.0,
+    621.72,
+    5244.17,
+    771.84,
+    0.3363
+   ],
+   [
+    5118.52,
+    1021.67,
+    5249.15,
+    1164.9,
+    0.3357
+   ],
+   [
+    1580.98,
+    1561.19,
+    1732.11,
+    1727.7,
+    0.3318
+   ],
+   [
+    2737.83,
+    2443.33,
+    2960.93,
+    2618.17,
+    0.3292
+   ],
+   [
+    4053.22,
+    1551.48,
+    4169.7,
+    1686.45,
+    0.327
+   ],
+   [
+    1742.8,
+    1564.74,
+    1873.59,
+    1719.32,
+    0.3225
+   ],
+   [
+    5816.15,
+    1104.94,
+    5947.09,
+    1244.91,
+    0.317
+   ],
+   [
+    1223.4,
+    494.68,
+    1348.94,
+    673.43,
+    0.3137
+   ],
+   [
+    4031.4,
+    1042.15,
+    4163.36,
+    1184.03,
+    0.3089
+   ],
+   [
+    5128.41,
+    781.86,
+    5242.65,
+    883.34,
+    0.3082
+   ],
+   [
+    5104.9,
+    1769.04,
+    5251.18,
+    1916.41,
+    0.3051
+   ],
+   [
+    4030.14,
+    460.01,
+    4176.32,
+    602.87,
+    0.3043
+   ],
+   [
+    6155.65,
+    580.5,
+    6287.9,
+    698.55,
+    0.2963
+   ],
+   [
+    6172.54,
+    1647.67,
+    6302.97,
+    1799.97,
+    0.2961
+   ],
+   [
+    5282.31,
+    1620.81,
+    5392.61,
+    1753.47,
+    0.2931
+   ],
+   [
+    4181.28,
+    637.39,
+    4302.85,
+    769.19,
+    0.2809
+   ],
+   [
+    2377.0,
+    2719.39,
+    2614.69,
+    2926.86,
+    0.2808
+   ],
+   [
+    5812.92,
+    582.13,
+    5959.28,
+    739.64,
+    0.2741
+   ],
+   [
+    2308.26,
+    473.38,
+    2436.78,
+    633.25,
+    0.2712
+   ],
+   [
+    4777.14,
+    634.79,
+    4915.25,
+    790.99,
+    0.2583
+   ],
+   [
+    4753.88,
+    1170.13,
+    4904.47,
+    1315.02,
+    0.256
+   ],
+   [
+    1970.66,
+    630.98,
+    2104.83,
+    774.57,
+    0.2532
+   ],
+   [
+    4769.23,
+    448.0,
+    4927.27,
+    600.97,
+    0.252
+   ],
+   [
+    4051.68,
+    921.5,
+    4159.55,
+    1037.93,
+    0.2515
+   ],
+   [
+    5632.15,
+    634.84,
+    5769.26,
+    765.14,
+    0.251
+   ],
+   [
+    5488.33,
+    635.45,
+    5614.02,
+    785.55,
+    0.2494
+   ],
+   [
+    5105.77,
+    1184.38,
+    5251.96,
+    1335.44,
+    0.2455
+   ],
+   [
+    1620.35,
+    1107.56,
+    1742.75,
+    1245.75,
+    0.2425
+   ],
+   [
+    4360.6,
+    445.85,
+    4517.59,
+    584.83,
+    0.2407
+   ],
+   [
+    4774.23,
+    814.45,
+    4902.28,
+    966.32,
+    0.2396
+   ],
+   [
+    3084.47,
+    2214.46,
+    3288.91,
+    2424.7,
+    0.2353
+   ],
+   [
+    2681.18,
+    858.28,
+    2788.73,
+    1006.63,
+    0.2347
+   ],
+   [
+    5278.85,
+    1485.13,
+    5409.99,
+    1608.71,
+    0.2339
+   ],
+   [
+    4532.66,
+    437.25,
+    4679.28,
+    589.52,
+    0.2329
+   ],
+   [
+    2992.7,
+    1913.64,
+    3142.87,
+    2046.74,
+    0.228
+   ],
+   [
+    3163.51,
+    1680.25,
+    3282.25,
+    1800.91,
+    0.2279
+   ],
+   [
+    5975.05,
+    433.77,
+    6099.42,
+    582.6,
+    0.2279
+   ],
+   [
+    3652.55,
+    1525.94,
+    3821.0,
+    1675.51,
+    0.2274
+   ],
+   [
+    3151.37,
+    1376.36,
+    3284.3,
+    1537.68,
+    0.2253
+   ],
+   [
+    2456.97,
+    1478.41,
+    2592.51,
+    1613.49,
+    0.2252
+   ],
+   [
+    1968.88,
+    1299.85,
+    2097.32,
+    1424.5,
+    0.2169
+   ],
+   [
+    4179.34,
+    461.85,
+    4317.09,
+    603.22,
+    0.2163
+   ],
+   [
+    5271.25,
+    1772.65,
+    5410.96,
+    1912.94,
+    0.2108
+   ],
+   [
+    3004.82,
+    1519.73,
+    3158.32,
+    1673.1,
+    0.2107
+   ],
+   [
+    6294.49,
+    429.95,
+    6416.92,
+    567.15,
+    0.1933
+   ],
+   [
+    4917.96,
+    448.72,
+    5068.45,
+    609.63,
+    0.1894
+   ],
+   [
+    2993.71,
+    1011.98,
+    3145.01,
+    1128.13,
+    0.1859
+   ],
+   [
+    5969.78,
+    589.6,
+    6106.32,
+    723.73,
+    0.1816
+   ],
+   [
+    5643.92,
+    1536.41,
+    5759.76,
+    1680.02,
+    0.1791
+   ],
+   [
+    2990.37,
+    871.59,
+    3128.28,
+    1004.72,
+    0.1777
+   ],
+   [
+    5471.68,
+    1209.83,
+    5626.84,
+    1373.5,
+    0.1772
+   ],
+   [
+    3147.79,
+    1537.81,
+    3289.73,
+    1668.78,
+    0.1766
+   ],
+   [
+    5106.02,
+    448.59,
+    5255.16,
+    621.83,
+    0.1754
+   ],
+   [
+    5885.81,
+    2795.17,
+    6061.04,
+    2992.99,
+    0.1707
+   ],
+   [
+    3157.74,
+    636.89,
+    3275.13,
+    755.85,
+    0.1688
+   ],
+   [
+    5827.6,
+    759.45,
+    5955.16,
+    935.02,
+    0.168
+   ],
+   [
+    4187.23,
+    1522.99,
+    4340.08,
+    1686.92,
+    0.1676
+   ],
+   [
+    2453.34,
+    475.92,
+    2578.41,
+    620.09,
+    0.1467
+   ],
+   [
+    3674.9,
+    722.0,
+    3802.21,
+    837.83,
+    0.1436
+   ],
+   [
+    910.4,
+    647.87,
+    1129.84,
+    835.15,
+    0.1368
+   ],
+   [
+    3158.36,
+    1814.64,
+    3278.86,
+    1913.34,
+    0.1359
+   ],
+   [
+    5481.48,
+    821.84,
+    5613.12,
+    977.27,
+    0.1335
+   ],
+   [
+    3687.9,
+    451.19,
+    3812.5,
+    579.23,
+    0.1325
+   ],
+   [
+    3687.35,
+    577.95,
+    3808.11,
+    720.05,
+    0.1325
+   ],
+   [
+    3717.59,
+    1480.86,
+    3791.55,
+    1518.82,
+    0.132
+   ],
+   [
+    2805.28,
+    1573.53,
+    2933.16,
+    1715.12,
+    0.1266
+   ],
+   [
+    1963.53,
+    477.51,
+    2104.26,
+    611.15,
+    0.126
+   ],
+   [
+    4176.68,
+    1235.51,
+    4318.53,
+    1354.65,
+    0.1253
+   ],
+   [
+    2444.46,
+    1633.05,
+    2570.76,
+    1775.49,
+    0.1224
+   ],
+   [
+    2816.19,
+    1023.84,
+    2932.17,
+    1150.4,
+    0.1192
+   ],
+   [
+    5109.73,
+    893.56,
+    5268.71,
+    1010.78,
+    0.1172
+   ],
+   [
+    4914.59,
+    1184.17,
+    5027.06,
+    1297.35,
+    0.1136
+   ],
+   [
+    2459.62,
+    631.63,
+    2572.19,
+    766.3,
+    0.1136
+   ],
+   [
+    1617.01,
+    471.05,
+    1752.35,
+    613.37,
+    0.1135
+   ],
+   [
+    2309.22,
+    1650.85,
+    2446.91,
+    1789.0,
+    0.1123
+   ],
+   [
+    1752.41,
+    1256.62,
+    1880.39,
+    1398.21,
+    0.109
+   ],
+   [
+    5117.31,
+    1459.11,
+    5253.74,
+    1602.4,
+    0.1059
+   ],
+   [
+    6158.98,
+    1375.71,
+    6294.89,
+    1506.62,
+    0.1013
+   ],
+   [
+    2982.49,
+    765.05,
+    3142.07,
+    871.63,
+    0.1009
+   ],
+   [
+    2307.91,
+    1190.11,
+    2444.0,
+    1317.4,
+    0.0982
+   ],
+   [
+    1758.9,
+    1118.8,
+    1886.91,
+    1242.39,
+    0.0977
+   ],
+   [
+    2819.87,
+    596.29,
+    2938.53,
+    706.42,
+    0.096
+   ],
+   [
+    3686.14,
+    1080.02,
+    3802.74,
+    1200.07,
+    0.0914
+   ],
+   [
+    5635.13,
+    1373.18,
+    5775.68,
+    1495.33,
+    0.0901
+   ],
+   [
+    5124.38,
+    1349.12,
+    5252.59,
+    1456.59,
+    0.0897
+   ],
+   [
+    3814.07,
+    1218.53,
+    3959.64,
+    1365.91,
+    0.0895
+   ],
+   [
+    1970.22,
+    1439.43,
+    2103.69,
+    1580.55,
+    0.0876
+   ],
+   [
+    2312.73,
+    640.49,
+    2438.14,
+    757.62,
+    0.0854
+   ],
+   [
+    2673.71,
+    476.74,
+    2786.8,
+    588.89,
+    0.08
+   ],
+   [
+    1749.67,
+    806.43,
+    1894.84,
+    944.79,
+    0.0752
+   ],
+   [
+    6164.39,
+    709.28,
+    6290.62,
+    862.79,
+    0.0749
+   ],
+   [
+    2455.23,
+    909.32,
+    2587.96,
+    1034.61,
+    0.0745
+   ],
+   [
+    5476.57,
+    1006.69,
+    5605.6,
+    1180.21,
+    0.0738
+   ],
+   [
+    4537.41,
+    606.44,
+    4674.53,
+    750.18,
+    0.0736
+   ],
+   [
+    911.67,
+    1220.03,
+    1152.66,
+    1400.43,
+    0.0729
+   ],
+   [
+    3155.78,
+    1290.33,
+    3278.2,
+    1386.43,
+    0.0712
+   ],
+   [
+    2323.28,
+    1327.85,
+    2440.55,
+    1468.95,
+    0.071
+   ],
+   [
+    4387.42,
+    1106.28,
+    4642.94,
+    1248.21,
+    0.0672
+   ],
+   [
+    2104.36,
+    1590.42,
+    2247.37,
+    1740.84,
+    0.0643
+   ],
+   [
+    3818.37,
+    601.2,
+    3964.84,
+    728.57,
+    0.0631
+   ],
+   [
+    2826.44,
+    717.5,
+    2949.63,
+    857.36,
+    0.0622
+   ],
+   [
+    5280.56,
+    467.68,
+    5408.96,
+    598.51,
+    0.061
+   ],
+   [
+    3031.92,
+    1530.31,
+    3299.47,
+    1673.12,
+    0.059
+   ],
+   [
+    4043.62,
+    1344.05,
+    4168.98,
+    1546.72,
+    0.0589
+   ],
+   [
+    1623.57,
+    637.9,
+    1767.67,
+    772.54,
+    0.0579
+   ],
+   [
+    4405.23,
+    1265.64,
+    4546.88,
+    1406.47,
+    0.0574
+   ],
+   [
+    4917.58,
+    823.14,
+    5033.89,
+    963.21,
+    0.0573
+   ],
+   [
+    6148.15,
+    1277.86,
+    6313.91,
+    1430.48,
+    0.0572
+   ],
+   [
+    5815.21,
+    1253.48,
+    5944.84,
+    1407.27,
+    0.0561
+   ],
+   [
+    4918.43,
+    1001.17,
+    5041.56,
+    1140.02,
+    0.0555
+   ],
+   [
+    1365.94,
+    500.88,
+    1490.3,
+    648.61,
+    0.055
+   ],
+   [
+    2450.16,
+    1196.41,
+    2561.87,
+    1316.86,
+    0.0548
+   ],
+   [
+    916.03,
+    448.53,
+    1049.61,
+    623.59,
+    0.0539
+   ],
+   [
+    3752.46,
+    2433.17,
+    3921.71,
+    2666.17,
+    0.05
+   ]
+  ],
+  "kuk_selected": "orig",
+  "kuk_selected_kept": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   true,
+   false,
+   true,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   false,
+   false,
+   false,
+   true,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   true,
+   false,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   false,
+   true,
+   true,
+   false,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   true,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   true,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   true,
+   true,
+   false,
+   false,
+   false,
+   true,
+   true,
+   false,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   false,
+   true,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true
+  ],
+  "rec": {}
+ }
+}

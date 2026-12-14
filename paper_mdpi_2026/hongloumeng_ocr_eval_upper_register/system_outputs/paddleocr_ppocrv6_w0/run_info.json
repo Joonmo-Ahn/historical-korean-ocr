@@ -1,0 +1,20 @@
+{
+ "system": "PaddleOCR ppocrv6 (w0)",
+ "script": "run_paddleocr_baseline.py",
+ "started": "2026-12-14 07:39:31 +0000",
+ "versions": {
+  "paddleocr": "3.7.0",
+  "paddle": "3.3.1",
+  "paddlex": "3.7.2",
+  "python": "3.10.12"
+ },
+ "config": {
+  "name": "ppocrv6",
+  "det": "PP-OCRv6_medium_det",
+  "rec": "PP-OCRv6_medium_rec",
+  "vocab_size": 18708
+ },
+ "input_width_px": 0,
+ "det_limit": 2560,
+ "gpu": "NVIDIA L40S"
+}

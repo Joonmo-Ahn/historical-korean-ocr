@@ -1,0 +1,11 @@
+{
+ "system": "Qwen3-VL-8B-Instruct p1 (w1680)",
+ "script": "run_vlm_transcribe.py",
+ "started": "2026-12-14 05:51:51 +0000",
+ "model": "Qwen3-VL-8B-Instruct",
+ "input_width_px": 1680,
+ "prompt_id": "p1",
+ "prompt": "This image is one page of a Korean manuscript written vertically, in columns that run from right to left. The page contains Chinese characters and Hangul, including archaic Hangul letters. Transcribe every character exactly as written, column by column from right to left and from top to bottom inside a column. Output only the transcription, one column per line. Do not translate, do not modernize the spelling, and do not add explanations.",
+ "max_tokens": 6000,
+ "temperature": 0
+}

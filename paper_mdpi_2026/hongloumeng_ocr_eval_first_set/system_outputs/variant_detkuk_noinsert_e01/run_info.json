@@ -1,0 +1,6 @@
+{
+ "system": "Variant of the deployed pipeline",
+ "what_differs": "Control run of the synthesis ablation in the Kuk-Hanmun slot: deployed configuration and the same source pages, no Hangul inserted, epoch 1 (10,000 iterations; compare with the deployed run at epoch 1)",
+ "reading_order_mode": "column",
+ "note": "same format as system_outputs/ours_deployed"
+}

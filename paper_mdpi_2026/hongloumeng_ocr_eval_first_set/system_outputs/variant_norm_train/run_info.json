@@ -1,0 +1,6 @@
+{
+ "system": "Variant of the deployed pipeline",
+ "what_differs": "Kuk-Hanmun recognizer input normalized as in training (mean 0.5, std 0.5)",
+ "reading_order_mode": "column",
+ "note": "same format as system_outputs/ours_deployed"
+}

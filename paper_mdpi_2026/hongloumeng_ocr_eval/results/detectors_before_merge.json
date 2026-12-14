@@ -1,0 +1,66 @@
+{
+ "iou": 0.5,
+ "gt_dir": "annotation",
+ "runs": [
+  {
+   "run": "ours_deployed",
+   "pages": 23,
+   "gt": {
+    "hanja": 2980,
+    "hangul": 6794,
+    "old_hangul": 1877
+   },
+   "detectors": {
+    "old": {
+     "n_pred": 9317,
+     "tp": 9091,
+     "precision": 0.9757432649994634,
+     "recall": 0.7802763711269419,
+     "tp:hanja": 420,
+     "recall:hanja": 0.14093959731543623,
+     "tp:hangul": 6794,
+     "recall:hangul": 1.0,
+     "tp:old_hangul": 1877,
+     "recall:old_hangul": 1.0
+    },
+    "kuk_selected": {
+     "n_pred": 11750,
+     "tp": 11055,
+     "precision": 0.9408510638297872,
+     "recall": 0.9488455926529912,
+     "tp:hanja": 2892,
+     "recall:hanja": 0.9704697986577181,
+     "tp:hangul": 6406,
+     "recall:hangul": 0.9428907859876362,
+     "tp:old_hangul": 1757,
+     "recall:old_hangul": 0.9360681939264784
+    },
+    "kuk_orig": {
+     "n_pred": 11750,
+     "tp": 11055,
+     "precision": 0.9408510638297872,
+     "recall": 0.9488455926529912,
+     "tp:hanja": 2892,
+     "recall:hanja": 0.9704697986577181,
+     "tp:hangul": 6406,
+     "recall:hangul": 0.9428907859876362,
+     "tp:old_hangul": 1757,
+     "recall:old_hangul": 0.9360681939264784
+    },
+    "kuk_bin": {
+     "n_pred": 4705,
+     "tp": 4613,
+     "precision": 0.9804463336875664,
+     "recall": 0.3959316796841473,
+     "tp:hanja": 1488,
+     "recall:hanja": 0.4993288590604027,
+     "tp:hangul": 2436,
+     "recall:hangul": 0.3585516632322638,
+     "tp:old_hangul": 689,
+     "recall:old_hangul": 0.36707511987213637
+    }
+   },
+   "label": "deployed"
+  }
+ ]
+}

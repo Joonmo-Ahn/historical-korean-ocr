@@ -1,0 +1,9 @@
+{
+ "system": "The two recognizers of the article on crops of the reference boxes (detection and merge rule taken out)",
+ "conditions": {
+  "color": "crop of the page image as scanned",
+  "gray": "crop converted to gray levels",
+  "binary": "crop of the page binarized with Otsu's threshold"
+ },
+ "note": "one record per reference character and condition; fields are described in code/score_recognition_records.py"
+}

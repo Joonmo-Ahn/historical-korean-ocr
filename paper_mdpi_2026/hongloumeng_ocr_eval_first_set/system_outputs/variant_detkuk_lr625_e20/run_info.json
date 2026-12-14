@@ -1,0 +1,6 @@
+{
+ "system": "Variant of the deployed pipeline",
+ "what_differs": "Kuk-Hanmun detector trained with learning rate 0.000625, 20,000 synthetic pages, epoch 20",
+ "reading_order_mode": "column",
+ "note": "same format as system_outputs/ours_deployed"
+}

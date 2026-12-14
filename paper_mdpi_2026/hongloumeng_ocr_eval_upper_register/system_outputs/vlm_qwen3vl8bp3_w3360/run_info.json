@@ -1,0 +1,11 @@
+{
+ "system": "Qwen3-VL-8B-Instruct p3 (w3360)",
+ "script": "run_vlm_transcribe.py",
+ "started": "2026-12-14 07:17:48 +0000",
+ "model": "Qwen3-VL-8B-Instruct",
+ "input_width_px": 3360,
+ "prompt_id": "p3",
+ "prompt": "Transcribe all text visible in this historical Korean-Chinese manuscript page in vertical reading order (right-to-left columns, top-to-bottom within each column), including the upper-register Chinese text, red interlinear glosses, and lower-register Hangul vernacular translation. Preserve archaic Hangul (old Hangul) forms in Unicode without modernizing or translating. Output raw transcribed text only.",
+ "max_tokens": 6000,
+ "temperature": 0
+}

@@ -1,0 +1,55 @@
+{
+ "stats": {
+  "color": {
+   "n:hanja": 1232,
+   "kuk:hanja": 1060,
+   "old:hanja": 0,
+   "routed:hanja": 1060,
+   "either:hanja": 1060,
+   "n:hangul": 2908,
+   "kuk:hangul": 615,
+   "old:hangul": 2889,
+   "routed:hangul": 2889,
+   "either:hangul": 2889,
+   "n:old_hangul": 775,
+   "kuk:old_hangul": 0,
+   "old:old_hangul": 725,
+   "routed:old_hangul": 725,
+   "either:old_hangul": 725
+  },
+  "gray": {
+   "n:hanja": 1232,
+   "kuk:hanja": 1055,
+   "old:hanja": 0,
+   "routed:hanja": 1055,
+   "either:hanja": 1055,
+   "n:hangul": 2908,
+   "kuk:hangul": 581,
+   "old:hangul": 2879,
+   "routed:hangul": 2879,
+   "either:hangul": 2880,
+   "n:old_hangul": 775,
+   "kuk:old_hangul": 0,
+   "old:old_hangul": 719,
+   "routed:old_hangul": 719,
+   "either:old_hangul": 719
+  },
+  "binary": {
+   "n:hanja": 1232,
+   "kuk:hanja": 1005,
+   "old:hanja": 0,
+   "routed:hanja": 1005,
+   "either:hanja": 1005,
+   "n:hangul": 2908,
+   "kuk:hangul": 441,
+   "old:hangul": 2814,
+   "routed:hangul": 2814,
+   "either:hangul": 2815,
+   "n:old_hangul": 775,
+   "kuk:old_hangul": 0,
+   "old:old_hangul": 664,
+   "routed:old_hangul": 664,
+   "either:old_hangul": 664
+  }
+ }
+}

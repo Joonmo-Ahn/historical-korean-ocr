@@ -1,0 +1,6 @@
+{
+ "system": "Variant of the deployed pipeline",
+ "what_differs": "Old Hangul detector, epoch 58 (final) instead of 15",
+ "reading_order_mode": "column",
+ "note": "same format as system_outputs/ours_deployed"
+}

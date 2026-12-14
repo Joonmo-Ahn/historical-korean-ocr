@@ -1,0 +1,726 @@
+{
+ "iou": 0.5,
+ "gt_dir": "annotation",
+ "runs": [
+  {
+   "run": "ours_deployed",
+   "pages": 10,
+   "gt": {
+    "hanja": 1232,
+    "hangul": 2908,
+    "old_hangul": 775
+   },
+   "detectors": {
+    "old": {
+     "n_pred": 3791,
+     "tp": 3750,
+     "precision": 0.9891849116328145,
+     "recall": 0.762970498474059,
+     "tp:hanja": 67,
+     "recall:hanja": 0.05438311688311688,
+     "tp:hangul": 2908,
+     "recall:hangul": 1.0,
+     "tp:old_hangul": 775,
+     "recall:old_hangul": 1.0
+    },
+    "kuk_selected": {
+     "n_pred": 4832,
+     "tp": 4537,
+     "precision": 0.9389486754966887,
+     "recall": 0.9230925737538148,
+     "tp:hanja": 1179,
+     "recall:hanja": 0.9569805194805194,
+     "tp:hangul": 2660,
+     "recall:hangul": 0.9147180192572214,
+     "tp:old_hangul": 698,
+     "recall:old_hangul": 0.9006451612903226
+    },
+    "kuk_orig": {
+     "n_pred": 4832,
+     "tp": 4537,
+     "precision": 0.9389486754966887,
+     "recall": 0.9230925737538148,
+     "tp:hanja": 1179,
+     "recall:hanja": 0.9569805194805194,
+     "tp:hangul": 2660,
+     "recall:hangul": 0.9147180192572214,
+     "tp:old_hangul": 698,
+     "recall:old_hangul": 0.9006451612903226
+    },
+    "kuk_bin": {
+     "n_pred": 1522,
+     "tp": 1495,
+     "precision": 0.9822601839684626,
+     "recall": 0.3041709053916582,
+     "tp:hanja": 422,
+     "recall:hanja": 0.3425324675324675,
+     "tp:hangul": 873,
+     "recall:hangul": 0.3002063273727648,
+     "tp:old_hangul": 200,
+     "recall:old_hangul": 0.25806451612903225
+    }
+   },
+   "label": "deployed"
+  },
+  {
+   "run": "variant_detkuk_haser2023",
+   "pages": 10,
+   "gt": {
+    "hanja": 1232,
+    "hangul": 2908,
+    "old_hangul": 775
+   },
+   "detectors": {
+    "old": {
+     "n_pred": 3791,
+     "tp": 3750,
+     "precision": 0.9891849116328145,
+     "recall": 0.762970498474059,
+     "tp:hanja": 67,
+     "recall:hanja": 0.05438311688311688,
+     "tp:hangul": 2908,
+     "recall:hangul": 1.0,
+     "tp:old_hangul": 775,
+     "recall:old_hangul": 1.0
+    },
+    "kuk_selected": {
+     "n_pred": 3128,
+     "tp": 2927,
+     "precision": 0.9357416879795396,
+     "recall": 0.5955239064089521,
+     "tp:hanja": 709,
+     "recall:hanja": 0.575487012987013,
+     "tp:hangul": 1725,
+     "recall:hangul": 0.5931911966987621,
+     "tp:old_hangul": 493,
+     "recall:old_hangul": 0.6361290322580645
+    },
+    "kuk_orig": {
+     "n_pred": 3128,
+     "tp": 2927,
+     "precision": 0.9357416879795396,
+     "recall": 0.5955239064089521,
+     "tp:hanja": 709,
+     "recall:hanja": 0.575487012987013,
+     "tp:hangul": 1725,
+     "recall:hangul": 0.5931911966987621,
+     "tp:old_hangul": 493,
+     "recall:old_hangul": 0.6361290322580645
+    },
+    "kuk_bin": {
+     "n_pred": 1032,
+     "tp": 906,
+     "precision": 0.877906976744186,
+     "recall": 0.18433367243133267,
+     "tp:hanja": 398,
+     "recall:hanja": 0.32305194805194803,
+     "tp:hangul": 404,
+     "recall:hangul": 0.13892709766162312,
+     "tp:old_hangul": 104,
+     "recall:old_hangul": 0.13419354838709677
+    }
+   },
+   "label": "haser2023"
+  },
+  {
+   "run": "variant_detkuk_e01",
+   "pages": 10,
+   "gt": {
+    "hanja": 1232,
+    "hangul": 2908,
+    "old_hangul": 775
+   },
+   "detectors": {
+    "old": {
+     "n_pred": 3791,
+     "tp": 3750,
+     "precision": 0.9891849116328145,
+     "recall": 0.762970498474059,
+     "tp:hanja": 67,
+     "recall:hanja": 0.05438311688311688,
+     "tp:hangul": 2908,
+     "recall:hangul": 1.0,
+     "tp:old_hangul": 775,
+     "recall:old_hangul": 1.0
+    },
+    "kuk_selected": {
+     "n_pred": 4396,
+     "tp": 4293,
+     "precision": 0.9765696087352138,
+     "recall": 0.8734486266531027,
+     "tp:hanja": 1166,
+     "recall:hanja": 0.9464285714285714,
+     "tp:hangul": 2516,
+     "recall:hangul": 0.8651994497936726,
+     "tp:old_hangul": 611,
+     "recall:old_hangul": 0.7883870967741935
+    },
+    "kuk_orig": {
+     "n_pred": 4396,
+     "tp": 4293,
+     "precision": 0.9765696087352138,
+     "recall": 0.8734486266531027,
+     "tp:hanja": 1166,
+     "recall:hanja": 0.9464285714285714,
+     "tp:hangul": 2516,
+     "recall:hangul": 0.8651994497936726,
+     "tp:old_hangul": 611,
+     "recall:old_hangul": 0.7883870967741935
+    },
+    "kuk_bin": {
+     "n_pred": 3320,
+     "tp": 3219,
+     "precision": 0.969578313253012,
+     "recall": 0.6549338758901323,
+     "tp:hanja": 1067,
+     "recall:hanja": 0.8660714285714286,
+     "tp:hangul": 1762,
+     "recall:hangul": 0.6059147180192572,
+     "tp:old_hangul": 390,
+     "recall:old_hangul": 0.5032258064516129
+    }
+   },
+   "label": "kuk_e01"
+  },
+  {
+   "run": "variant_detkuk_noinsert_e01",
+   "pages": 10,
+   "gt": {
+    "hanja": 1232,
+    "hangul": 2908,
+    "old_hangul": 775
+   },
+   "detectors": {
+    "old": {
+     "n_pred": 3791,
+     "tp": 3750,
+     "precision": 0.9891849116328145,
+     "recall": 0.762970498474059,
+     "tp:hanja": 67,
+     "recall:hanja": 0.05438311688311688,
+     "tp:hangul": 2908,
+     "recall:hangul": 1.0,
+     "tp:old_hangul": 775,
+     "recall:old_hangul": 1.0
+    },
+    "kuk_selected": {
+     "n_pred": 4742,
+     "tp": 4497,
+     "precision": 0.9483340362716154,
+     "recall": 0.9149542217700916,
+     "tp:hanja": 1143,
+     "recall:hanja": 0.9277597402597403,
+     "tp:hangul": 2630,
+     "recall:hangul": 0.9044016506189821,
+     "tp:old_hangul": 724,
+     "recall:old_hangul": 0.9341935483870968
+    },
+    "kuk_orig": {
+     "n_pred": 4467,
+     "tp": 4345,
+     "precision": 0.9726886053279606,
+     "recall": 0.884028484231943,
+     "tp:hanja": 1166,
+     "recall:hanja": 0.9464285714285714,
+     "tp:hangul": 2478,
+     "recall:hangul": 0.8521320495185695,
+     "tp:old_hangul": 701,
+     "recall:old_hangul": 0.9045161290322581
+    },
+    "kuk_bin": {
+     "n_pred": 4742,
+     "tp": 4497,
+     "precision": 0.9483340362716154,
+     "recall": 0.9149542217700916,
+     "tp:hanja": 1143,
+     "recall:hanja": 0.9277597402597403,
+     "tp:hangul": 2630,
+     "recall:hangul": 0.9044016506189821,
+     "tp:old_hangul": 724,
+     "recall:old_hangul": 0.9341935483870968
+    }
+   },
+   "label": "kuk_noinsert_e01"
+  },
+  {
+   "run": "variant_detkuk_e02",
+   "pages": 10,
+   "gt": {
+    "hanja": 1232,
+    "hangul": 2908,
+    "old_hangul": 775
+   },
+   "detectors": {
+    "old": {
+     "n_pred": 3791,
+     "tp": 3750,
+     "precision": 0.9891849116328145,
+     "recall": 0.762970498474059,
+     "tp:hanja": 67,
+     "recall:hanja": 0.05438311688311688,
+     "tp:hangul": 2908,
+     "recall:hangul": 1.0,
+     "tp:old_hangul": 775,
+     "recall:old_hangul": 1.0
+    },
+    "kuk_selected": {
+     "n_pred": 4545,
+     "tp": 4433,
+     "precision": 0.9753575357535753,
+     "recall": 0.9019328585961343,
+     "tp:hanja": 1160,
+     "recall:hanja": 0.9415584415584416,
+     "tp:hangul": 2613,
+     "recall:hangul": 0.8985557083906465,
+     "tp:old_hangul": 660,
+     "recall:old_hangul": 0.8516129032258064
+    },
+    "kuk_orig": {
+     "n_pred": 4545,
+     "tp": 4433,
+     "precision": 0.9753575357535753,
+     "recall": 0.9019328585961343,
+     "tp:hanja": 1160,
+     "recall:hanja": 0.9415584415584416,
+     "tp:hangul": 2613,
+     "recall:hangul": 0.8985557083906465,
+     "tp:old_hangul": 660,
+     "recall:old_hangul": 0.8516129032258064
+    },
+    "kuk_bin": {
+     "n_pred": 2989,
+     "tp": 2908,
+     "precision": 0.9729006356641017,
+     "recall": 0.5916581892166837,
+     "tp:hanja": 837,
+     "recall:hanja": 0.6793831168831169,
+     "tp:hangul": 1707,
+     "recall:hangul": 0.5870013755158184,
+     "tp:old_hangul": 364,
+     "recall:old_hangul": 0.4696774193548387
+    }
+   },
+   "label": "kuk_e02"
+  },
+  {
+   "run": "variant_detkuk_e08",
+   "pages": 10,
+   "gt": {
+    "hanja": 1232,
+    "hangul": 2908,
+    "old_hangul": 775
+   },
+   "detectors": {
+    "old": {
+     "n_pred": 3791,
+     "tp": 3750,
+     "precision": 0.9891849116328145,
+     "recall": 0.762970498474059,
+     "tp:hanja": 67,
+     "recall:hanja": 0.05438311688311688,
+     "tp:hangul": 2908,
+     "recall:hangul": 1.0,
+     "tp:old_hangul": 775,
+     "recall:old_hangul": 1.0
+    },
+    "kuk_selected": {
+     "n_pred": 4362,
+     "tp": 4132,
+     "precision": 0.9472718936267767,
+     "recall": 0.8406917599186164,
+     "tp:hanja": 905,
+     "recall:hanja": 0.734577922077922,
+     "tp:hangul": 2570,
+     "recall:hangul": 0.8837689133425034,
+     "tp:old_hangul": 657,
+     "recall:old_hangul": 0.847741935483871
+    },
+    "kuk_orig": {
+     "n_pred": 4362,
+     "tp": 4132,
+     "precision": 0.9472718936267767,
+     "recall": 0.8406917599186164,
+     "tp:hanja": 905,
+     "recall:hanja": 0.734577922077922,
+     "tp:hangul": 2570,
+     "recall:hangul": 0.8837689133425034,
+     "tp:old_hangul": 657,
+     "recall:old_hangul": 0.847741935483871
+    },
+    "kuk_bin": {
+     "n_pred": 625,
+     "tp": 608,
+     "precision": 0.9728,
+     "recall": 0.1237029501525941,
+     "tp:hanja": 59,
+     "recall:hanja": 0.04788961038961039,
+     "tp:hangul": 418,
+     "recall:hangul": 0.1437414030261348,
+     "tp:old_hangul": 131,
+     "recall:old_hangul": 0.16903225806451613
+    }
+   },
+   "label": "kuk_e08"
+  },
+  {
+   "run": "variant_detkuk_1000p_e17",
+   "pages": 10,
+   "gt": {
+    "hanja": 1232,
+    "hangul": 2908,
+    "old_hangul": 775
+   },
+   "detectors": {
+    "old": {
+     "n_pred": 3791,
+     "tp": 3750,
+     "precision": 0.9891849116328145,
+     "recall": 0.762970498474059,
+     "tp:hanja": 67,
+     "recall:hanja": 0.05438311688311688,
+     "tp:hangul": 2908,
+     "recall:hangul": 1.0,
+     "tp:old_hangul": 775,
+     "recall:old_hangul": 1.0
+    },
+    "kuk_selected": {
+     "n_pred": 3771,
+     "tp": 3654,
+     "precision": 0.9689737470167065,
+     "recall": 0.7434384537131231,
+     "tp:hanja": 846,
+     "recall:hanja": 0.6866883116883117,
+     "tp:hangul": 2257,
+     "recall:hangul": 0.7761348005502063,
+     "tp:old_hangul": 551,
+     "recall:old_hangul": 0.7109677419354838
+    },
+    "kuk_orig": {
+     "n_pred": 3755,
+     "tp": 3649,
+     "precision": 0.9717709720372836,
+     "recall": 0.7424211597151577,
+     "tp:hanja": 815,
+     "recall:hanja": 0.661525974025974,
+     "tp:hangul": 2273,
+     "recall:hangul": 0.7816368638239339,
+     "tp:old_hangul": 561,
+     "recall:old_hangul": 0.7238709677419355
+    },
+    "kuk_bin": {
+     "n_pred": 3647,
+     "tp": 3461,
+     "precision": 0.9489991774060872,
+     "recall": 0.7041709053916582,
+     "tp:hanja": 806,
+     "recall:hanja": 0.6542207792207793,
+     "tp:hangul": 2139,
+     "recall:hangul": 0.7355570839064649,
+     "tp:old_hangul": 516,
+     "recall:old_hangul": 0.6658064516129032
+    }
+   },
+   "label": "kuk_1000p_e17"
+  },
+  {
+   "run": "variant_detkuk_lr625_e01",
+   "pages": 10,
+   "gt": {
+    "hanja": 1232,
+    "hangul": 2908,
+    "old_hangul": 775
+   },
+   "detectors": {
+    "old": {
+     "n_pred": 3791,
+     "tp": 3750,
+     "precision": 0.9891849116328145,
+     "recall": 0.762970498474059,
+     "tp:hanja": 67,
+     "recall:hanja": 0.05438311688311688,
+     "tp:hangul": 2908,
+     "recall:hangul": 1.0,
+     "tp:old_hangul": 775,
+     "recall:old_hangul": 1.0
+    },
+    "kuk_selected": {
+     "n_pred": 4804,
+     "tp": 4600,
+     "precision": 0.9575353871773522,
+     "recall": 0.9359104781281791,
+     "tp:hanja": 1117,
+     "recall:hanja": 0.9066558441558441,
+     "tp:hangul": 2761,
+     "recall:hangul": 0.9494497936726273,
+     "tp:old_hangul": 722,
+     "recall:old_hangul": 0.9316129032258065
+    },
+    "kuk_orig": {
+     "n_pred": 4771,
+     "tp": 4595,
+     "precision": 0.9631104590232655,
+     "recall": 0.9348931841302136,
+     "tp:hanja": 1082,
+     "recall:hanja": 0.8782467532467533,
+     "tp:hangul": 2788,
+     "recall:hangul": 0.9587345254470426,
+     "tp:old_hangul": 725,
+     "recall:old_hangul": 0.9354838709677419
+    },
+    "kuk_bin": {
+     "n_pred": 4782,
+     "tp": 4553,
+     "precision": 0.95211208699289,
+     "recall": 0.9263479145473041,
+     "tp:hanja": 1109,
+     "recall:hanja": 0.9001623376623377,
+     "tp:hangul": 2729,
+     "recall:hangul": 0.938445667125172,
+     "tp:old_hangul": 715,
+     "recall:old_hangul": 0.9225806451612903
+    }
+   },
+   "label": "kuk_lr625_e01"
+  },
+  {
+   "run": "variant_detkuk_lr625_e20",
+   "pages": 10,
+   "gt": {
+    "hanja": 1232,
+    "hangul": 2908,
+    "old_hangul": 775
+   },
+   "detectors": {
+    "old": {
+     "n_pred": 3791,
+     "tp": 3750,
+     "precision": 0.9891849116328145,
+     "recall": 0.762970498474059,
+     "tp:hanja": 67,
+     "recall:hanja": 0.05438311688311688,
+     "tp:hangul": 2908,
+     "recall:hangul": 1.0,
+     "tp:old_hangul": 775,
+     "recall:old_hangul": 1.0
+    },
+    "kuk_selected": {
+     "n_pred": 4915,
+     "tp": 4712,
+     "precision": 0.9586978636826042,
+     "recall": 0.9586978636826042,
+     "tp:hanja": 1176,
+     "recall:hanja": 0.9545454545454546,
+     "tp:hangul": 2799,
+     "recall:hangul": 0.9625171939477304,
+     "tp:old_hangul": 737,
+     "recall:old_hangul": 0.9509677419354838
+    },
+    "kuk_orig": {
+     "n_pred": 4915,
+     "tp": 4712,
+     "precision": 0.9586978636826042,
+     "recall": 0.9586978636826042,
+     "tp:hanja": 1176,
+     "recall:hanja": 0.9545454545454546,
+     "tp:hangul": 2799,
+     "recall:hangul": 0.9625171939477304,
+     "tp:old_hangul": 737,
+     "recall:old_hangul": 0.9509677419354838
+    },
+    "kuk_bin": {
+     "n_pred": 2024,
+     "tp": 1969,
+     "precision": 0.9728260869565217,
+     "recall": 0.4006103763987792,
+     "tp:hanja": 589,
+     "recall:hanja": 0.4780844155844156,
+     "tp:hangul": 1135,
+     "recall:hangul": 0.390302613480055,
+     "tp:old_hangul": 245,
+     "recall:old_hangul": 0.3161290322580645
+    }
+   },
+   "label": "kuk_lr625_e20"
+  },
+  {
+   "run": "variant_detkuk_color_e01",
+   "pages": 10,
+   "gt": {
+    "hanja": 1232,
+    "hangul": 2908,
+    "old_hangul": 775
+   },
+   "detectors": {
+    "old": {
+     "n_pred": 3791,
+     "tp": 3750,
+     "precision": 0.9891849116328145,
+     "recall": 0.762970498474059,
+     "tp:hanja": 67,
+     "recall:hanja": 0.05438311688311688,
+     "tp:hangul": 2908,
+     "recall:hangul": 1.0,
+     "tp:old_hangul": 775,
+     "recall:old_hangul": 1.0
+    },
+    "kuk_selected": {
+     "n_pred": 4053,
+     "tp": 3971,
+     "precision": 0.9797680730323217,
+     "recall": 0.8079348931841303,
+     "tp:hanja": 1027,
+     "recall:hanja": 0.8336038961038961,
+     "tp:hangul": 2375,
+     "recall:hangul": 0.8167125171939478,
+     "tp:old_hangul": 569,
+     "recall:old_hangul": 0.7341935483870968
+    },
+    "kuk_orig": {
+     "n_pred": 4053,
+     "tp": 3971,
+     "precision": 0.9797680730323217,
+     "recall": 0.8079348931841303,
+     "tp:hanja": 1027,
+     "recall:hanja": 0.8336038961038961,
+     "tp:hangul": 2375,
+     "recall:hangul": 0.8167125171939478,
+     "tp:old_hangul": 569,
+     "recall:old_hangul": 0.7341935483870968
+    },
+    "kuk_bin": {
+     "n_pred": 2399,
+     "tp": 2377,
+     "precision": 0.9908295122967903,
+     "recall": 0.48362156663275685,
+     "tp:hanja": 930,
+     "recall:hanja": 0.7548701298701299,
+     "tp:hangul": 1202,
+     "recall:hangul": 0.41334250343878953,
+     "tp:old_hangul": 245,
+     "recall:old_hangul": 0.3161290322580645
+    }
+   },
+   "label": "kuk_color_e01"
+  },
+  {
+   "run": "variant_detold_e08",
+   "pages": 10,
+   "gt": {
+    "hanja": 1232,
+    "hangul": 2908,
+    "old_hangul": 775
+   },
+   "detectors": {
+    "old": {
+     "n_pred": 3789,
+     "tp": 3758,
+     "precision": 0.9918184217471628,
+     "recall": 0.7645981688708037,
+     "tp:hanja": 79,
+     "recall:hanja": 0.06412337662337662,
+     "tp:hangul": 2905,
+     "recall:hangul": 0.9989683631361761,
+     "tp:old_hangul": 774,
+     "recall:old_hangul": 0.9987096774193548
+    },
+    "kuk_selected": {
+     "n_pred": 4832,
+     "tp": 4537,
+     "precision": 0.9389486754966887,
+     "recall": 0.9230925737538148,
+     "tp:hanja": 1179,
+     "recall:hanja": 0.9569805194805194,
+     "tp:hangul": 2660,
+     "recall:hangul": 0.9147180192572214,
+     "tp:old_hangul": 698,
+     "recall:old_hangul": 0.9006451612903226
+    },
+    "kuk_orig": {
+     "n_pred": 4832,
+     "tp": 4537,
+     "precision": 0.9389486754966887,
+     "recall": 0.9230925737538148,
+     "tp:hanja": 1179,
+     "recall:hanja": 0.9569805194805194,
+     "tp:hangul": 2660,
+     "recall:hangul": 0.9147180192572214,
+     "tp:old_hangul": 698,
+     "recall:old_hangul": 0.9006451612903226
+    },
+    "kuk_bin": {
+     "n_pred": 1522,
+     "tp": 1495,
+     "precision": 0.9822601839684626,
+     "recall": 0.3041709053916582,
+     "tp:hanja": 422,
+     "recall:hanja": 0.3425324675324675,
+     "tp:hangul": 873,
+     "recall:hangul": 0.3002063273727648,
+     "tp:old_hangul": 200,
+     "recall:old_hangul": 0.25806451612903225
+    }
+   },
+   "label": "old_e08"
+  },
+  {
+   "run": "variant_detold_e58",
+   "pages": 10,
+   "gt": {
+    "hanja": 1232,
+    "hangul": 2908,
+    "old_hangul": 775
+   },
+   "detectors": {
+    "old": {
+     "n_pred": 3880,
+     "tp": 3793,
+     "precision": 0.9775773195876288,
+     "recall": 0.7717192268565616,
+     "tp:hanja": 113,
+     "recall:hanja": 0.09172077922077922,
+     "tp:hangul": 2906,
+     "recall:hangul": 0.9993122420907841,
+     "tp:old_hangul": 774,
+     "recall:old_hangul": 0.9987096774193548
+    },
+    "kuk_selected": {
+     "n_pred": 4832,
+     "tp": 4537,
+     "precision": 0.9389486754966887,
+     "recall": 0.9230925737538148,
+     "tp:hanja": 1179,
+     "recall:hanja": 0.9569805194805194,
+     "tp:hangul": 2660,
+     "recall:hangul": 0.9147180192572214,
+     "tp:old_hangul": 698,
+     "recall:old_hangul": 0.9006451612903226
+    },
+    "kuk_orig": {
+     "n_pred": 4832,
+     "tp": 4537,
+     "precision": 0.9389486754966887,
+     "recall": 0.9230925737538148,
+     "tp:hanja": 1179,
+     "recall:hanja": 0.9569805194805194,
+     "tp:hangul": 2660,
+     "recall:hangul": 0.9147180192572214,
+     "tp:old_hangul": 698,
+     "recall:old_hangul": 0.9006451612903226
+    },
+    "kuk_bin": {
+     "n_pred": 1522,
+     "tp": 1495,
+     "precision": 0.9822601839684626,
+     "recall": 0.3041709053916582,
+     "tp:hanja": 422,
+     "recall:hanja": 0.3425324675324675,
+     "tp:hangul": 873,
+     "recall:hangul": 0.3002063273727648,
+     "tp:old_hangul": 200,
+     "recall:old_hangul": 0.25806451612903225
+    }
+   },
+   "label": "old_e58"
+  }
+ ]
+}
