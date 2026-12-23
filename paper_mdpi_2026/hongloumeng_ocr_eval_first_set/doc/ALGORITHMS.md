@@ -1,6 +1,6 @@
 # Algorithms of the article
 
-Pseudocode of the two procedures, as given in the Supplementary Materials of the article. "Section S…" and "Table S…" refer to that supplement, "Section 3.x" and "Section 4.x" to the article. The names in `code font` inside the text are function names of the deployed code, which is to be added to this repository before the article is published.
+Pseudocode of the two procedures, as given in the Supplementary Materials of the article. "Section S…" and "Table S…" refer to that supplement, "Section 3.x" and "Section 4.x" to the article. The names in `code font` inside the text are function names of the deployed code, which is in the folder `code/` of this repository.
 
 ## Algorithm 1 — Synthesis of mixed-script pages for the Kuk-Hanmun detector
 

@@ -251,7 +251,7 @@ The box-matched scores of the deployed pipeline with other IoU thresholds (Suppl
 | Page images of the manuscript | not redistributed by us; the manuscript is held by the Jangseogak Archives of the Academy of Korean Studies (shelf mark K4-6864) |
 | Model weights of the detectors and recognizers | to be deposited at https://doi.org/10.5281/zenodo.25085438 before the article is published |
 | Training data and synthetic pages | the source data sets come from AI-Hub, whose terms of use do not allow redistribution; they are named in the article |
-| Training and inference code of the deployed pipeline | to be added to the repository before the article is published; the procedure is given as Algorithm 2 in `doc/ALGORITHMS.md` |
+| Training and inference code of the deployed pipeline | not in this package: it is in the folder `code/` at the root of the repository; the procedure is given as Algorithm 2 in `doc/ALGORITHMS.md` |
 | Variant table derived from the Dictionary of Chinese Character Variants (Ministry of Education, Taiwan) | not redistributed here; `code/build_variant_table.py` rebuilds it from the public source file named in that script. The variant-tolerant recall that the article gives for this second table (Section 4.3.2) cannot be recomputed without it. |
 
 ## 10. Limitations of this subset
