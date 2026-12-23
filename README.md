@@ -17,7 +17,7 @@ Ancient Manuscripts"; under review).
 | `paper_mdpi_2026/EXTENDED_RESULTS.md` | Values of the article for all 23 pages, by imaging group, by volume and for the upper register | available |
 | `paper_mdpi_2026/control_runs/` | Training scripts and results of the two control runs (`RESULTS.md`: one epoch; `RESULTS_4_PASSES.md`: recognizer, four passes) of the article (detector without inserted Hangul; recognizer without the copies that equalize the Hangul classes) | available |
 | training and inference code of the pipeline | detectors (Cascade R-CNN with HRNet), recognizers (ResNet-50, DenseNet-121), merge rule | to be added before the article is published |
-| model weights | the four deployed models | to be deposited at https://doi.org/10.5281/zenodo.25085438 before the article is published |
+| model weights | the four deployed models | to be deposited at https://doi.org/10.5281/zenodo.25085438 under CC BY-NC 4.0 before the article is published |
 
 Start with `paper_mdpi_2026/hongloumeng_ocr_eval/README.md`.
 
@@ -30,5 +30,6 @@ Start with `paper_mdpi_2026/hongloumeng_ocr_eval/README.md`.
 
 ## License
 
-MIT (file `LICENSE`). `paper_mdpi_2026/hongloumeng_ocr_eval/resources/variants_unihan18.tsv` is derived from the
+MIT (file `LICENSE`). The model weights on Zenodo are licensed separately under CC BY-NC 4.0 and are not covered by
+the MIT license. `paper_mdpi_2026/hongloumeng_ocr_eval/resources/variants_unihan18.tsv` is derived from the
 Unicode Han Database and is distributed under the Unicode license.

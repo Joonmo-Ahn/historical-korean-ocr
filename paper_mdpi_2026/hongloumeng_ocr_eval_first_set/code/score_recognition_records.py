@@ -3,8 +3,8 @@
 
   python3 code/score_recognition_records.py --records <file.jsonl> --out-md <file.md> --out-json <file.json>
 
-The records were written with the two recognizers of the article, which are not released; this script only counts
-them, so that the figures of the article on color, grayscale and binarized input can be recomputed.
+The records were written with the two recognizers of the article, which are not part of this package; this script
+only counts them, so that the figures of the article on color, grayscale and binarized input can be recomputed.
 
 One record per reference character and input condition:
   page    last four digits of the page name
