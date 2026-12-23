@@ -1,0 +1,3837 @@
+[
+{
+"sheet_no": 1,
+"column_from_right": 1,
+"order_in_column": 1,
+"box": [
+6513,
+578,
+6617,
+702
+],
+"new_transcription": "所",
+"compared_label": "所"
+},
+{
+"sheet_no": 2,
+"column_from_right": 1,
+"order_in_column": 2,
+"box": [
+6510,
+739,
+6601,
+826
+],
+"new_transcription": "小",
+"compared_label": "小"
+},
+{
+"sheet_no": 3,
+"column_from_right": 1,
+"order_in_column": 3,
+"box": [
+6512.000000000001,
+894,
+6620.204929188878,
+983
+],
+"new_transcription": "小",
+"compared_label": "小"
+},
+{
+"sheet_no": 4,
+"column_from_right": 1,
+"order_in_column": 4,
+"box": [
+6513,
+1042,
+6620,
+1160
+],
+"new_transcription": "巧",
+"compared_label": "巧"
+},
+{
+"sheet_no": 5,
+"column_from_right": 1,
+"order_in_column": 5,
+"box": [
+6513,
+1199,
+6624,
+1314
+],
+"new_transcription": "巧",
+"compared_label": "巧"
+},
+{
+"sheet_no": 6,
+"column_from_right": 1,
+"order_in_column": 6,
+"box": [
+6506,
+1332,
+6622,
+1454
+],
+"new_transcription": "約",
+"compared_label": "約"
+},
+{
+"sheet_no": 7,
+"column_from_right": 1,
+"order_in_column": 7,
+"box": [
+6514,
+1487,
+6609,
+1615
+],
+"new_transcription": "有",
+"compared_label": "有"
+},
+{
+"sheet_no": 8,
+"column_from_right": 1,
+"order_in_column": 8,
+"box": [
+6521,
+1631,
+6600,
+1754
+],
+"new_transcription": "十",
+"compared_label": "十"
+},
+{
+"sheet_no": 9,
+"column_from_right": 1,
+"order_in_column": 9,
+"box": [
+6500,
+1773,
+6638,
+1904
+],
+"new_transcription": "餘",
+"compared_label": "餘"
+},
+{
+"sheet_no": 10,
+"column_from_right": 1,
+"order_in_column": 10,
+"box": [
+6531,
+1919,
+6631,
+2053
+],
+"new_transcription": "間",
+"compared_label": "間"
+},
+{
+"sheet_no": 11,
+"column_from_right": 1,
+"order_in_column": 11,
+"box": [
+6510,
+2042,
+6622,
+2171
+],
+"new_transcription": "房",
+"compared_label": "房"
+},
+{
+"sheet_no": 12,
+"column_from_right": 1,
+"order_in_column": 12,
+"box": [
+6506,
+2175,
+6627,
+2294
+],
+"new_transcription": "舍",
+"compared_label": "舍"
+},
+{
+"sheet_no": 13,
+"column_from_right": 2,
+"order_in_column": 1,
+"box": [
+6361,
+560,
+6468,
+683
+],
+"new_transcription": "소",
+"compared_label": "소"
+},
+{
+"sheet_no": 14,
+"column_from_right": 2,
+"order_in_column": 2,
+"box": [
+6351,
+715,
+6479,
+844
+],
+"new_transcription": "ᄡᅸ",
+"compared_label": "ᄊᅸ"
+},
+{
+"sheet_no": 15,
+"column_from_right": 2,
+"order_in_column": 3,
+"box": [
+6355,
+880,
+6476,
+1000
+],
+"new_transcription": "ᄡᅸ",
+"compared_label": "ᄊᅸ"
+},
+{
+"sheet_no": 16,
+"column_from_right": 2,
+"order_in_column": 4,
+"box": [
+6366,
+1031,
+6482,
+1162
+],
+"new_transcription": "ᄎᅸ",
+"compared_label": "ᄎᅸ"
+},
+{
+"sheet_no": 17,
+"column_from_right": 2,
+"order_in_column": 5,
+"box": [
+6375,
+1185,
+6491,
+1314
+],
+"new_transcription": "ᄎᅸ",
+"compared_label": "ᄎᅸ"
+},
+{
+"sheet_no": 18,
+"column_from_right": 2,
+"order_in_column": 6,
+"box": [
+6374,
+1338,
+6473,
+1472
+],
+"new_transcription": "ᄋᆔ",
+"compared_label": "ᄋᆔ"
+},
+{
+"sheet_no": 19,
+"column_from_right": 2,
+"order_in_column": 7,
+"box": [
+6360,
+1489,
+6480,
+1615
+],
+"new_transcription": "ᄋᆛ",
+"compared_label": "ᄋᆛ"
+},
+{
+"sheet_no": 20,
+"column_from_right": 2,
+"order_in_column": 8,
+"box": [
+6363,
+1627,
+6473,
+1768
+],
+"new_transcription": "ᄡᅵ",
+"compared_label": "ᄡᅵ"
+},
+{
+"sheet_no": 21,
+"column_from_right": 2,
+"order_in_column": 9,
+"box": [
+6348,
+1771,
+6471,
+1916
+],
+"new_transcription": "ᄋᆔ",
+"compared_label": "ᄋᆔ"
+},
+{
+"sheet_no": 22,
+"column_from_right": 2,
+"order_in_column": 10,
+"box": [
+6370,
+1924,
+6486,
+2028
+],
+"new_transcription": "쟌",
+"compared_label": "쟌"
+},
+{
+"sheet_no": 23,
+"column_from_right": 2,
+"order_in_column": 11,
+"box": [
+6376,
+2047,
+6494,
+2176
+],
+"new_transcription": "ᄫᅡᆼ",
+"compared_label": "ᄫᅡᆼ"
+},
+{
+"sheet_no": 24,
+"column_from_right": 2,
+"order_in_column": 12,
+"box": [
+6376,
+2191,
+6469,
+2325
+],
+"new_transcription": "셔",
+"compared_label": "셔"
+},
+{
+"sheet_no": 25,
+"column_from_right": 3,
+"order_in_column": 1,
+"box": [
+6137.831127460021,
+577.6385138498042,
+6230.000000000004,
+705.0
+],
+"new_transcription": "前",
+"compared_label": "前"
+},
+{
+"sheet_no": 26,
+"column_from_right": 3,
+"order_in_column": 2,
+"box": [
+6126,
+736,
+6254,
+877
+],
+"new_transcription": "廳",
+"compared_label": "廳"
+},
+{
+"sheet_no": 27,
+"column_from_right": 3,
+"order_in_column": 3,
+"box": [
+6133,
+918,
+6248,
+1049
+],
+"new_transcription": "後",
+"compared_label": "後"
+},
+{
+"sheet_no": 28,
+"column_from_right": 3,
+"order_in_column": 4,
+"box": [
+6140,
+1069,
+6259,
+1204
+],
+"new_transcription": "舍",
+"compared_label": "舍"
+},
+{
+"sheet_no": 29,
+"column_from_right": 3,
+"order_in_column": 5,
+"box": [
+6139,
+1247,
+6256,
+1356
+],
+"new_transcription": "俱",
+"compared_label": "俱"
+},
+{
+"sheet_no": 30,
+"column_from_right": 3,
+"order_in_column": 6,
+"box": [
+6139,
+1389,
+6271,
+1506
+],
+"new_transcription": "全",
+"compared_label": "全"
+},
+{
+"sheet_no": 31,
+"column_from_right": 3,
+"order_in_column": 7,
+"box": [
+6141,
+1584,
+6238,
+1708
+],
+"new_transcription": "另",
+"compared_label": "另"
+},
+{
+"sheet_no": 32,
+"column_from_right": 4,
+"order_in_column": 1,
+"box": [
+6000,
+563,
+6102,
+739
+],
+"new_transcription": "쳔",
+"compared_label": "쳔"
+},
+{
+"sheet_no": 33,
+"column_from_right": 4,
+"order_in_column": 2,
+"box": [
+6012,
+750,
+6100,
+897
+],
+"new_transcription": "팅",
+"compared_label": "팅"
+},
+{
+"sheet_no": 34,
+"column_from_right": 4,
+"order_in_column": 3,
+"box": [
+6006,
+921,
+6108,
+1074
+],
+"new_transcription": "ᄒᆕ",
+"compared_label": "ᄒᆕ"
+},
+{
+"sheet_no": 35,
+"column_from_right": 4,
+"order_in_column": 4,
+"box": [
+6008,
+1094,
+6102,
+1235
+],
+"new_transcription": "셔",
+"compared_label": "셔"
+},
+{
+"sheet_no": 36,
+"column_from_right": 4,
+"order_in_column": 5,
+"box": [
+6002,
+1250,
+6100,
+1386
+],
+"new_transcription": "ᄌᆔ",
+"compared_label": "ᄌᆔ"
+},
+{
+"sheet_no": 37,
+"column_from_right": 4,
+"order_in_column": 6,
+"box": [
+6013,
+1396,
+6110,
+1559
+],
+"new_transcription": "ᄎᆑᆫ",
+"compared_label": "ᄎᆑᆫ"
+},
+{
+"sheet_no": 38,
+"column_from_right": 4,
+"order_in_column": 7,
+"box": [
+6016,
+1585,
+6104,
+1726
+],
+"new_transcription": "링",
+"compared_label": "링"
+},
+{
+"sheet_no": 39,
+"column_from_right": 5,
+"order_in_column": 1,
+"box": [
+5789,
+563,
+5884,
+683
+],
+"new_transcription": "有",
+"compared_label": "有"
+},
+{
+"sheet_no": 40,
+"column_from_right": 5,
+"order_in_column": 2,
+"box": [
+5788,
+701,
+5912,
+810
+],
+"new_transcription": "一",
+"compared_label": "一"
+},
+{
+"sheet_no": 41,
+"column_from_right": 5,
+"order_in_column": 3,
+"box": [
+5791,
+831,
+5908,
+948
+],
+"new_transcription": "門",
+"compared_label": "門"
+},
+{
+"sheet_no": 42,
+"column_from_right": 5,
+"order_in_column": 4,
+"box": [
+5787,
+961,
+5908,
+1088
+],
+"new_transcription": "通",
+"compared_label": "通"
+},
+{
+"sheet_no": 43,
+"column_from_right": 5,
+"order_in_column": 5,
+"box": [
+5808,
+1138,
+5909,
+1253
+],
+"new_transcription": "街",
+"compared_label": "街"
+},
+{
+"sheet_no": 44,
+"column_from_right": 5,
+"order_in_column": 6,
+"box": [
+5798,
+1297,
+5891,
+1449
+],
+"new_transcription": "薛",
+"compared_label": "薛"
+},
+{
+"sheet_no": 45,
+"column_from_right": 5,
+"order_in_column": 7,
+"box": [
+5788,
+1473,
+5909,
+1589
+],
+"new_transcription": "蟠",
+"compared_label": "蟠"
+},
+{
+"sheet_no": 46,
+"column_from_right": 6,
+"order_in_column": 1,
+"box": [
+5630,
+564,
+5754,
+679
+],
+"new_transcription": "ᄋᆛ",
+"compared_label": "ᄋᆛ"
+},
+{
+"sheet_no": 47,
+"column_from_right": 6,
+"order_in_column": 2,
+"box": [
+5658,
+707,
+5748,
+828
+],
+"new_transcription": "이",
+"compared_label": "이"
+},
+{
+"sheet_no": 48,
+"column_from_right": 6,
+"order_in_column": 3,
+"box": [
+5646,
+842,
+5755,
+960
+],
+"new_transcription": "문",
+"compared_label": "문"
+},
+{
+"sheet_no": 49,
+"column_from_right": 6,
+"order_in_column": 4,
+"box": [
+5624,
+974,
+5747,
+1110
+],
+"new_transcription": "퉁",
+"compared_label": "퉁"
+},
+{
+"sheet_no": 50,
+"column_from_right": 6,
+"order_in_column": 5,
+"box": [
+5640,
+1150,
+5743,
+1299
+],
+"new_transcription": "졔",
+"compared_label": "졔"
+},
+{
+"sheet_no": 51,
+"column_from_right": 6,
+"order_in_column": 6,
+"box": [
+5636,
+1318,
+5739,
+1466
+],
+"new_transcription": "ᄉᆑ",
+"compared_label": "ᄉᆑ"
+},
+{
+"sheet_no": 52,
+"column_from_right": 6,
+"order_in_column": 7,
+"box": [
+5638,
+1485,
+5751,
+1604
+],
+"new_transcription": "ᄫᅡᆫ",
+"compared_label": "ᄫᅡᆫ"
+},
+{
+"sheet_no": 53,
+"column_from_right": 7,
+"order_in_column": 1,
+"box": [
+5396,
+574,
+5534,
+707
+],
+"new_transcription": "家",
+"compared_label": "家"
+},
+{
+"sheet_no": 54,
+"column_from_right": 7,
+"order_in_column": 2,
+"box": [
+5401,
+722,
+5532,
+828
+],
+"new_transcription": "人",
+"compared_label": "人"
+},
+{
+"sheet_no": 55,
+"column_from_right": 7,
+"order_in_column": 3,
+"box": [
+5399,
+847,
+5527,
+975
+],
+"new_transcription": "就",
+"compared_label": "就"
+},
+{
+"sheet_no": 56,
+"column_from_right": 7,
+"order_in_column": 4,
+"box": [
+5396,
+1010,
+5533,
+1143
+],
+"new_transcription": "走",
+"compared_label": "走"
+},
+{
+"sheet_no": 57,
+"column_from_right": 7,
+"order_in_column": 5,
+"box": [
+5405,
+1199,
+5513,
+1293
+],
+"new_transcription": "此",
+"compared_label": "此"
+},
+{
+"sheet_no": 58,
+"column_from_right": 7,
+"order_in_column": 6,
+"box": [
+5404.505705352255,
+1322.9999999999998,
+5518.000000000004,
+1456.9999999999998
+],
+"new_transcription": "門",
+"compared_label": "門"
+},
+{
+"sheet_no": 59,
+"column_from_right": 7,
+"order_in_column": 7,
+"box": [
+5399,
+1473,
+5515,
+1592
+],
+"new_transcription": "出",
+"compared_label": "出"
+},
+{
+"sheet_no": 60,
+"column_from_right": 7,
+"order_in_column": 8,
+"box": [
+5393,
+1649,
+5551,
+1764
+],
+"new_transcription": "入",
+"compared_label": "人"
+},
+{
+"sheet_no": 61,
+"column_from_right": 8,
+"order_in_column": 1,
+"box": [
+5261,
+582,
+5379,
+711
+],
+"new_transcription": "쟈",
+"compared_label": "쟈"
+},
+{
+"sheet_no": 62,
+"column_from_right": 8,
+"order_in_column": 2,
+"box": [
+5273,
+731,
+5368,
+838
+],
+"new_transcription": "인",
+"compared_label": "인"
+},
+{
+"sheet_no": 63,
+"column_from_right": 8,
+"order_in_column": 3,
+"box": [
+5269,
+868,
+5377,
+1002
+],
+"new_transcription": "ᄌᆛ",
+"compared_label": "ᄌᆛ"
+},
+{
+"sheet_no": 64,
+"column_from_right": 8,
+"order_in_column": 4,
+"box": [
+5256,
+1024,
+5371,
+1177
+],
+"new_transcription": "ᄌᆕ",
+"compared_label": "ᄌᆕ"
+},
+{
+"sheet_no": 65,
+"column_from_right": 8,
+"order_in_column": 5,
+"box": [
+5264,
+1190,
+5375,
+1309
+],
+"new_transcription": "츠",
+"compared_label": "츠"
+},
+{
+"sheet_no": 66,
+"column_from_right": 8,
+"order_in_column": 6,
+"box": [
+5259,
+1335,
+5367,
+1450
+],
+"new_transcription": "문",
+"compared_label": "문"
+},
+{
+"sheet_no": 67,
+"column_from_right": 8,
+"order_in_column": 7,
+"box": [
+5254,
+1476,
+5369,
+1621
+],
+"new_transcription": "추",
+"compared_label": "추"
+},
+{
+"sheet_no": 68,
+"column_from_right": 8,
+"order_in_column": 8,
+"box": [
+5243,
+1655,
+5349,
+1810
+],
+"new_transcription": "ᄋᆔ",
+"compared_label": "ᄋᆔ"
+},
+{
+"sheet_no": 69,
+"column_from_right": 9,
+"order_in_column": 1,
+"box": [
+5042.91556373001,
+588.0000000000002,
+5146.0,
+666.0000000000002
+],
+"new_transcription": "西",
+"compared_label": "西"
+},
+{
+"sheet_no": 70,
+"column_from_right": 9,
+"order_in_column": 2,
+"box": [
+5046,
+689,
+5156,
+824
+],
+"new_transcription": "南",
+"compared_label": "南"
+},
+{
+"sheet_no": 71,
+"column_from_right": 9,
+"order_in_column": 3,
+"box": [
+5044,
+846,
+5158,
+953
+],
+"new_transcription": "又",
+"compared_label": "又"
+},
+{
+"sheet_no": 72,
+"column_from_right": 9,
+"order_in_column": 4,
+"box": [
+5046,
+984,
+5150,
+1121
+],
+"new_transcription": "有",
+"compared_label": "有"
+},
+{
+"sheet_no": 73,
+"column_from_right": 9,
+"order_in_column": 5,
+"box": [
+5050,
+1143,
+5171,
+1231
+],
+"new_transcription": "一",
+"compared_label": "一"
+},
+{
+"sheet_no": 74,
+"column_from_right": 9,
+"order_in_column": 6,
+"box": [
+5070,
+1250,
+5151,
+1377
+],
+"new_transcription": "角",
+"compared_label": "角"
+},
+{
+"sheet_no": 75,
+"column_from_right": 9,
+"order_in_column": 7,
+"box": [
+5048,
+1390,
+5165,
+1515
+],
+"new_transcription": "門",
+"compared_label": "門"
+},
+{
+"sheet_no": 76,
+"column_from_right": 9,
+"order_in_column": 8,
+"box": [
+5043,
+1541,
+5170,
+1669
+],
+"new_transcription": "通",
+"compared_label": "通"
+},
+{
+"sheet_no": 77,
+"column_from_right": 9,
+"order_in_column": 9,
+"box": [
+5054,
+1689,
+5169,
+1779
+],
+"new_transcription": "一",
+"compared_label": "一"
+},
+{
+"sheet_no": 78,
+"column_from_right": 9,
+"order_in_column": 10,
+"box": [
+5053,
+1798,
+5181,
+1923
+],
+"new_transcription": "夾",
+"compared_label": "夾"
+},
+{
+"sheet_no": 79,
+"column_from_right": 9,
+"order_in_column": 11,
+"box": [
+5046,
+1934,
+5187,
+2078
+],
+"new_transcription": "道",
+"compared_label": "道"
+},
+{
+"sheet_no": 80,
+"column_from_right": 10,
+"order_in_column": 1,
+"box": [
+4884,
+578,
+5000,
+697
+],
+"new_transcription": "시",
+"compared_label": "시"
+},
+{
+"sheet_no": 81,
+"column_from_right": 10,
+"order_in_column": 2,
+"box": [
+4902,
+704,
+5017,
+818
+],
+"new_transcription": "란",
+"compared_label": "란"
+},
+{
+"sheet_no": 82,
+"column_from_right": 10,
+"order_in_column": 3,
+"box": [
+4895,
+851,
+5010,
+977
+],
+"new_transcription": "ᄋᆛ",
+"compared_label": "ᄋᆛ"
+},
+{
+"sheet_no": 83,
+"column_from_right": 10,
+"order_in_column": 4,
+"box": [
+4906,
+999,
+5016,
+1113
+],
+"new_transcription": "ᄋᆛ",
+"compared_label": "ᄋᆛ"
+},
+{
+"sheet_no": 84,
+"column_from_right": 10,
+"order_in_column": 5,
+"box": [
+4919,
+1146,
+5009,
+1248
+],
+"new_transcription": "이",
+"compared_label": "이"
+},
+{
+"sheet_no": 85,
+"column_from_right": 10,
+"order_in_column": 6,
+"box": [
+4896,
+1266,
+5014,
+1374
+],
+"new_transcription": "쟌",
+"compared_label": "쟌"
+},
+{
+"sheet_no": 86,
+"column_from_right": 10,
+"order_in_column": 7,
+"box": [
+4919,
+1395,
+5017,
+1503
+],
+"new_transcription": "문",
+"compared_label": "문"
+},
+{
+"sheet_no": 87,
+"column_from_right": 10,
+"order_in_column": 8,
+"box": [
+4893,
+1525,
+5012,
+1675
+],
+"new_transcription": "퉁",
+"compared_label": "퉁"
+},
+{
+"sheet_no": 88,
+"column_from_right": 10,
+"order_in_column": 9,
+"box": [
+4914,
+1698,
+5004,
+1816
+],
+"new_transcription": "이",
+"compared_label": "이"
+},
+{
+"sheet_no": 89,
+"column_from_right": 10,
+"order_in_column": 10,
+"box": [
+4896,
+1830,
+5022,
+1954
+],
+"new_transcription": "쟈",
+"compared_label": "쟈"
+},
+{
+"sheet_no": 90,
+"column_from_right": 10,
+"order_in_column": 11,
+"box": [
+4906,
+1966,
+5015,
+2071
+],
+"new_transcription": "ᄃᅶ",
+"compared_label": "ᄃᅶ"
+},
+{
+"sheet_no": 91,
+"column_from_right": 11,
+"order_in_column": 1,
+"box": [
+4679.000000000001,
+583,
+4775.963943351102,
+665.5180184664056
+],
+"new_transcription": "出",
+"compared_label": "出"
+},
+{
+"sheet_no": 92,
+"column_from_right": 11,
+"order_in_column": 2,
+"box": [
+4693,
+739,
+4750,
+848
+],
+"new_transcription": "了",
+"compared_label": "了"
+},
+{
+"sheet_no": 93,
+"column_from_right": 11,
+"order_in_column": 3,
+"box": [
+4667,
+875,
+4790,
+994
+],
+"new_transcription": "夾",
+"compared_label": "夾"
+},
+{
+"sheet_no": 94,
+"column_from_right": 11,
+"order_in_column": 4,
+"box": [
+4672,
+1013,
+4791,
+1143
+],
+"new_transcription": "道",
+"compared_label": "道"
+},
+{
+"sheet_no": 95,
+"column_from_right": 11,
+"order_in_column": 5,
+"box": [
+4657,
+1165,
+4804,
+1292
+],
+"new_transcription": "便",
+"compared_label": "便"
+},
+{
+"sheet_no": 96,
+"column_from_right": 11,
+"order_in_column": 6,
+"box": [
+4665,
+1312,
+4801,
+1443
+],
+"new_transcription": "是",
+"compared_label": "是"
+},
+{
+"sheet_no": 97,
+"column_from_right": 12,
+"order_in_column": 1,
+"box": [
+4505,
+580,
+4636,
+733
+],
+"new_transcription": "추",
+"compared_label": "추"
+},
+{
+"sheet_no": 98,
+"column_from_right": 12,
+"order_in_column": 2,
+"box": [
+4533,
+747,
+4639,
+860
+],
+"new_transcription": "ᄅᅶ",
+"compared_label": "ᄅᅶ"
+},
+{
+"sheet_no": 99,
+"column_from_right": 12,
+"order_in_column": 3,
+"box": [
+4519,
+895,
+4637,
+1019
+],
+"new_transcription": "쟈",
+"compared_label": "쟈"
+},
+{
+"sheet_no": 100,
+"column_from_right": 12,
+"order_in_column": 4,
+"box": [
+4521,
+1031,
+4648,
+1142
+],
+"new_transcription": "ᄃᅶ",
+"compared_label": "ᄃᅶ"
+},
+{
+"sheet_no": 101,
+"column_from_right": 12,
+"order_in_column": 5,
+"box": [
+4522,
+1174,
+4628,
+1303
+],
+"new_transcription": "변",
+"compared_label": "변"
+},
+{
+"sheet_no": 102,
+"column_from_right": 12,
+"order_in_column": 6,
+"box": [
+4530,
+1324,
+4636,
+1419
+],
+"new_transcription": "스",
+"compared_label": "스"
+},
+{
+"sheet_no": 103,
+"column_from_right": 13,
+"order_in_column": 1,
+"box": [
+4324.120492918888,
+577.7950461660141,
+4404.000000000001,
+676.0000000000001
+],
+"new_transcription": "王",
+"compared_label": "王"
+},
+{
+"sheet_no": 104,
+"column_from_right": 13,
+"order_in_column": 2,
+"box": [
+4292,
+715,
+4426,
+837
+],
+"new_transcription": "夫",
+"compared_label": "夫"
+},
+{
+"sheet_no": 105,
+"column_from_right": 13,
+"order_in_column": 3,
+"box": [
+4307,
+878,
+4426,
+978
+],
+"new_transcription": "人",
+"compared_label": "人"
+},
+{
+"sheet_no": 106,
+"column_from_right": 13,
+"order_in_column": 4,
+"box": [
+4308,
+1008,
+4416,
+1087
+],
+"new_transcription": "正",
+"compared_label": "正"
+},
+{
+"sheet_no": 107,
+"column_from_right": 13,
+"order_in_column": 5,
+"box": [
+4312,
+1111,
+4420,
+1233
+],
+"new_transcription": "房",
+"compared_label": "房"
+},
+{
+"sheet_no": 108,
+"column_from_right": 13,
+"order_in_column": 6,
+"box": [
+4315,
+1250,
+4424,
+1368
+],
+"new_transcription": "的",
+"compared_label": "的"
+},
+{
+"sheet_no": 109,
+"column_from_right": 13,
+"order_in_column": 7,
+"box": [
+4307,
+1380,
+4445,
+1514
+],
+"new_transcription": "東",
+"compared_label": "東"
+},
+{
+"sheet_no": 110,
+"column_from_right": 13,
+"order_in_column": 8,
+"box": [
+4307,
+1519,
+4448,
+1662
+],
+"new_transcription": "院",
+"compared_label": "院"
+},
+{
+"sheet_no": 111,
+"column_from_right": 13,
+"order_in_column": 9,
+"box": [
+4339,
+1678,
+4401,
+1788
+],
+"new_transcription": "了",
+"compared_label": "了"
+},
+{
+"sheet_no": 112,
+"column_from_right": 13,
+"order_in_column": 10,
+"box": [
+4315,
+1797,
+4444,
+1921
+],
+"new_transcription": "每",
+"compared_label": "毎"
+},
+{
+"sheet_no": 113,
+"column_from_right": 13,
+"order_in_column": 11,
+"box": [
+4352,
+1941,
+4410,
+2018
+],
+"new_transcription": "日",
+"compared_label": "日"
+},
+{
+"sheet_no": 114,
+"column_from_right": 13,
+"order_in_column": 12,
+"box": [
+4321,
+2030,
+4443,
+2125
+],
+"new_transcription": "或",
+"compared_label": "或"
+},
+{
+"sheet_no": 115,
+"column_from_right": 13,
+"order_in_column": 13,
+"box": [
+4307.000000000002,
+2138.879504616601,
+4468.81971675551,
+2238.999999999999
+],
+"new_transcription": "飯",
+"compared_label": "飯"
+},
+{
+"sheet_no": 116,
+"column_from_right": 13,
+"order_in_column": 14,
+"box": [
+4324,
+2239,
+4454,
+2353
+],
+"new_transcription": "後",
+"compared_label": "後"
+},
+{
+"sheet_no": 117,
+"column_from_right": 14,
+"order_in_column": 1,
+"box": [
+4172,
+575,
+4294,
+704
+],
+"new_transcription": "왕",
+"compared_label": "왕"
+},
+{
+"sheet_no": 118,
+"column_from_right": 14,
+"order_in_column": 2,
+"box": [
+4159,
+722,
+4266,
+858
+],
+"new_transcription": "ᄫᅮ",
+"compared_label": "ᄫᅮ"
+},
+{
+"sheet_no": 119,
+"column_from_right": 14,
+"order_in_column": 3,
+"box": [
+4179,
+880,
+4267,
+973
+],
+"new_transcription": "인",
+"compared_label": "인"
+},
+{
+"sheet_no": 120,
+"column_from_right": 14,
+"order_in_column": 4,
+"box": [
+4160,
+994,
+4264,
+1111
+],
+"new_transcription": "징",
+"compared_label": "징"
+},
+{
+"sheet_no": 121,
+"column_from_right": 14,
+"order_in_column": 5,
+"box": [
+4172,
+1128,
+4282,
+1234
+],
+"new_transcription": "ᄫᅡᆫ",
+"compared_label": "ᄫᅡᆫ"
+},
+{
+"sheet_no": 122,
+"column_from_right": 14,
+"order_in_column": 6,
+"box": [
+4171,
+1258,
+4268,
+1376
+],
+"new_transcription": "디",
+"compared_label": "디"
+},
+{
+"sheet_no": 123,
+"column_from_right": 14,
+"order_in_column": 7,
+"box": [
+4141,
+1383,
+4268,
+1513
+],
+"new_transcription": "둥",
+"compared_label": "둥"
+},
+{
+"sheet_no": 124,
+"column_from_right": 14,
+"order_in_column": 8,
+"box": [
+4160,
+1536,
+4272,
+1657
+],
+"new_transcription": "ᄋᆑᆫ",
+"compared_label": "원"
+},
+{
+"sheet_no": 125,
+"column_from_right": 14,
+"order_in_column": 9,
+"box": [
+4171,
+1680,
+4270,
+1791
+],
+"new_transcription": "ᄅᅸ",
+"compared_label": "ᄅᅸ"
+},
+{
+"sheet_no": 126,
+"column_from_right": 14,
+"order_in_column": 10,
+"box": [
+4154,
+1803,
+4262,
+1914
+],
+"new_transcription": "메",
+"compared_label": "메"
+},
+{
+"sheet_no": 127,
+"column_from_right": 14,
+"order_in_column": 11,
+"box": [
+4176,
+1927,
+4255,
+2023
+],
+"new_transcription": "이",
+"compared_label": "이"
+},
+{
+"sheet_no": 128,
+"column_from_right": 14,
+"order_in_column": 12,
+"box": [
+4150,
+2023,
+4262,
+2140
+],
+"new_transcription": "후",
+"compared_label": "후"
+},
+{
+"sheet_no": 129,
+"column_from_right": 14,
+"order_in_column": 13,
+"box": [
+4171,
+2149,
+4275,
+2244
+],
+"new_transcription": "ᄫᅡᆫ",
+"compared_label": "ᄫᅡᆫ"
+},
+{
+"sheet_no": 130,
+"column_from_right": 14,
+"order_in_column": 14,
+"box": [
+4162,
+2247,
+4262,
+2365
+],
+"new_transcription": "ᄒᆕ",
+"compared_label": "ᄒᆕ"
+},
+{
+"sheet_no": 131,
+"column_from_right": 15,
+"order_in_column": 1,
+"box": [
+3944,
+562,
+4073,
+706
+],
+"new_transcription": "或",
+"compared_label": "或"
+},
+{
+"sheet_no": 132,
+"column_from_right": 15,
+"order_in_column": 2,
+"box": [
+3941,
+721,
+4064,
+848
+],
+"new_transcription": "晚",
+"compared_label": "晩"
+},
+{
+"sheet_no": 133,
+"column_from_right": 15,
+"order_in_column": 3,
+"box": [
+3953,
+869,
+4068,
+1003
+],
+"new_transcription": "間",
+"compared_label": "間"
+},
+{
+"sheet_no": 134,
+"column_from_right": 15,
+"order_in_column": 4,
+"box": [
+3959,
+1022,
+4049,
+1177
+],
+"new_transcription": "薛",
+"compared_label": "薛"
+},
+{
+"sheet_no": 135,
+"column_from_right": 15,
+"order_in_column": 5,
+"box": [
+3931,
+1188,
+4087,
+1311
+],
+"new_transcription": "姨",
+"compared_label": "姨"
+},
+{
+"sheet_no": 136,
+"column_from_right": 15,
+"order_in_column": 6,
+"box": [
+3938,
+1340,
+4093,
+1475
+],
+"new_transcription": "媽",
+"compared_label": "嫣"
+},
+{
+"sheet_no": 137,
+"column_from_right": 15,
+"order_in_column": 7,
+"box": [
+3943,
+1478,
+4094,
+1613
+],
+"new_transcription": "便",
+"compared_label": "便"
+},
+{
+"sheet_no": 138,
+"column_from_right": 15,
+"order_in_column": 8,
+"box": [
+3941,
+1621,
+4097,
+1751
+],
+"new_transcription": "過",
+"compared_label": "過"
+},
+{
+"sheet_no": 139,
+"column_from_right": 15,
+"order_in_column": 9,
+"box": [
+3959,
+1767,
+4083,
+1884
+],
+"new_transcription": "来",
+"compared_label": "來"
+},
+{
+"sheet_no": 140,
+"column_from_right": 15,
+"order_in_column": 10,
+"box": [
+3970,
+1896,
+4056,
+2001
+],
+"new_transcription": "或",
+"compared_label": "或"
+},
+{
+"sheet_no": 141,
+"column_from_right": 15,
+"order_in_column": 11,
+"box": [
+3948,
+2016,
+4081,
+2115
+],
+"new_transcription": "與",
+"compared_label": "與"
+},
+{
+"sheet_no": 142,
+"column_from_right": 15,
+"order_in_column": 12,
+"box": [
+3972,
+2136,
+4059,
+2248
+],
+"new_transcription": "賈",
+"compared_label": "賈"
+},
+{
+"sheet_no": 143,
+"column_from_right": 15,
+"order_in_column": 13,
+"box": [
+3956,
+2254,
+4091,
+2352
+],
+"new_transcription": "母",
+"compared_label": "母"
+},
+{
+"sheet_no": 144,
+"column_from_right": 16,
+"order_in_column": 1,
+"box": [
+3781,
+572,
+3917,
+720
+],
+"new_transcription": "후",
+"compared_label": "후"
+},
+{
+"sheet_no": 145,
+"column_from_right": 16,
+"order_in_column": 2,
+"box": [
+3806,
+739,
+3925,
+862
+],
+"new_transcription": "완",
+"compared_label": "완"
+},
+{
+"sheet_no": 146,
+"column_from_right": 16,
+"order_in_column": 3,
+"box": [
+3802,
+891,
+3921,
+1008
+],
+"new_transcription": "쟌",
+"compared_label": "쟌"
+},
+{
+"sheet_no": 147,
+"column_from_right": 16,
+"order_in_column": 4,
+"box": [
+3803,
+1038,
+3904,
+1177
+],
+"new_transcription": "ᄉᆑ",
+"compared_label": "ᄉᆑ"
+},
+{
+"sheet_no": 148,
+"column_from_right": 16,
+"order_in_column": 5,
+"box": [
+3819,
+1200,
+3899,
+1324
+],
+"new_transcription": "이",
+"compared_label": "이"
+},
+{
+"sheet_no": 149,
+"column_from_right": 16,
+"order_in_column": 6,
+"box": [
+3794,
+1349,
+3921,
+1471
+],
+"new_transcription": "마",
+"compared_label": "마"
+},
+{
+"sheet_no": 150,
+"column_from_right": 16,
+"order_in_column": 7,
+"box": [
+3799,
+1499,
+3905,
+1615
+],
+"new_transcription": "변",
+"compared_label": "변"
+},
+{
+"sheet_no": 151,
+"column_from_right": 16,
+"order_in_column": 8,
+"box": [
+3799,
+1650,
+3891,
+1789
+],
+"new_transcription": "궈",
+"compared_label": "궈"
+},
+{
+"sheet_no": 152,
+"column_from_right": 16,
+"order_in_column": 9,
+"box": [
+3796,
+1795,
+3891,
+1926
+],
+"new_transcription": "ᄅᆡ",
+"compared_label": "ᄅᆡ"
+},
+{
+"sheet_no": 153,
+"column_from_right": 16,
+"order_in_column": 10,
+"box": [
+3774,
+1923,
+3888,
+2035
+],
+"new_transcription": "후",
+"compared_label": "후"
+},
+{
+"sheet_no": 154,
+"column_from_right": 16,
+"order_in_column": 11,
+"box": [
+3778,
+2041,
+3884,
+2157
+],
+"new_transcription": "ᄋᆔ",
+"compared_label": "ᄋᆔ"
+},
+{
+"sheet_no": 155,
+"column_from_right": 16,
+"order_in_column": 12,
+"box": [
+3790,
+2160,
+3908,
+2253
+],
+"new_transcription": "쟈",
+"compared_label": "쟈"
+},
+{
+"sheet_no": 156,
+"column_from_right": 16,
+"order_in_column": 13,
+"box": [
+3776,
+2251,
+3892,
+2365
+],
+"new_transcription": "무",
+"compared_label": "무"
+},
+{
+"sheet_no": 157,
+"column_from_right": 17,
+"order_in_column": 1,
+"box": [
+3471,
+16,
+3696,
+246
+],
+"new_transcription": "閒",
+"compared_label": "一"
+},
+{
+"sheet_no": 158,
+"column_from_right": 18,
+"order_in_column": 1,
+"box": [
+3261,
+569,
+3383,
+697
+],
+"new_transcription": "談",
+"compared_label": "間"
+},
+{
+"sheet_no": 159,
+"column_from_right": 18,
+"order_in_column": 2,
+"box": [
+3264,
+705,
+3378,
+822
+],
+"new_transcription": "或",
+"compared_label": "談"
+},
+{
+"sheet_no": 160,
+"column_from_right": 18,
+"order_in_column": 3,
+"box": [
+3265,
+833,
+3396,
+969
+],
+"new_transcription": "與",
+"compared_label": "或"
+},
+{
+"sheet_no": 161,
+"column_from_right": 18,
+"order_in_column": 4,
+"box": [
+3260,
+985,
+3391,
+1110
+],
+"new_transcription": "王",
+"compared_label": "與"
+},
+{
+"sheet_no": 162,
+"column_from_right": 18,
+"order_in_column": 5,
+"box": [
+3276,
+1156,
+3383,
+1236
+],
+"new_transcription": "夫",
+"compared_label": "王"
+},
+{
+"sheet_no": 163,
+"column_from_right": 18,
+"order_in_column": 6,
+"box": [
+3267,
+1290,
+3404,
+1406
+],
+"new_transcription": "人",
+"compared_label": "夫"
+},
+{
+"sheet_no": 164,
+"column_from_right": 18,
+"order_in_column": 7,
+"box": [
+3267,
+1435,
+3404,
+1538
+],
+"new_transcription": "相",
+"compared_label": "人"
+},
+{
+"sheet_no": 165,
+"column_from_right": 19,
+"order_in_column": 1,
+"box": [
+3111,
+579,
+3232,
+710
+],
+"new_transcription": "ᄡᅧᆫ",
+"compared_label": "뼌"
+},
+{
+"sheet_no": 166,
+"column_from_right": 19,
+"order_in_column": 2,
+"box": [
+3124,
+734,
+3229,
+844
+],
+"new_transcription": "탄",
+"compared_label": "탄"
+},
+{
+"sheet_no": 167,
+"column_from_right": 19,
+"order_in_column": 3,
+"box": [
+3121,
+864,
+3227,
+997
+],
+"new_transcription": "후",
+"compared_label": "후"
+},
+{
+"sheet_no": 168,
+"column_from_right": 19,
+"order_in_column": 4,
+"box": [
+3126,
+1018,
+3211,
+1148
+],
+"new_transcription": "ᄋᆔ",
+"compared_label": "ᄋᆔ"
+},
+{
+"sheet_no": 169,
+"column_from_right": 19,
+"order_in_column": 5,
+"box": [
+3129,
+1154,
+3234,
+1282
+],
+"new_transcription": "왕",
+"compared_label": "왕"
+},
+{
+"sheet_no": 170,
+"column_from_right": 19,
+"order_in_column": 6,
+"box": [
+3115,
+1295,
+3219,
+1436
+],
+"new_transcription": "ᄫᅮ",
+"compared_label": "ᄫᅮ"
+},
+{
+"sheet_no": 171,
+"column_from_right": 19,
+"order_in_column": 7,
+"box": [
+3131,
+1455,
+3226,
+1549
+],
+"new_transcription": "인",
+"compared_label": "인"
+},
+{
+"sheet_no": 172,
+"column_from_right": 20,
+"order_in_column": 1,
+"box": [
+2876.469648703358,
+579.5180184664056,
+2985.0000000000023,
+680.0
+],
+"new_transcription": "相",
+"compared_label": "相"
+},
+{
+"sheet_no": 173,
+"column_from_right": 20,
+"order_in_column": 2,
+"box": [
+2879,
+715,
+3021,
+829
+],
+"new_transcription": "敘",
+"compared_label": "叙"
+},
+{
+"sheet_no": 174,
+"column_from_right": 20,
+"order_in_column": 3,
+"box": [
+2884,
+837,
+3019,
+982
+],
+"new_transcription": "寶",
+"compared_label": "寶"
+},
+{
+"sheet_no": 175,
+"column_from_right": 20,
+"order_in_column": 4,
+"box": [
+2882,
+991,
+3017,
+1113
+],
+"new_transcription": "釵",
+"compared_label": "釵"
+},
+{
+"sheet_no": 176,
+"column_from_right": 20,
+"order_in_column": 5,
+"box": [
+2923,
+1150,
+2979,
+1242
+],
+"new_transcription": "日",
+"compared_label": "日"
+},
+{
+"sheet_no": 177,
+"column_from_right": 20,
+"order_in_column": 6,
+"box": [
+2885,
+1274,
+3027,
+1397
+],
+"new_transcription": "與",
+"compared_label": "與"
+},
+{
+"sheet_no": 178,
+"column_from_right": 20,
+"order_in_column": 7,
+"box": [
+2889,
+1408,
+3027,
+1569
+],
+"new_transcription": "黛",
+"compared_label": "黛"
+},
+{
+"sheet_no": 179,
+"column_from_right": 20,
+"order_in_column": 8,
+"box": [
+2913,
+1598,
+3014,
+1673
+],
+"new_transcription": "玉",
+"compared_label": "玉"
+},
+{
+"sheet_no": 180,
+"column_from_right": 20,
+"order_in_column": 9,
+"box": [
+2893,
+1719,
+3040,
+1859
+],
+"new_transcription": "迎",
+"compared_label": "迎"
+},
+{
+"sheet_no": 181,
+"column_from_right": 20,
+"order_in_column": 10,
+"box": [
+2891,
+1857,
+3033,
+1999
+],
+"new_transcription": "春",
+"compared_label": "春"
+},
+{
+"sheet_no": 182,
+"column_from_right": 21,
+"order_in_column": 1,
+"box": [
+2737,
+583,
+2858,
+711
+],
+"new_transcription": "ᄡᅣᆼ",
+"compared_label": "ᄡᅣᆼ"
+},
+{
+"sheet_no": 183,
+"column_from_right": 21,
+"order_in_column": 2,
+"box": [
+2731,
+727,
+2839,
+859
+],
+"new_transcription": "쉬",
+"compared_label": "뉘"
+},
+{
+"sheet_no": 184,
+"column_from_right": 21,
+"order_in_column": 3,
+"box": [
+2741,
+875,
+2864,
+987
+],
+"new_transcription": "ᄇᅶ",
+"compared_label": "ᄇᅶ"
+},
+{
+"sheet_no": 185,
+"column_from_right": 21,
+"order_in_column": 4,
+"box": [
+2747,
+1006,
+2858,
+1147
+],
+"new_transcription": "챠",
+"compared_label": "챠"
+},
+{
+"sheet_no": 186,
+"column_from_right": 21,
+"order_in_column": 5,
+"box": [
+2753,
+1162,
+2842,
+1290
+],
+"new_transcription": "이",
+"compared_label": "이"
+},
+{
+"sheet_no": 187,
+"column_from_right": 21,
+"order_in_column": 6,
+"box": [
+2748,
+1306,
+2836,
+1438
+],
+"new_transcription": "ᄋᆔ",
+"compared_label": "ᄋᆔ"
+},
+{
+"sheet_no": 188,
+"column_from_right": 21,
+"order_in_column": 7,
+"box": [
+2745,
+1445,
+2848,
+1573
+],
+"new_transcription": "대",
+"compared_label": "대"
+},
+{
+"sheet_no": 189,
+"column_from_right": 21,
+"order_in_column": 8,
+"box": [
+2748,
+1576,
+2848,
+1727
+],
+"new_transcription": "ᄋᆔ",
+"compared_label": "ᄋᆔ"
+},
+{
+"sheet_no": 190,
+"column_from_right": 21,
+"order_in_column": 9,
+"box": [
+2758,
+1736,
+2849,
+1861
+],
+"new_transcription": "잉",
+"compared_label": "잉"
+},
+{
+"sheet_no": 191,
+"column_from_right": 21,
+"order_in_column": 10,
+"box": [
+2745,
+1875,
+2859,
+2000
+],
+"new_transcription": "춘",
+"compared_label": "춘"
+},
+{
+"sheet_no": 192,
+"column_from_right": 22,
+"order_in_column": 1,
+"box": [
+2528,
+588,
+2637,
+709
+],
+"new_transcription": "姊",
+"compared_label": "姊"
+},
+{
+"sheet_no": 193,
+"column_from_right": 22,
+"order_in_column": 2,
+"box": [
+2528,
+711,
+2649,
+835
+],
+"new_transcription": "妹",
+"compared_label": "妹"
+},
+{
+"sheet_no": 194,
+"column_from_right": 22,
+"order_in_column": 3,
+"box": [
+2540,
+846,
+2643,
+983
+],
+"new_transcription": "等",
+"compared_label": "等"
+},
+{
+"sheet_no": 195,
+"column_from_right": 22,
+"order_in_column": 4,
+"box": [
+2544,
+1006,
+2660,
+1100
+],
+"new_transcription": "一",
+"compared_label": "一"
+},
+{
+"sheet_no": 196,
+"column_from_right": 22,
+"order_in_column": 5,
+"box": [
+2548,
+1128,
+2672,
+1265
+],
+"new_transcription": "處",
+"compared_label": "處"
+},
+{
+"sheet_no": 197,
+"column_from_right": 22,
+"order_in_column": 6,
+"box": [
+2547,
+1284,
+2681,
+1426
+],
+"new_transcription": "或",
+"compared_label": "或"
+},
+{
+"sheet_no": 198,
+"column_from_right": 23,
+"order_in_column": 1,
+"box": [
+2405,
+588,
+2500,
+709
+],
+"new_transcription": "디",
+"compared_label": "디"
+},
+{
+"sheet_no": 199,
+"column_from_right": 23,
+"order_in_column": 2,
+"box": [
+2393,
+721,
+2502,
+843
+],
+"new_transcription": "메",
+"compared_label": "메"
+},
+{
+"sheet_no": 200,
+"column_from_right": 23,
+"order_in_column": 3,
+"box": [
+2408,
+854,
+2503,
+972
+],
+"new_transcription": "등",
+"compared_label": "등"
+},
+{
+"sheet_no": 201,
+"column_from_right": 23,
+"order_in_column": 4,
+"box": [
+2429,
+1002,
+2510,
+1122
+],
+"new_transcription": "이",
+"compared_label": "이"
+},
+{
+"sheet_no": 202,
+"column_from_right": 23,
+"order_in_column": 5,
+"box": [
+2420,
+1130,
+2525,
+1289
+],
+"new_transcription": "추",
+"compared_label": "추"
+},
+{
+"sheet_no": 203,
+"column_from_right": 23,
+"order_in_column": 6,
+"box": [
+2408,
+1299,
+2518,
+1455
+],
+"new_transcription": "후",
+"compared_label": "후"
+},
+{
+"sheet_no": 204,
+"column_from_right": 24,
+"order_in_column": 1,
+"box": [
+2165,
+612,
+2264,
+731
+],
+"new_transcription": "看",
+"compared_label": "看"
+},
+{
+"sheet_no": 205,
+"column_from_right": 24,
+"order_in_column": 2,
+"box": [
+2177,
+735,
+2284,
+863
+],
+"new_transcription": "書",
+"compared_label": "書"
+},
+{
+"sheet_no": 206,
+"column_from_right": 24,
+"order_in_column": 3,
+"box": [
+2188,
+895,
+2283,
+1014
+],
+"new_transcription": "下",
+"compared_label": "下"
+},
+{
+"sheet_no": 207,
+"column_from_right": 24,
+"order_in_column": 4,
+"box": [
+2171,
+1027,
+2308,
+1155
+],
+"new_transcription": "棋",
+"compared_label": "棋"
+},
+{
+"sheet_no": 208,
+"column_from_right": 24,
+"order_in_column": 5,
+"box": [
+2181,
+1179,
+2310,
+1315
+],
+"new_transcription": "或",
+"compared_label": "或"
+},
+{
+"sheet_no": 209,
+"column_from_right": 24,
+"order_in_column": 6,
+"box": [
+2179,
+1328,
+2339,
+1466
+],
+"new_transcription": "做",
+"compared_label": "做"
+},
+{
+"sheet_no": 210,
+"column_from_right": 24,
+"order_in_column": 7,
+"box": [
+2192,
+1507,
+2314,
+1660
+],
+"new_transcription": "針",
+"compared_label": "針"
+},
+{
+"sheet_no": 211,
+"column_from_right": 25,
+"order_in_column": 1,
+"box": [
+2023,
+605,
+2145,
+707
+],
+"new_transcription": "칸",
+"compared_label": "칸"
+},
+{
+"sheet_no": 212,
+"column_from_right": 25,
+"order_in_column": 2,
+"box": [
+2025,
+742,
+2135,
+855
+],
+"new_transcription": "수",
+"compared_label": "수"
+},
+{
+"sheet_no": 213,
+"column_from_right": 25,
+"order_in_column": 3,
+"box": [
+2020,
+888,
+2148,
+1034
+],
+"new_transcription": "ᄡᅣ",
+"compared_label": "쌰"
+},
+{
+"sheet_no": 214,
+"column_from_right": 25,
+"order_in_column": 4,
+"box": [
+2041,
+1052,
+2134,
+1201
+],
+"new_transcription": "치",
+"compared_label": "치"
+},
+{
+"sheet_no": 215,
+"column_from_right": 25,
+"order_in_column": 5,
+"box": [
+2047,
+1207,
+2140,
+1351
+],
+"new_transcription": "후",
+"compared_label": "후"
+},
+{
+"sheet_no": 216,
+"column_from_right": 25,
+"order_in_column": 6,
+"box": [
+2034,
+1368,
+2148,
+1499
+],
+"new_transcription": "주",
+"compared_label": "주"
+},
+{
+"sheet_no": 217,
+"column_from_right": 25,
+"order_in_column": 7,
+"box": [
+2041,
+1520,
+2150,
+1635
+],
+"new_transcription": "진",
+"compared_label": "진"
+},
+{
+"sheet_no": 218,
+"column_from_right": 26,
+"order_in_column": 1,
+"box": [
+1807.277042486673,
+598.7590092332028,
+1910.9999999999989,
+727.0000000000001
+],
+"new_transcription": "到",
+"compared_label": "到"
+},
+{
+"sheet_no": 219,
+"column_from_right": 26,
+"order_in_column": 2,
+"box": [
+1811,
+743,
+1934,
+849
+],
+"new_transcription": "也",
+"compared_label": "也"
+},
+{
+"sheet_no": 220,
+"column_from_right": 26,
+"order_in_column": 3,
+"box": [
+1816,
+887,
+1916,
+1013
+],
+"new_transcription": "十",
+"compared_label": "十"
+},
+{
+"sheet_no": 221,
+"column_from_right": 26,
+"order_in_column": 4,
+"box": [
+1806,
+1048,
+1928,
+1165
+],
+"new_transcription": "分",
+"compared_label": "分"
+},
+{
+"sheet_no": 222,
+"column_from_right": 26,
+"order_in_column": 5,
+"box": [
+1804,
+1190,
+1930,
+1310
+],
+"new_transcription": "樂",
+"compared_label": "樂"
+},
+{
+"sheet_no": 223,
+"column_from_right": 26,
+"order_in_column": 6,
+"box": [
+1807,
+1331,
+1927,
+1449
+],
+"new_transcription": "意",
+"compared_label": "意"
+},
+{
+"sheet_no": 224,
+"column_from_right": 26,
+"order_in_column": 7,
+"box": [
+1815.7009202634067,
+1470.4802562673233,
+1928.0870449644574,
+1542.5770993028755
+],
+"new_transcription": "只",
+"compared_label": "只"
+},
+{
+"sheet_no": 225,
+"column_from_right": 26,
+"order_in_column": 8,
+"box": [
+1818,
+1548,
+1918,
+1662
+],
+"new_transcription": "是",
+"compared_label": "是"
+},
+{
+"sheet_no": 226,
+"column_from_right": 26,
+"order_in_column": 9,
+"box": [
+1818,
+1673,
+1925,
+1796
+],
+"new_transcription": "薛",
+"compared_label": "薛"
+},
+{
+"sheet_no": 227,
+"column_from_right": 26,
+"order_in_column": 10,
+"box": [
+1806,
+1818,
+1952,
+1944
+],
+"new_transcription": "蟠",
+"compared_label": "蟠"
+},
+{
+"sheet_no": 228,
+"column_from_right": 27,
+"order_in_column": 1,
+"box": [
+1668,
+602,
+1779,
+708
+],
+"new_transcription": "ᄃᅶ",
+"compared_label": "ᄃᅶ"
+},
+{
+"sheet_no": 229,
+"column_from_right": 27,
+"order_in_column": 2,
+"box": [
+1666,
+741,
+1761,
+874
+],
+"new_transcription": "여",
+"compared_label": "여"
+},
+{
+"sheet_no": 230,
+"column_from_right": 27,
+"order_in_column": 3,
+"box": [
+1657,
+893,
+1762,
+1033
+],
+"new_transcription": "ᄡᅵ",
+"compared_label": "ᄡᅵ"
+},
+{
+"sheet_no": 231,
+"column_from_right": 27,
+"order_in_column": 4,
+"box": [
+1668,
+1044,
+1764,
+1193
+],
+"new_transcription": "ᄫᅮᆫ",
+"compared_label": "분"
+},
+{
+"sheet_no": 232,
+"column_from_right": 27,
+"order_in_column": 5,
+"box": [
+1672,
+1212,
+1767,
+1318
+],
+"new_transcription": "로",
+"compared_label": "로"
+},
+{
+"sheet_no": 233,
+"column_from_right": 27,
+"order_in_column": 6,
+"box": [
+1665,
+1338,
+1759,
+1455
+],
+"new_transcription": "이",
+"compared_label": "이"
+},
+{
+"sheet_no": 234,
+"column_from_right": 27,
+"order_in_column": 7,
+"box": [
+1672,
+1464,
+1765,
+1546
+],
+"new_transcription": "즈",
+"compared_label": "즈"
+},
+{
+"sheet_no": 235,
+"column_from_right": 27,
+"order_in_column": 8,
+"box": [
+1671,
+1563,
+1773,
+1648
+],
+"new_transcription": "스",
+"compared_label": "스"
+},
+{
+"sheet_no": 236,
+"column_from_right": 27,
+"order_in_column": 9,
+"box": [
+1656,
+1675,
+1761,
+1816
+],
+"new_transcription": "ᄉᆑ",
+"compared_label": "ᄉᆑ"
+},
+{
+"sheet_no": 237,
+"column_from_right": 27,
+"order_in_column": 10,
+"box": [
+1667,
+1829,
+1781,
+1949
+],
+"new_transcription": "ᄫᅡᆫ",
+"compared_label": "ᄫᅡᆫ"
+},
+{
+"sheet_no": 238,
+"column_from_right": 28,
+"order_in_column": 1,
+"box": [
+1428,
+589,
+1561,
+712
+],
+"new_transcription": "起",
+"compared_label": "起"
+},
+{
+"sheet_no": 239,
+"column_from_right": 28,
+"order_in_column": 2,
+"box": [
+1437,
+716,
+1555,
+831
+],
+"new_transcription": "初",
+"compared_label": "初"
+},
+{
+"sheet_no": 240,
+"column_from_right": 28,
+"order_in_column": 3,
+"box": [
+1440,
+855,
+1547,
+974
+],
+"new_transcription": "原",
+"compared_label": "原"
+},
+{
+"sheet_no": 241,
+"column_from_right": 28,
+"order_in_column": 4,
+"box": [
+1439,
+996,
+1559,
+1107
+],
+"new_transcription": "不",
+"compared_label": "不"
+},
+{
+"sheet_no": 242,
+"column_from_right": 28,
+"order_in_column": 5,
+"box": [
+1429,
+1127,
+1562,
+1251
+],
+"new_transcription": "欲",
+"compared_label": "欲"
+},
+{
+"sheet_no": 243,
+"column_from_right": 28,
+"order_in_column": 6,
+"box": [
+1439,
+1281,
+1545,
+1395
+],
+"new_transcription": "在",
+"compared_label": "在"
+},
+{
+"sheet_no": 244,
+"column_from_right": 28,
+"order_in_column": 7,
+"box": [
+1458.1565495677853,
+1405.6261292648396,
+1546.9999999999995,
+1553.0000000000002
+],
+"new_transcription": "賈",
+"compared_label": "賈"
+},
+{
+"sheet_no": 245,
+"column_from_right": 28,
+"order_in_column": 8,
+"box": [
+1445,
+1548,
+1555,
+1670
+],
+"new_transcription": "府",
+"compared_label": "府"
+},
+{
+"sheet_no": 246,
+"column_from_right": 28,
+"order_in_column": 9,
+"box": [
+1456,
+1688.9999999999973,
+1561.8073937833162,
+1814.999999999997
+],
+"new_transcription": "中",
+"compared_label": "中"
+},
+{
+"sheet_no": 247,
+"column_from_right": 28,
+"order_in_column": 10,
+"box": [
+1447,
+1829,
+1554,
+1938
+],
+"new_transcription": "居",
+"compared_label": "居"
+},
+{
+"sheet_no": 248,
+"column_from_right": 28,
+"order_in_column": 11,
+"box": [
+1439,
+1970,
+1567,
+2068
+],
+"new_transcription": "住",
+"compared_label": "住"
+},
+{
+"sheet_no": 249,
+"column_from_right": 29,
+"order_in_column": 1,
+"box": [
+1289,
+596,
+1389,
+720
+],
+"new_transcription": "치",
+"compared_label": "치"
+},
+{
+"sheet_no": 250,
+"column_from_right": 29,
+"order_in_column": 2,
+"box": [
+1293,
+719,
+1406,
+853
+],
+"new_transcription": "추",
+"compared_label": "추"
+},
+{
+"sheet_no": 251,
+"column_from_right": 29,
+"order_in_column": 3,
+"box": [
+1286,
+855,
+1397,
+1001
+],
+"new_transcription": "ᄋᆑᆫ",
+"compared_label": "ᄋᆑᆫ"
+},
+{
+"sheet_no": 252,
+"column_from_right": 29,
+"order_in_column": 4,
+"box": [
+1295,
+1015,
+1393,
+1132
+],
+"new_transcription": "부",
+"compared_label": "부"
+},
+{
+"sheet_no": 253,
+"column_from_right": 29,
+"order_in_column": 5,
+"box": [
+1284,
+1147,
+1387,
+1281
+],
+"new_transcription": "ᄋᆔ",
+"compared_label": "ᄋᆔ"
+},
+{
+"sheet_no": 254,
+"column_from_right": 29,
+"order_in_column": 6,
+"box": [
+1282,
+1291,
+1385,
+1421
+],
+"new_transcription": "재",
+"compared_label": "재"
+},
+{
+"sheet_no": 255,
+"column_from_right": 29,
+"order_in_column": 7,
+"box": [
+1282,
+1427,
+1403,
+1541
+],
+"new_transcription": "쟈",
+"compared_label": "쟈"
+},
+{
+"sheet_no": 256,
+"column_from_right": 29,
+"order_in_column": 8,
+"box": [
+1282,
+1547,
+1389,
+1695
+],
+"new_transcription": "ᄫᅮ",
+"compared_label": "ᄫᅮ"
+},
+{
+"sheet_no": 257,
+"column_from_right": 29,
+"order_in_column": 9,
+"box": [
+1283,
+1709,
+1394,
+1837
+],
+"new_transcription": "중",
+"compared_label": "중"
+},
+{
+"sheet_no": 258,
+"column_from_right": 29,
+"order_in_column": 10,
+"box": [
+1279,
+1858,
+1383,
+1973
+],
+"new_transcription": "ᄌᆔ",
+"compared_label": "ᄌᆔ"
+},
+{
+"sheet_no": 259,
+"column_from_right": 29,
+"order_in_column": 11,
+"box": [
+1284,
+1979,
+1393,
+2093
+],
+"new_transcription": "주",
+"compared_label": "주"
+},
+{
+"sheet_no": 260,
+"column_from_right": 30,
+"order_in_column": 1,
+"box": [
+1113,
+593,
+1198,
+684
+],
+"new_transcription": "生",
+"compared_label": "生"
+},
+{
+"sheet_no": 261,
+"column_from_right": 30,
+"order_in_column": 2,
+"box": [
+1099,
+707,
+1228,
+826
+],
+"new_transcription": "恐",
+"compared_label": "恐"
+},
+{
+"sheet_no": 262,
+"column_from_right": 30,
+"order_in_column": 3,
+"box": [
+1096,
+848,
+1226,
+969
+],
+"new_transcription": "姨",
+"compared_label": "姨"
+},
+{
+"sheet_no": 263,
+"column_from_right": 30,
+"order_in_column": 4,
+"box": [
+1109,
+986,
+1236,
+1092
+],
+"new_transcription": "父",
+"compared_label": "父"
+},
+{
+"sheet_no": 264,
+"column_from_right": 30,
+"order_in_column": 5,
+"box": [
+1109,
+1111,
+1225,
+1245
+],
+"new_transcription": "管",
+"compared_label": "管"
+},
+{
+"sheet_no": 265,
+"column_from_right": 30,
+"order_in_column": 6,
+"box": [
+1111,
+1264,
+1236,
+1377
+],
+"new_transcription": "束",
+"compared_label": "束"
+},
+{
+"sheet_no": 266,
+"column_from_right": 30,
+"order_in_column": 7,
+"box": [
+1114,
+1389,
+1228,
+1485
+],
+"new_transcription": "不",
+"compared_label": "不"
+},
+{
+"sheet_no": 267,
+"column_from_right": 30,
+"order_in_column": 8,
+"box": [
+1098.746691190031,
+1501.1081107984342,
+1234.0000000000045,
+1630.0000000000052
+],
+"new_transcription": "得",
+"compared_label": "규"
+},
+{
+"sheet_no": 268,
+"column_from_right": 30,
+"order_in_column": 9,
+"box": [
+1136,
+1637,
+1208,
+1745
+],
+"new_transcription": "自",
+"compared_label": "自"
+},
+{
+"sheet_no": 269,
+"column_from_right": 30,
+"order_in_column": 10,
+"box": [
+1097,
+1763,
+1225,
+1876
+],
+"new_transcription": "在",
+"compared_label": "在"
+},
+{
+"sheet_no": 270,
+"column_from_right": 31,
+"order_in_column": 1,
+"box": [
+948,
+590,
+1060,
+713
+],
+"new_transcription": "승",
+"compared_label": "승"
+},
+{
+"sheet_no": 271,
+"column_from_right": 31,
+"order_in_column": 2,
+"box": [
+932,
+730,
+1055,
+849
+],
+"new_transcription": "쿵",
+"compared_label": "쿵"
+},
+{
+"sheet_no": 272,
+"column_from_right": 31,
+"order_in_column": 3,
+"box": [
+955,
+875,
+1040,
+975
+],
+"new_transcription": "이",
+"compared_label": "이"
+},
+{
+"sheet_no": 273,
+"column_from_right": 31,
+"order_in_column": 4,
+"box": [
+935,
+984,
+1052,
+1118
+],
+"new_transcription": "ᄫᅮ",
+"compared_label": "ᄫᅮ"
+},
+{
+"sheet_no": 274,
+"column_from_right": 31,
+"order_in_column": 5,
+"box": [
+952,
+1135,
+1056,
+1236
+],
+"new_transcription": "관",
+"compared_label": "관"
+},
+{
+"sheet_no": 275,
+"column_from_right": 31,
+"order_in_column": 6,
+"box": [
+948,
+1250,
+1049,
+1365
+],
+"new_transcription": "수",
+"compared_label": "수"
+},
+{
+"sheet_no": 276,
+"column_from_right": 31,
+"order_in_column": 7,
+"box": [
+918,
+1377,
+1051,
+1500
+],
+"new_transcription": "부",
+"compared_label": "부"
+},
+{
+"sheet_no": 277,
+"column_from_right": 31,
+"order_in_column": 8,
+"box": [
+943,
+1518,
+1036,
+1638
+],
+"new_transcription": "더",
+"compared_label": "더"
+},
+{
+"sheet_no": 278,
+"column_from_right": 31,
+"order_in_column": 9,
+"box": [
+935,
+1648,
+1035,
+1731
+],
+"new_transcription": "즈",
+"compared_label": "즈"
+},
+{
+"sheet_no": 279,
+"column_from_right": 31,
+"order_in_column": 10,
+"box": [
+919,
+1763,
+1024,
+1910
+],
+"new_transcription": "ᄌᆡ",
+"compared_label": "ᄌᆡ"
+},
+{
+"sheet_no": 280,
+"column_from_right": 32,
+"order_in_column": 1,
+"box": [
+742,
+586,
+849,
+707
+],
+"new_transcription": "無",
+"compared_label": "無"
+},
+{
+"sheet_no": 281,
+"column_from_right": 32,
+"order_in_column": 2,
+"box": [
+752,
+729,
+860,
+849
+],
+"new_transcription": "奈",
+"compared_label": "奈"
+},
+{
+"sheet_no": 282,
+"column_from_right": 32,
+"order_in_column": 3,
+"box": [
+754,
+892,
+844,
+990
+],
+"new_transcription": "母",
+"compared_label": "母"
+},
+{
+"sheet_no": 283,
+"column_from_right": 32,
+"order_in_column": 4,
+"box": [
+735,
+1004,
+878,
+1135
+],
+"new_transcription": "親",
+"compared_label": "親"
+},
+{
+"sheet_no": 284,
+"column_from_right": 32,
+"order_in_column": 5,
+"box": [
+743.0000000000028,
+1178,
+871.8557734044083,
+1289.0
+],
+"new_transcription": "執",
+"compared_label": "執"
+},
+{
+"sheet_no": 285,
+"column_from_right": 32,
+"order_in_column": 6,
+"box": [
+738,
+1311,
+868,
+1445
+],
+"new_transcription": "意",
+"compared_label": "意"
+},
+{
+"sheet_no": 286,
+"column_from_right": 32,
+"order_in_column": 7,
+"box": [
+742,
+1470,
+863,
+1593
+],
+"new_transcription": "在",
+"compared_label": "在"
+},
+{
+"sheet_no": 287,
+"column_from_right": 32,
+"order_in_column": 8,
+"box": [
+745.5057053522554,
+1628,
+879.0000000000008,
+1728.0
+],
+"new_transcription": "此",
+"compared_label": "此"
+},
+{
+"sheet_no": 288,
+"column_from_right": 33,
+"order_in_column": 1,
+"box": [
+591,
+585,
+714,
+723
+],
+"new_transcription": "우",
+"compared_label": "우"
+},
+{
+"sheet_no": 289,
+"column_from_right": 33,
+"order_in_column": 2,
+"box": [
+611,
+745,
+727,
+872
+],
+"new_transcription": "나",
+"compared_label": "나"
+},
+{
+"sheet_no": 290,
+"column_from_right": 33,
+"order_in_column": 3,
+"box": [
+602,
+889,
+707,
+1007
+],
+"new_transcription": "무",
+"compared_label": "무"
+},
+{
+"sheet_no": 291,
+"column_from_right": 33,
+"order_in_column": 4,
+"box": [
+601,
+1028,
+701,
+1157
+],
+"new_transcription": "친",
+"compared_label": "친"
+},
+{
+"sheet_no": 292,
+"column_from_right": 33,
+"order_in_column": 5,
+"box": [
+600,
+1186,
+694,
+1312
+],
+"new_transcription": "지",
+"compared_label": "지"
+},
+{
+"sheet_no": 293,
+"column_from_right": 33,
+"order_in_column": 6,
+"box": [
+607,
+1335,
+691,
+1455
+],
+"new_transcription": "이",
+"compared_label": "이"
+},
+{
+"sheet_no": 294,
+"column_from_right": 33,
+"order_in_column": 7,
+"box": [
+594,
+1478,
+685,
+1627
+],
+"new_transcription": "재",
+"compared_label": "재"
+},
+{
+"sheet_no": 295,
+"column_from_right": 33,
+"order_in_column": 8,
+"box": [
+593,
+1625,
+702,
+1744
+],
+"new_transcription": "츠",
+"compared_label": "츠"
+}
+]
